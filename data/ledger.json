@@ -3924,7 +3924,7 @@
      "note": "Direct match for the relaxed groomer turns, but the tone is unusually wholesome and cliché compared to Conor's usual irreverence."
     },
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
     "style": "question",
     "variation": {},
@@ -3934,7 +3934,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "moment"
+    "source": "moment",
+    "media_id": "18122289376781083",
+    "posted_at": "2026-11-29T16:01:54.901439+11:00"
    },
    {
     "date": "2026-11-29",
@@ -14782,7 +14784,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:30.489229+11:00",
+   "insights_at": "2026-11-29T16:02:59.354425+11:00",
    "permalink": "https://www.instagram.com/reel/DgMhXKUiuvt/",
    "series": [
     [
@@ -15323,6 +15325,13 @@
      235,
      0,
      0
+    ],
+    [
+     70.03,
+     308,
+     235,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -15357,7 +15366,7 @@
    "clip": "1iMKdv2v4G6u6lY00VK0CbaqrfCxVqr7G#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:31.314551+11:00",
+   "insights_at": "2026-11-29T16:03:00.561141+11:00",
    "permalink": "https://www.instagram.com/reel/DgM2Cl4Ji9e/",
    "series": [
     [
@@ -15877,6 +15886,13 @@
      1571,
      0,
      3
+    ],
+    [
+     67.03,
+     2167,
+     1571,
+     0,
+     3
     ]
    ],
    "alerted": [
@@ -15914,7 +15930,7 @@
    "clip": "1AGeMJfO3_l7fyB1VQUuzeiexE2qB3Xr-",
    "cta": "share",
    "voiceover": "How snow bums travel to Japan. Three boards I won't even ride, ten base layers, and two jackets.",
-   "insights_at": "2026-11-29T15:01:32.216926+11:00",
+   "insights_at": "2026-11-29T16:03:03.112684+11:00",
    "permalink": "https://www.instagram.com/reel/DgOc83HtZNP/",
    "series": [
     [
@@ -16322,6 +16338,13 @@
      1156,
      0,
      0
+    ],
+    [
+     52.03,
+     1756,
+     1156,
+     0,
+     0
     ]
    ],
    "est_follows": 0.36
@@ -16335,7 +16358,7 @@
    "file": "2026-11-27_2_t26.mp4",
    "insights": {
     "views": 3739,
-    "reach": 2356,
+    "reach": 2358,
     "likes": 23,
     "comments": 0,
     "shares": 0,
@@ -16356,7 +16379,7 @@
    "clip": "1ZbNhfC52tNsGHFsWRVurLj5-Ti3IlJyx#0",
    "cta": "save",
    "voiceover": "Board turns faster than you think. Commit to the fall line, don't bail before the turn starts, and practise on terrain you already know.",
-   "insights_at": "2026-11-29T15:01:32.910304+11:00",
+   "insights_at": "2026-11-29T16:03:04.530533+11:00",
    "permalink": "https://www.instagram.com/reel/DgOj4LSicQX/",
    "series": [
     [
@@ -16750,6 +16773,13 @@
      2356,
      0,
      1
+    ],
+    [
+     51.03,
+     3739,
+     2358,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -16787,7 +16817,7 @@
    "clip": "1tH-45ve11miDaheeGio11de3QrY6mcKQ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:33.912463+11:00",
+   "insights_at": "2026-11-29T16:03:06.723429+11:00",
    "permalink": "https://www.instagram.com/reel/DgPGNW2A9gP/",
    "series": [
     [
@@ -17146,6 +17176,13 @@
      1272,
      0,
      0
+    ],
+    [
+     46.03,
+     1698,
+     1272,
+     0,
+     0
     ]
    ],
    "est_follows": 0.15
@@ -17180,7 +17217,7 @@
    "clip": "1tbnEF-YfA0ClZIT1pfZkQo8inaPAv6St",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:34.698686+11:00",
+   "insights_at": "2026-11-29T16:03:08.802873+11:00",
    "permalink": "https://www.instagram.com/reel/DgPT5FCs-xQ/",
    "series": [
     [
@@ -17525,6 +17562,13 @@
      628,
      0,
      0
+    ],
+    [
+     44.03,
+     761,
+     628,
+     0,
+     0
     ]
    ],
    "est_follows": 0.79
@@ -17537,14 +17581,14 @@
    "posted_at": "2026-11-28T08:01:37.340857+11:00",
    "file": "2026-11-28_1_x012.mp4",
    "insights": {
-    "views": 2062,
-    "reach": 1414,
+    "views": 2064,
+    "reach": 1416,
     "likes": 16,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 18,
-    "ig_reels_avg_watch_time": 5588,
+    "ig_reels_avg_watch_time": 5590,
     "reels_skip_rate": 41
    },
    "category": "snow_life",
@@ -17559,7 +17603,7 @@
    "clip": "1TBUlzgpClWZQBCS3S8Im1J6akIhkEQ3L",
    "cta": "share",
    "voiceover": "Beginner's guide to deep Japow. Step one, push the board ahead. Step two, get buried to the goggles.",
-   "insights_at": "2026-11-29T15:01:35.767747+11:00",
+   "insights_at": "2026-11-29T16:03:09.637899+11:00",
    "permalink": "https://www.instagram.com/reel/DgQmSRIBFRH/",
    "series": [
     [
@@ -17806,6 +17850,13 @@
      1414,
      1,
      1
+    ],
+    [
+     32.03,
+     2064,
+     1416,
+     1,
+     1
     ]
    ],
    "alerted": [
@@ -17828,7 +17879,7 @@
     "shares": 0,
     "saved": 3,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 6910,
+    "ig_reels_avg_watch_time": 6915,
     "reels_skip_rate": 31.5
    },
    "category": "tip",
@@ -17843,7 +17894,7 @@
    "clip": "1AmrLrSR682mNgEKTS0oUhOCmaIKHC7da",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:37.004150+11:00",
+   "insights_at": "2026-11-29T16:03:10.888932+11:00",
    "permalink": "https://www.instagram.com/reel/DgQtKnOBEa1/",
    "series": [
     [
@@ -18083,6 +18134,13 @@
      1974,
      0,
      3
+    ],
+    [
+     31.03,
+     2900,
+     1974,
+     0,
+     3
     ]
    ],
    "alerted": [
@@ -18120,7 +18178,7 @@
    "clip": "1gPvKkeKKWzjyzTVCaJLRTem1GHK2U_vk#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-11-29T15:01:37.761979+11:00",
+   "insights_at": "2026-11-29T16:03:12.370174+11:00",
    "permalink": "https://www.instagram.com/reel/DgRInMtBHh4/",
    "series": [
     [
@@ -18332,6 +18390,13 @@
      1956,
      0,
      0
+    ],
+    [
+     27.03,
+     3054,
+     1956,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -18369,7 +18434,7 @@
    "clip": "19pO01gmAPVPwSma8p8fnmQ3FnqmoMw2h#0",
    "cta": "follow",
    "voiceover": "Camera just got a haircut. Pow day, zero personal space. Yeah, that's the deal on a pow day, no personal space at all, mate.",
-   "insights_at": "2026-11-29T15:01:38.592766+11:00",
+   "insights_at": "2026-11-29T16:03:13.524225+11:00",
    "permalink": "https://www.instagram.com/reel/DgRx0PxqCf-/",
    "series": [
     [
@@ -18532,6 +18597,13 @@
      1570,
      0,
      0
+    ],
+    [
+     21.03,
+     1809,
+     1570,
+     0,
+     0
     ]
    ]
   },
@@ -18543,15 +18615,15 @@
    "posted_at": "2026-11-29T09:01:36.617312+11:00",
    "file": "2026-11-29_1_t31.mp4",
    "insights": {
-    "views": 477,
-    "reach": 406,
+    "views": 480,
+    "reach": 408,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4982,
-    "reels_skip_rate": 46.9
+    "ig_reels_avg_watch_time": 5015,
+    "reels_skip_rate": 46.7
    },
    "category": "tip",
    "style": "pov",
@@ -18570,7 +18642,7 @@
    "clip": "1MOKWz0m3YYQwISnuZTvCvbYXw0biMB0R",
    "cta": "save",
    "voiceover": "Taking mates to the boring run. New skill, old terrain. Learning heelside? Use an easy run. Easy ground keeps it fun.",
-   "insights_at": "2026-11-29T15:01:39.456474+11:00",
+   "insights_at": "2026-11-29T16:03:16.105772+11:00",
    "permalink": "https://www.instagram.com/reel/DgTR8sQBTOH/",
    "series": [
     [
@@ -18621,6 +18693,13 @@
      406,
      0,
      0
+    ],
+    [
+     7.03,
+     480,
+     408,
+     0,
+     0
     ]
    ]
   },
@@ -18632,15 +18711,15 @@
    "posted_at": "2026-11-29T12:01:33.857464+11:00",
    "file": "2026-11-29_2_x004.mp4",
    "insights": {
-    "views": 1578,
-    "reach": 1134,
+    "views": 1645,
+    "reach": 1185,
     "likes": 6,
     "comments": 0,
     "shares": 5,
     "saved": 0,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 5702,
-    "reels_skip_rate": 36
+    "ig_reels_avg_watch_time": 5682,
+    "reels_skip_rate": 36.5
    },
    "category": "tip",
    "style": "pov",
@@ -18654,7 +18733,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "save",
    "voiceover": "Powder's basically a beanbag, right? Meanwhile my quads are begging me to stop. Push the board ahead, core engaged.",
-   "insights_at": "2026-11-29T15:01:40.319684+11:00",
+   "insights_at": "2026-11-29T16:03:17.736004+11:00",
    "permalink": "https://www.instagram.com/reel/DgTmjDSALIn/",
    "series": [
     [
@@ -18683,6 +18762,55 @@
      1578,
      1134,
      5,
+     0
+    ],
+    [
+     4.03,
+     1645,
+     1185,
+     5,
+     0
+    ]
+   ]
+  },
+  "18122289376781083": {
+   "topic": "m66ad54",
+   "kind": "real",
+   "hook": "Hot take: a mellow cruisy lap is elite",
+   "date": "2026-11-29",
+   "posted_at": "2026-11-29T16:01:54.901439+11:00",
+   "file": "2026-11-29_3_m66ad54.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "moment",
+   "style": "question",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {},
+   "source": "moment",
+   "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
+   "fit": 5,
+   "clip": "1o2oTrn_xNH1xBbdmml6XJFXnbnjGkhZW#0",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-11-29T16:03:18.902749+11:00",
+   "permalink": "https://www.instagram.com/reel/DgUCDassdcb/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
      0
     ]
    ]
@@ -18921,7 +19049,8 @@
   "2026-11-28 16:16 Queued 5 reels for 2026-11-29: ['t31', 'x004', 'm66ad54', 't08', 'mab9016']",
   "2026-11-28 19:02 Posted trial reel 2026-11-28_5_m0075d6.mp4 -> 18016914095993996",
   "2026-11-29 09:02 Posted trial reel 2026-11-29_1_t31.mp4 -> 18198829036360188",
-  "2026-11-29 12:02 Posted trial reel 2026-11-29_2_x004.mp4 -> 17942983287403658"
+  "2026-11-29 12:02 Posted trial reel 2026-11-29_2_x004.mp4 -> 17942983287403658",
+  "2026-11-29 16:02 Posted trial reel 2026-11-29_3_m66ad54.mp4 -> 18122289376781083"
  ],
  "fal_spend": {
   "2026-11": 19.98
@@ -19614,9 +19743,13 @@
   [
    "2026-11-29T15:01+11:00",
    949
+  ],
+  [
+   "2026-11-29T16:03+11:00",
+   949
   ]
  ],
- "publish_heartbeat": "2026-11-29T15:01:28.887382+11:00",
+ "publish_heartbeat": "2026-11-29T16:01:54.901439+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
