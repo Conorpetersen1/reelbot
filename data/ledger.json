@@ -2547,7 +2547,9 @@
    "created": "2026-11-24T16:16:42.493394+11:00",
    "scene": "Mascot slowly cruising past park rails and kickers on a flat board, inspecting takeoffs carefully.",
    "last_used": "2026-11-25T16:13:29.274470+11:00",
-   "last_style": "pov"
+   "last_style": "pov",
+   "winner": false,
+   "retired_clip": false
   },
   "1wSNZrDU42ymoQSy3KF0Ho5U_bcJ8IsFM": {
    "name": "x003_20261124_00.mp4",
@@ -2648,6 +2650,34 @@
    "rated_high": true,
    "winner": true,
    "retired_clip": false
+  },
+  "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd": {
+   "name": "t18_20261130_00.mp4",
+   "topic": "t18",
+   "uses": 0,
+   "created": "2026-11-30T01:06:34.668497+11:00",
+   "scene": "mascot skidding sideways in a turn, spraying snow, then carving a clean line"
+  },
+  "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG": {
+   "name": "s07_20261130_01.mp4",
+   "topic": "s07",
+   "uses": 0,
+   "created": "2026-11-30T01:09:25.791075+11:00",
+   "scene": "mascot instructor giving a high five to a mascot student who just linked a turn"
+  },
+  "1qFIyGKA9tvXG8uS3bjxuZc1v4yR2zYA9": {
+   "name": "x006_20261130_02.mp4",
+   "topic": "x006",
+   "uses": 0,
+   "created": "2026-11-30T01:12:42.698961+11:00",
+   "scene": "Blocky mascot shuffling like a zombie toward the chairlift in snowstorm holding a takeaway coffee"
+  },
+  "1jAqvwgOL9q5_y__rNHinCYFCEXK1M1Pu": {
+   "name": "n11_20261130_03.mp4",
+   "topic": "n11",
+   "uses": 0,
+   "created": "2026-11-30T01:16:51.756104+11:00",
+   "scene": "mascot sitting on a ridge looking at a perfect cone-shaped snowy volcano across a valley"
   }
  },
  "queue": {
@@ -8404,7 +8434,7 @@
      0
     ]
    ],
-   "est_follows": 0.28,
+   "est_follows": 0.27,
    "clip": "16XkcDxWGMHBr1zCCgNngpCsHKDLgxP3e#0"
   },
   "18001353348104587": {
@@ -8998,7 +9028,7 @@
      8
     ]
    ],
-   "est_follows": 0.74,
+   "est_follows": 0.72,
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI"
   },
   "18656049007045521": {
@@ -10196,7 +10226,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.63,
+   "est_follows": 0.62,
    "clip": "1hQ6By5ISvbat9XXRMHyg28a2xjHUGA55#0"
   },
   "18177196378458850": {
@@ -16685,7 +16715,7 @@
      0
     ]
    ],
-   "est_follows": 0.32
+   "est_follows": 0.31
   },
   "17997818439118601": {
    "topic": "t26",
@@ -17663,7 +17693,7 @@
      0
     ]
    ],
-   "est_follows": 0.15
+   "est_follows": 0.14
   },
   "18002225009822510": {
    "topic": "x005",
@@ -18119,7 +18149,7 @@
      0
     ]
    ],
-   "est_follows": 0.75
+   "est_follows": 0.74
   },
   "18137974783775745": {
    "topic": "x012",
@@ -18834,7 +18864,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.12
+   "est_follows": 0.11
   },
   "17908866453605934": {
    "topic": "mb61514",
@@ -19741,7 +19771,8 @@
      5,
      0
     ]
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18122289376781083": {
    "topic": "m66ad54",
@@ -19953,7 +19984,8 @@
      0,
      0
     ]
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18286863244294204": {
    "topic": "mab9016",
@@ -20026,7 +20058,8 @@
    ],
    "alerted": [
     2000
-   ]
+   ],
+   "est_follows": 0.0
   }
  },
  "followers": {
@@ -20272,10 +20305,13 @@
   "2026-11-29 19:02 Posted trial reel 2026-11-29_4_t08.mp4 -> 18390682078239273",
   "2026-11-29 19:02 View alert sent: Hot take: a mellow cruisy lap is elite (2,281 views)",
   "2026-11-29 21:02 Posted trial reel 2026-11-29_5_mab9016.mp4 -> 18286863244294204",
-  "2026-11-29 23:02 View alert sent: How instructors ride when someone's filming (2,486 views)"
+  "2026-11-29 23:02 View alert sent: How instructors ride when someone's filming (2,486 views)",
+  "2026-11-30 01:03 Weekly analyst: 4 new topics ['a001', 'a002', 'a003', 'a004']",
+  "2026-11-30 01:03 This week's mascot clip budget: 4 clips (based on clips left and how mascot reels convert)",
+  "2026-11-30 01:16 Generated 4 AI clips"
  ],
  "fal_spend": {
-  "2026-11": 19.98
+  "2026-11": 23.14
  },
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
@@ -21999,6 +22035,62 @@
    "added": "2026-11-24T18:03:19.392286+11:00",
    "source": "Screen Recording 2026-11-24 at 1.09.56 pm.mov",
    "needs_sound": ""
+  },
+  "a001": {
+   "id": "a001",
+   "category": "tip",
+   "level": "beginner",
+   "hook": "3 reasons your board won't turn",
+   "description": "Too much weight on the back foot|Shoulders not matching the pitch|Only turning your upper body",
+   "manual_ref": "Weight on the back foot; full-body rotation",
+   "cta_keyword": "TURNS",
+   "clip_tags": "turning,beginner,real_footage",
+   "ai_scene": "Animated mascot snowboarder on a gentle slope, a three-item checklist popping up one line at a time as the board starts turning smoothly",
+   "added": "2026-11-30T01:03:08.127033+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a002": {
+   "id": "a002",
+   "category": "tip",
+   "level": "beginner",
+   "hook": "3 things I tell nervous first-timers",
+   "description": "Falling happens. Relax and go with it|New skill? Stick to old terrain|Eyes up, look ahead not at your board",
+   "manual_ref": "Falling; terrain; looking down disrupts balance",
+   "cta_keyword": "NERVOUS",
+   "clip_tags": "first_timer,falling,beginner",
+   "ai_scene": "Animated mascot beginner on a gentle green run, wobbling, sitting down softly, laughing, then standing up and looking ahead",
+   "added": "2026-11-30T01:03:13.837390+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a003": {
+   "id": "a003",
+   "category": "tip",
+   "level": "any",
+   "hook": "3 powder fixes for a diving nose",
+   "description": "Push the board ahead into deep snow|That's not the same as leaning back|Edging matters less in deep powder",
+   "manual_ref": "Powder",
+   "cta_keyword": "POWDER",
+   "clip_tags": "powder,deep_snow,real_footage",
+   "ai_scene": "Animated mascot riding through fresh deep powder, the board gliding up and level on top of the snow with spray flying",
+   "added": "2026-11-30T01:03:18.616767+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a004": {
+   "id": "a004",
+   "category": "tip",
+   "level": "new_rider",
+   "hook": "Rise, re-centre, sink: how a turn flows",
+   "description": "Rise up in the transition to release|Re-centre over the board|Then sink and flex through the turn",
+   "manual_ref": "Turn phases; up un-weighting in basic and linked turns",
+   "cta_keyword": "RHYTHM",
+   "clip_tags": "linked_turns,turning,real_footage",
+   "ai_scene": "Animated mascot linking turns down a groomed run, with a simple 'rise, centre, sink' text cue appearing at each stage of a turn",
+   "added": "2026-11-30T01:03:24.095437+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
   }
  },
  "feed_formats": {
@@ -22278,11 +22370,11 @@
   ]
  },
  "model": {
-  "updated": "2026-11-29T16:04+11:00",
-  "reels_learned_from": 18,
+  "updated": "2026-11-30T01:03+11:00",
+  "reels_learned_from": 20,
   "follower_data_weight": 0.04,
-  "background_follows_per_day": 0.8,
-  "attributed_follows": 4.3,
+  "background_follows_per_day": 0.7,
+  "attributed_follows": 4.1,
   "effects": [
    {
     "group": "category",
@@ -22294,8 +22386,8 @@
    {
     "group": "category",
     "level": "freestyle",
-    "x": 1.05,
-    "sure": 0.54,
+    "x": 1.04,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -22315,35 +22407,42 @@
    {
     "group": "category",
     "level": "snow_life",
-    "x": 0.94,
+    "x": 0.95,
     "sure": 0.54,
     "better": false
    },
    {
     "group": "category",
     "level": "tip",
-    "x": 0.99,
-    "sure": 0.51,
-    "better": false
+    "x": 1.0,
+    "sure": 0.5,
+    "better": true
    },
    {
     "group": "cta",
     "level": "follow",
-    "x": 1.02,
-    "sure": 0.52,
+    "x": 1.01,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "cta",
     "level": "mixed",
-    "x": 0.96,
+    "x": 0.95,
     "sure": 0.54,
     "better": false
    },
    {
     "group": "cta",
     "level": "save",
-    "x": 1.03,
+    "x": 1.01,
+    "sure": 0.51,
+    "better": true
+   },
+   {
+    "group": "cta",
+    "level": "share",
+    "x": 1.02,
     "sure": 0.52,
     "better": true
    },
@@ -22356,10 +22455,17 @@
    },
    {
     "group": "hook",
-    "level": "statement",
-    "x": 1.0,
-    "sure": 0.5,
+    "level": "pov",
+    "x": 0.98,
+    "sure": 0.52,
     "better": false
+   },
+   {
+    "group": "hook",
+    "level": "statement",
+    "x": 1.02,
+    "sure": 0.52,
+    "better": true
    },
    {
     "group": "hook",
@@ -22371,28 +22477,28 @@
    {
     "group": "kind",
     "level": "ai",
-    "x": 0.9,
-    "sure": 0.58,
+    "x": 0.89,
+    "sure": 0.59,
     "better": false
    },
    {
     "group": "kind",
     "level": "real",
-    "x": 1.1,
-    "sure": 0.58,
+    "x": 1.12,
+    "sure": 0.59,
     "better": true
    },
    {
     "group": "reuse",
     "level": "first",
-    "x": 1.05,
+    "x": 1.04,
     "sure": 0.54,
     "better": true
    },
    {
     "group": "reuse",
     "level": "reuse",
-    "x": 0.95,
+    "x": 0.96,
     "sure": 0.54,
     "better": false
    },
@@ -22420,8 +22526,8 @@
    {
     "group": "slot",
     "level": "13",
-    "x": 1.04,
-    "sure": 0.54,
+    "x": 1.03,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -22434,8 +22540,8 @@
    {
     "group": "slot",
     "level": "17",
-    "x": 0.99,
-    "sure": 0.51,
+    "x": 0.98,
+    "sure": 0.52,
     "better": false
    },
    {
@@ -22447,30 +22553,37 @@
    },
    {
     "group": "slot",
+    "level": "20",
+    "x": 1.02,
+    "sure": 0.52,
+    "better": true
+   },
+   {
+    "group": "slot",
     "level": "21",
-    "x": 1.0,
-    "sure": 0.5,
+    "x": 0.99,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "sound",
     "level": "attached",
     "x": 1.02,
-    "sure": 0.52,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "sound",
     "level": "sound",
     "x": 0.98,
-    "sure": 0.52,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "source",
     "level": "bank",
-    "x": 0.97,
-    "sure": 0.52,
+    "x": 1.0,
+    "sure": 0.5,
     "better": false
    },
    {
@@ -22483,43 +22596,43 @@
    {
     "group": "source",
     "level": "trend",
-    "x": 1.04,
-    "sure": 0.53,
+    "x": 1.02,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "style",
     "level": "list",
-    "x": 1.08,
-    "sure": 0.56,
+    "x": 1.1,
+    "sure": 0.58,
     "better": true
    },
    {
     "group": "style",
     "level": "pov",
-    "x": 0.98,
-    "sure": 0.52,
+    "x": 0.96,
+    "sure": 0.53,
     "better": false
    },
    {
     "group": "style",
     "level": "question",
     "x": 0.94,
-    "sure": 0.55,
+    "sure": 0.54,
     "better": false
    },
    {
     "group": "topic",
     "level": "b03",
     "x": 1.06,
-    "sure": 0.54,
+    "sure": 0.53,
     "better": true
    },
    {
     "group": "topic",
     "level": "f03",
-    "x": 1.06,
-    "sure": 0.54,
+    "x": 1.05,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -22553,8 +22666,8 @@
    {
     "group": "topic",
     "level": "s04",
-    "x": 1.05,
-    "sure": 0.53,
+    "x": 1.04,
+    "sure": 0.52,
     "better": true
    },
    {
@@ -22580,6 +22693,13 @@
    },
    {
     "group": "topic",
+    "level": "t21",
+    "x": 1.05,
+    "sure": 0.53,
+    "better": true
+   },
+   {
+    "group": "topic",
     "level": "t23",
     "x": 1.03,
     "sure": 0.52,
@@ -22588,14 +22708,14 @@
    {
     "group": "topic",
     "level": "t24",
-    "x": 0.97,
-    "sure": 0.52,
+    "x": 0.98,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "t30",
-    "x": 1.02,
+    "x": 1.01,
     "sure": 0.51,
     "better": true
    },
@@ -22608,22 +22728,29 @@
    },
    {
     "group": "topic",
+    "level": "x002",
+    "x": 0.97,
+    "sure": 0.52,
+    "better": false
+   },
+   {
+    "group": "topic",
     "level": "x013",
     "x": 1.06,
-    "sure": 0.54,
+    "sure": 0.53,
     "better": true
    },
    {
     "group": "voice",
     "level": "none",
-    "x": 0.92,
+    "x": 0.93,
     "sure": 0.56,
     "better": false
    },
    {
     "group": "voice",
     "level": "voice",
-    "x": 1.09,
+    "x": 1.08,
     "sure": 0.56,
     "better": true
    }
@@ -22666,5 +22793,21 @@
   "summary": "Stick to active downhill snowboarding on snow, avoiding off-slope settings, passive chairlift rides with reversed motion, and idioms that cause literal AI hallucinations.",
   "updated": "2026-11-27T16:04:07.514992+11:00",
   "binned_total": 2
- }
+ },
+ "analyst": {
+  "date": "2026-11-30",
+  "insights": [
+   "Early signs: real footage of Conor beats the animated clips (about x1.12 vs x0.89), so use his own clips wherever he has them.",
+   "Early signs: list-style reels (x1.1) and reels with a voiceover (x1.08) gain more followers, while question-style reels (x0.94) and silent reels (x0.93) lag, and 3 of the 5 worst reels were questions.",
+   "Early signs: fix-it topics for new riders, like falling, a board that won't turn and powder, do better than snow-life stories (x0.95), and freestyle and first-timer content are slightly up (x1.04 each)."
+  ],
+  "focus": "Next week, lean into voiced, list-style reels using Conor's real footage, covering a new rider's problem (turning, falling, powder), and ease off question hooks, silent clips and snow-life topics.",
+  "added": [
+   "a001",
+   "a002",
+   "a003",
+   "a004"
+  ]
+ },
+ "last_batch": "2026-11-30T01:16:51.767535+11:00"
 }
