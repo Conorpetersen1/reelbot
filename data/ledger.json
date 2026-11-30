@@ -4309,7 +4309,7 @@
      "note": "Clear problem and fix structure; character directly demonstrates the stacked hip and flexed ankle posture described."
     },
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a",
     "style": "list",
     "variation": {
@@ -4324,7 +4324,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "17998599585101263",
+    "posted_at": "2026-11-30T22:01:43.070798+11:00"
    }
   ],
   "2026-12-01": [
@@ -18877,7 +18879,7 @@
    "clip": "1TBUlzgpClWZQBCS3S8Im1J6akIhkEQ3L",
    "cta": "share",
    "voiceover": "Beginner's guide to deep Japow. Step one, push the board ahead. Step two, get buried to the goggles.",
-   "insights_at": "2026-11-30T21:01:33.492708+11:00",
+   "insights_at": "2026-11-30T22:02:29.229910+11:00",
    "permalink": "https://www.instagram.com/reel/DgQmSRIBFRH/",
    "series": [
     [
@@ -19362,6 +19364,13 @@
      1420,
      1,
      1
+    ],
+    [
+     62.02,
+     2070,
+     1420,
+     1,
+     1
     ]
    ],
    "alerted": [
@@ -19399,7 +19408,7 @@
    "clip": "1AmrLrSR682mNgEKTS0oUhOCmaIKHC7da",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-11-30T21:01:35.256221+11:00",
+   "insights_at": "2026-11-30T22:02:30.142497+11:00",
    "permalink": "https://www.instagram.com/reel/DgQtKnOBEa1/",
    "series": [
     [
@@ -19877,6 +19886,13 @@
      2012,
      0,
      3
+    ],
+    [
+     61.02,
+     2968,
+     2012,
+     0,
+     3
     ]
    ],
    "alerted": [
@@ -19914,7 +19930,7 @@
    "clip": "1gPvKkeKKWzjyzTVCaJLRTem1GHK2U_vk#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-11-30T21:01:36.418144+11:00",
+   "insights_at": "2026-11-30T22:02:30.943931+11:00",
    "permalink": "https://www.instagram.com/reel/DgRInMtBHh4/",
    "series": [
     [
@@ -20364,6 +20380,13 @@
      1959,
      0,
      0
+    ],
+    [
+     57.02,
+     3064,
+     1959,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -20401,7 +20424,7 @@
    "clip": "19pO01gmAPVPwSma8p8fnmQ3FnqmoMw2h#0",
    "cta": "follow",
    "voiceover": "Camera just got a haircut. Pow day, zero personal space. Yeah, that's the deal on a pow day, no personal space at all, mate.",
-   "insights_at": "2026-11-30T21:01:37.382402+11:00",
+   "insights_at": "2026-11-30T22:02:31.782914+11:00",
    "permalink": "https://www.instagram.com/reel/DgRx0PxqCf-/",
    "series": [
     [
@@ -20802,6 +20825,13 @@
      1576,
      0,
      0
+    ],
+    [
+     51.02,
+     1819,
+     1576,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -20841,7 +20871,7 @@
    "clip": "1MOKWz0m3YYQwISnuZTvCvbYXw0biMB0R",
    "cta": "save",
    "voiceover": "Taking mates to the boring run. New skill, old terrain. Learning heelside? Use an easy run. Easy ground keeps it fun.",
-   "insights_at": "2026-11-30T21:01:38.722711+11:00",
+   "insights_at": "2026-11-30T22:02:32.744835+11:00",
    "permalink": "https://www.instagram.com/reel/DgTR8sQBTOH/",
    "series": [
     [
@@ -21130,6 +21160,13 @@
      416,
      0,
      0
+    ],
+    [
+     37.02,
+     491,
+     416,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -21142,14 +21179,14 @@
    "posted_at": "2026-11-29T12:01:33.857464+11:00",
    "file": "2026-11-29_2_x004.mp4",
    "insights": {
-    "views": 1846,
-    "reach": 1326,
+    "views": 1848,
+    "reach": 1327,
     "likes": 8,
     "comments": 0,
     "shares": 5,
     "saved": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 5772,
+    "ig_reels_avg_watch_time": 5775,
     "reels_skip_rate": 36.1
    },
    "category": "tip",
@@ -21164,7 +21201,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "save",
    "voiceover": "Powder's basically a beanbag, right? Meanwhile my quads are begging me to stop. Push the board ahead, core engaged.",
-   "insights_at": "2026-11-30T21:01:39.749442+11:00",
+   "insights_at": "2026-11-30T22:02:33.599529+11:00",
    "permalink": "https://www.instagram.com/reel/DgTmjDSALIn/",
    "series": [
     [
@@ -21432,6 +21469,13 @@
      1326,
      5,
      0
+    ],
+    [
+     34.02,
+     1848,
+     1327,
+     5,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -21466,7 +21510,7 @@
    "clip": "1o2oTrn_xNH1xBbdmml6XJFXnbnjGkhZW#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-11-30T21:01:40.766135+11:00",
+   "insights_at": "2026-11-30T22:02:34.375304+11:00",
    "permalink": "https://www.instagram.com/reel/DgUCDassdcb/",
    "series": [
     [
@@ -21706,6 +21750,13 @@
      1617,
      4,
      1
+    ],
+    [
+     30.01,
+     2374,
+     1617,
+     4,
+     1
     ]
    ],
    "est_follows": 0.0,
@@ -21748,7 +21799,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-11-30T21:01:42.052528+11:00",
+   "insights_at": "2026-11-30T22:02:35.315161+11:00",
    "permalink": "https://www.instagram.com/reel/DgUWm3cIS9S/",
    "series": [
     [
@@ -21967,6 +22018,13 @@
      812,
      0,
      0
+    ],
+    [
+     27.02,
+     955,
+     812,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -22001,7 +22059,7 @@
    "clip": "1XW_t12F-_kKpPdryEt-GCkiDBhitnsKo#0",
    "cta": "share",
    "voiceover": "How instructors ride when someone's filming. Suddenly every turn is textbook. Ask me about the other forty runs.",
-   "insights_at": "2026-11-30T21:01:43.160472+11:00",
+   "insights_at": "2026-11-30T22:02:36.086741+11:00",
    "permalink": "https://www.instagram.com/reel/DgUkbvjhPGE/",
    "series": [
     [
@@ -22199,6 +22257,13 @@
      1650,
      0,
      0
+    ],
+    [
+     25.02,
+     2674,
+     1650,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -22214,15 +22279,15 @@
    "posted_at": "2026-11-30T13:02:22.605792+11:00",
    "file": "2026-11-30_1_m7e2ce2.mp4",
    "insights": {
-    "views": 1616,
-    "reach": 1216,
+    "views": 1623,
+    "reach": 1219,
     "likes": 8,
     "comments": 1,
     "shares": 0,
     "saved": 0,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 4881,
-    "reels_skip_rate": 47.5
+    "ig_reels_avg_watch_time": 4890,
+    "reels_skip_rate": 47.3
    },
    "category": "moment",
    "style": "question",
@@ -22236,7 +22301,7 @@
    "clip": "1vcAYzTU8AmY2q956WmaxpzRNrlxZUKdL#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-11-30T21:01:44.100908+11:00",
+   "insights_at": "2026-11-30T22:02:37.312990+11:00",
    "permalink": "https://www.instagram.com/reel/DgWSS_uORWt/",
    "series": [
     [
@@ -22308,6 +22373,13 @@
      1216,
      0,
      0
+    ],
+    [
+     9.01,
+     1623,
+     1219,
+     0,
+     0
     ]
    ]
   },
@@ -22319,15 +22391,15 @@
    "posted_at": "2026-11-30T16:01:31.393886+11:00",
    "file": "2026-11-30_2_t30.mp4",
    "insights": {
-    "views": 1458,
+    "views": 1460,
     "reach": 1083,
     "likes": 6,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 5583,
-    "reels_skip_rate": 40.1
+    "ig_reels_avg_watch_time": 5584,
+    "reels_skip_rate": 40.2
    },
    "category": "tip",
    "style": "question",
@@ -22346,7 +22418,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "follow",
    "voiceover": "Trying switch for the first time? Skip the turns. Falling leaf first. Easy terrain, eyes up, stay centred.",
-   "insights_at": "2026-11-30T21:01:44.951887+11:00",
+   "insights_at": "2026-11-30T22:02:38.258790+11:00",
    "permalink": "https://www.instagram.com/reel/DgWmzmdhv3P/",
    "series": [
     [
@@ -22397,6 +22469,13 @@
      1083,
      1,
      3
+    ],
+    [
+     6.02,
+     1460,
+     1083,
+     1,
+     3
     ]
    ],
    "est_follows": 0.0
@@ -22409,15 +22488,15 @@
    "posted_at": "2026-11-30T18:01:57.394458+11:00",
    "file": "2026-11-30_3_t24.mp4",
    "insights": {
-    "views": 1233,
-    "reach": 899,
+    "views": 1395,
+    "reach": 1073,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 6754,
-    "reels_skip_rate": 28.9
+    "ig_reels_avg_watch_time": 7566,
+    "reels_skip_rate": 30.7
    },
    "category": "tip",
    "style": "list",
@@ -22436,7 +22515,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "follow",
    "voiceover": "I'm not nervous about the park. Also me, checking every feature twice. Looking first isn't scared, it's smart. Then start small and wait your turn.",
-   "insights_at": "2026-11-30T21:01:46.052002+11:00",
+   "insights_at": "2026-11-30T22:02:39.705501+11:00",
    "permalink": "https://www.instagram.com/reel/DgW0k7qtmlX/",
    "series": [
     [
@@ -22466,6 +22545,13 @@
      899,
      0,
      0
+    ],
+    [
+     4.01,
+     1395,
+     1073,
+     0,
+     0
     ]
    ]
   },
@@ -22477,15 +22563,15 @@
    "posted_at": "2026-11-30T20:02:10.270580+11:00",
    "file": "2026-11-30_4_m9e5984.mp4",
    "insights": {
-    "views": 162,
-    "reach": 99,
+    "views": 175,
+    "reach": 117,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4906,
-    "reels_skip_rate": 35.5
+    "ig_reels_avg_watch_time": 5031,
+    "reels_skip_rate": 37.8
    },
    "category": "moment",
    "style": "question",
@@ -22499,7 +22585,7 @@
    "clip": "15s-3qEh5lBKkO9-NnMs2Jtu2SAHYfzlE#0",
    "cta": "share",
    "voiceover": "Everyone's like, wow, what a view. Meanwhile me, I'm just wondering, is it snowing at the hill yet?",
-   "insights_at": "2026-11-30T21:01:47.499104+11:00",
+   "insights_at": "2026-11-30T22:02:40.591171+11:00",
    "permalink": "https://www.instagram.com/reel/DgXCVmIMRG8/",
    "series": [
     [
@@ -22513,6 +22599,60 @@
      0.99,
      162,
      99,
+     0,
+     0
+    ],
+    [
+     2.01,
+     175,
+     117,
+     0,
+     0
+    ]
+   ]
+  },
+  "17998599585101263": {
+   "topic": "t01",
+   "kind": "ai",
+   "hook": "The toeside mistake I see every lesson",
+   "date": "2026-11-30",
+   "posted_at": "2026-11-30T22:01:43.070798+11:00",
+   "file": "2026-11-30_5_t01.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "list",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "21:30",
+   "variation": {
+    "zoom": 1.11,
+    "pan": 0.85,
+    "mirror": true,
+    "speed": 0.9
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a",
+   "fit": 3,
+   "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-11-30T22:02:41.453528+11:00",
+   "permalink": "https://www.instagram.com/reel/DgXQBIQzynp/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -22778,7 +22918,8 @@
   "2026-11-30 16:29 Notification sent: 🗓️ Weekly 1-minute check: Instagram Account Status",
   "2026-11-30 16:29 Notification sent: 📌 Drop this week's follows screenshot into Drive › insights: Instagram a",
   "2026-11-30 18:02 Posted trial reel 2026-11-30_3_t24.mp4 -> 18655635526063069",
-  "2026-11-30 20:03 Posted trial reel 2026-11-30_4_m9e5984.mp4 -> 18056884466615519"
+  "2026-11-30 20:03 Posted trial reel 2026-11-30_4_m9e5984.mp4 -> 18056884466615519",
+  "2026-11-30 22:02 Posted trial reel 2026-11-30_5_t01.mp4 -> 17998599585101263"
  ],
  "fal_spend": {
   "2026-11": 26.3
@@ -23607,9 +23748,13 @@
   [
    "2026-11-30T21:01+11:00",
    949
+  ],
+  [
+   "2026-11-30T22:02+11:00",
+   949
   ]
  ],
- "publish_heartbeat": "2026-11-30T21:01:31.253197+11:00",
+ "publish_heartbeat": "2026-11-30T22:01:43.070798+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
