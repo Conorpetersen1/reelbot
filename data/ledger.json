@@ -4970,7 +4970,7 @@
      "note": "Engaging counterintuitive hook that fits the casual warm-up pace of the video."
     },
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
     "style": "pov",
     "variation": {
@@ -4985,7 +4985,9 @@
     "sound_kind": "sound",
     "voiceover": "First park lap? Make it boring. Features change every morning, so take a slow run through first. Feels boring. That's the point.",
     "voice_name": "en-au-podcaster-2",
-    "source": "trend"
+    "source": "trend",
+    "media_id": "18152572384570678",
+    "posted_at": "2026-12-03T19:36:12.904402+11:00"
    }
   ],
   "2026-12-04": [
@@ -26601,7 +26603,7 @@
    "clip": "15s-3qEh5lBKkO9-NnMs2Jtu2SAHYfzlE#0",
    "cta": "share",
    "voiceover": "Everyone's like, wow, what a view. Meanwhile me, I'm just wondering, is it snowing at the hill yet?",
-   "insights_at": "2026-12-03T19:01:33.594742+11:00",
+   "insights_at": "2026-12-03T19:37:00.257186+11:00",
    "permalink": "https://www.instagram.com/reel/DgXCVmIMRG8/",
    "series": [
     [
@@ -27128,6 +27130,13 @@
      132,
      0,
      0
+    ],
+    [
+     71.58,
+     194,
+     132,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -27167,7 +27176,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:35.006626+11:00",
+   "insights_at": "2026-12-03T19:37:00.797315+11:00",
    "permalink": "https://www.instagram.com/reel/DgXQBIQzynp/",
    "series": [
     [
@@ -27680,6 +27689,13 @@
      215,
      0,
      0
+    ],
+    [
+     69.59,
+     267,
+     215,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -27714,7 +27730,7 @@
    "clip": "1DQP0UolRvpYbROvWx6xOc8nELfjEnxVR#0",
    "cta": "share",
    "voiceover": "Riding powder without nosediving? Don't just lean back. Push the board ahead as you hit the deep stuff. Keep it flowing, edging matters less in pow.",
-   "insights_at": "2026-12-03T19:01:36.064734+11:00",
+   "insights_at": "2026-12-03T19:37:01.470540+11:00",
    "permalink": "https://www.instagram.com/reel/DgYUrfiJeB-/",
    "series": [
     [
@@ -28150,6 +28166,13 @@
      1571,
      1,
      0
+    ],
+    [
+     59.59,
+     2259,
+     1571,
+     1,
+     0
     ]
    ],
    "alerted": [
@@ -28187,7 +28210,7 @@
    "clip": "1gI21fcS5IU7oCaUtZVjLIDZ-seVhNaKo#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:36.930125+11:00",
+   "insights_at": "2026-12-03T19:37:01.992347+11:00",
    "permalink": "https://www.instagram.com/reel/DgYbiv9PTFD/",
    "series": [
     [
@@ -28616,6 +28639,13 @@
      466,
      0,
      0
+    ],
+    [
+     58.59,
+     594,
+     466,
+     0,
+     0
     ]
    ],
    "est_follows": 0.07
@@ -28640,7 +28670,7 @@
    "clip": "1qFIyGKA9tvXG8uS3bjxuZc1v4yR2zYA9",
    "cta": "save",
    "voiceover": "How seasonnaires move on day ninety. Three hours sleep, still first lift. Legs running purely on vibes.",
-   "insights_at": "2026-12-03T19:01:40.693831+11:00",
+   "insights_at": "2026-12-03T19:37:04.626449+11:00",
    "permalink": "https://www.instagram.com/reel/DgY3AegJboB/",
    "series": [
     [
@@ -29041,6 +29071,13 @@
      0,
      0,
      0
+    ],
+    [
+     54.59,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "est_follows": 0.19
@@ -29075,7 +29112,7 @@
    "clip": "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH",
    "cta": "save",
    "voiceover": "Stop hiding in a squat. Rise up to let the old edge go, re-centre over the board, stay loose, not locked in a squat.",
-   "insights_at": "2026-12-03T19:01:41.582445+11:00",
+   "insights_at": "2026-12-03T19:37:05.110007+11:00",
    "permalink": "https://www.instagram.com/reel/DgZZWTRANXm/",
    "series": [
     [
@@ -29441,6 +29478,13 @@
      411,
      0,
      1
+    ],
+    [
+     49.59,
+     524,
+     411,
+     0,
+     1
     ]
    ],
    "est_follows": 0.01
@@ -29475,7 +29519,7 @@
    "clip": "1D4YBOdN1K8fuJAV6-2ERT1KdV9P1uAp7",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:42.509699+11:00",
+   "insights_at": "2026-12-03T19:37:06.741605+11:00",
    "permalink": "https://www.instagram.com/reel/DgZnEpBtMGw/",
    "series": [
     [
@@ -29820,6 +29864,13 @@
      173,
      0,
      0
+    ],
+    [
+     47.59,
+     206,
+     173,
+     0,
+     0
     ]
    ],
    "est_follows": 0.03
@@ -29854,7 +29905,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "save",
    "voiceover": "Turns skidding? Quit doing this. Stop pushing the board round. Sink into the turn instead. It should feel smooth, not shoved.",
-   "insights_at": "2026-12-03T19:01:43.555359+11:00",
+   "insights_at": "2026-12-03T19:37:07.280961+11:00",
    "permalink": "https://www.instagram.com/reel/Dga5iCmR0gr/",
    "series": [
     [
@@ -30115,6 +30166,13 @@
      438,
      0,
      0
+    ],
+    [
+     35.58,
+     606,
+     438,
+     0,
+     0
     ]
    ],
    "est_follows": 0.07
@@ -30139,7 +30197,7 @@
    "clip": "12Pr_jyt_lZ_u0rymOv84H-wTAwCvOygR#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:47.688300+11:00",
+   "insights_at": "2026-12-03T19:37:09.889530+11:00",
    "permalink": "https://www.instagram.com/reel/DgbU8XJBaDq/",
    "series": [
     [
@@ -30372,6 +30430,13 @@
      0,
      0,
      0
+    ],
+    [
+     31.59,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -30409,7 +30474,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "Mate says just follow me, it's easy. I'm like, that's what works for you, mate. A lesson fixes what's going wrong.",
-   "insights_at": "2026-12-03T19:01:48.419054+11:00",
+   "insights_at": "2026-12-03T19:37:10.487073+11:00",
    "permalink": "https://www.instagram.com/reel/DgbbzbHwzvx/",
    "series": [
     [
@@ -30635,6 +30700,13 @@
      293,
      0,
      0
+    ],
+    [
+     30.59,
+     404,
+     293,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -30647,7 +30719,7 @@
    "posted_at": "2026-12-02T18:01:41.403525+11:00",
    "file": "2026-12-02_4_md3b419.mp4",
    "insights": {
-    "views": 1561,
+    "views": 1562,
     "reach": 1083,
     "likes": 7,
     "comments": 1,
@@ -30655,7 +30727,7 @@
     "saved": 0,
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 5553,
-    "reels_skip_rate": 39.2
+    "reels_skip_rate": 39.1
    },
    "category": "moment",
    "style": "question",
@@ -30669,7 +30741,7 @@
    "clip": "1fYpin2GFdhBhnWYY4Ldt_L2X4RqEoNc7#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:49.373922+11:00",
+   "insights_at": "2026-12-03T19:37:11.026173+11:00",
    "permalink": "https://www.instagram.com/reel/Dgb-I8chK-2/",
    "series": [
     [
@@ -30853,6 +30925,13 @@
      1083,
      0,
      0
+    ],
+    [
+     25.59,
+     1562,
+     1083,
+     0,
+     0
     ]
    ],
    "est_follows": 0.04
@@ -30887,7 +30966,7 @@
    "clip": "1jAqvwgOL9q5_y__rNHinCYFCEXK1M1Pu",
    "cta": "share",
    "voiceover": "Seasonnaires on a clear Yotei day. Camera roll, ninety percent one volcano. Lap count, still one.",
-   "insights_at": "2026-12-03T19:01:50.358504+11:00",
+   "insights_at": "2026-12-03T19:37:11.610926+11:00",
    "permalink": "https://www.instagram.com/reel/DgcZno9C5Z-/",
    "series": [
     [
@@ -31043,6 +31122,13 @@
      136,
      0,
      0
+    ],
+    [
+     21.59,
+     170,
+     136,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -31055,15 +31141,15 @@
    "posted_at": "2026-12-03T09:01:43.484650+11:00",
    "file": "2026-12-03_1_ma1f74f.mp4",
    "insights": {
-    "views": 618,
-    "reach": 495,
+    "views": 640,
+    "reach": 502,
     "likes": 16,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 3917,
-    "reels_skip_rate": 54.4
+    "ig_reels_avg_watch_time": 4007,
+    "reels_skip_rate": 53.7
    },
    "category": "moment",
    "style": "pov",
@@ -31077,7 +31163,7 @@
    "clip": "12UMIaA61TUn85TvDqegh6WZcXQo5tsw2#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:51.339985+11:00",
+   "insights_at": "2026-12-03T19:37:12.160804+11:00",
    "permalink": "https://www.instagram.com/reel/DgdlKZ5RCky/",
    "series": [
     [
@@ -31156,6 +31242,13 @@
      495,
      0,
      0
+    ],
+    [
+     10.59,
+     640,
+     502,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -31169,14 +31262,14 @@
    "file": "2026-12-03_2_m369a91.mp4",
    "insights": {
     "views": 321,
-    "reach": 234,
+    "reach": 235,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4589,
-    "reels_skip_rate": 54.5
+    "ig_reels_avg_watch_time": 4575,
+    "reels_skip_rate": 54.9
    },
    "category": "moment",
    "style": "pov",
@@ -31190,7 +31283,7 @@
    "clip": "1I695ufy43EBZAupEW87hqtNiAMh0a_nE#0",
    "cta": "share",
    "voiceover": "Swap your commute for this? Ski town rush hour, mate. Nobody here is in a hurry.",
-   "insights_at": "2026-12-03T19:01:52.089597+11:00",
+   "insights_at": "2026-12-03T19:37:12.692740+11:00",
    "permalink": "https://www.instagram.com/reel/Dgd5vCEtVAA/",
    "series": [
     [
@@ -31248,6 +31341,13 @@
      234,
      0,
      0
+    ],
+    [
+     7.59,
+     321,
+     235,
+     0,
+     0
     ]
    ]
   },
@@ -31259,15 +31359,15 @@
    "posted_at": "2026-12-03T16:01:51.534113+11:00",
    "file": "2026-12-03_3_a001.mp4",
    "insights": {
-    "views": 578,
-    "reach": 446,
+    "views": 638,
+    "reach": 500,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4477,
-    "reels_skip_rate": 52.2
+    "ig_reels_avg_watch_time": 4628,
+    "reels_skip_rate": 51.5
    },
    "category": "tip",
    "style": "pov",
@@ -31281,7 +31381,7 @@
    "clip": "16OPekT_KNYO2-kN9xPYyfxp0WXCA8EJe",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-03T19:01:52.839997+11:00",
+   "insights_at": "2026-12-03T19:37:13.169559+11:00",
    "permalink": "https://www.instagram.com/reel/DgeVOXxCeyx/",
    "series": [
     [
@@ -31311,6 +31411,13 @@
      446,
      0,
      0
+    ],
+    [
+     3.59,
+     638,
+     500,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -31323,15 +31430,15 @@
    "posted_at": "2026-12-03T18:01:42.266530+11:00",
    "file": "2026-12-03_4_a003.mp4",
    "insights": {
-    "views": 171,
-    "reach": 111,
-    "likes": 0,
+    "views": 274,
+    "reach": 145,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6475,
-    "reels_skip_rate": 36
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6543,
+    "reels_skip_rate": 28.2
    },
    "category": "tip",
    "style": "question",
@@ -31345,7 +31452,7 @@
    "clip": "1PbzrFwLxeWPvkn-fI79e0EgqP8Y5wuXy",
    "cta": "follow",
    "voiceover": "Powder doesn't care about your edges. Edging matters less in deep snow. Push the board ahead, let it glide. Relax, it's doing the work.",
-   "insights_at": "2026-12-03T19:01:53.750009+11:00",
+   "insights_at": "2026-12-03T19:37:13.877317+11:00",
    "permalink": "https://www.instagram.com/reel/Dgei8CuPDHt/",
    "series": [
     [
@@ -31361,6 +31468,60 @@
      111,
      0,
      1
+    ],
+    [
+     1.59,
+     274,
+     145,
+     0,
+     1
+    ]
+   ]
+  },
+  "18152572384570678": {
+   "topic": "x002",
+   "kind": "ai",
+   "hook": "Your first park lap should be boring",
+   "date": "2026-12-03",
+   "posted_at": "2026-12-03T19:36:12.904402+11:00",
+   "file": "2026-12-03_5_x002.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "19:30",
+   "variation": {
+    "zoom": 1.08,
+    "pan": 0.15,
+    "mirror": true,
+    "speed": 0.95
+   },
+   "source": "trend",
+   "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
+   "fit": 3,
+   "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
+   "cta": "follow",
+   "voiceover": "First park lap? Make it boring. Features change every morning, so take a slow run through first. Feels boring. That's the point.",
+   "insights_at": "2026-12-03T19:37:14.416024+11:00",
+   "permalink": "https://www.instagram.com/reel/DgetwLbsUiX/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -31659,7 +31820,8 @@
   "2026-12-03 16:04 Updated insights for 50 reels",
   "2026-12-03 16:04 Mascot clip t08_20261122_04.mp4: winner, 2 extra uses",
   "2026-12-03 16:17 Queued 5 reels for 2026-12-04: ['x013', 'm20e748', 't23', 'x003', 'mec3683']",
-  "2026-12-03 18:02 Posted trial reel 2026-12-03_4_a003.mp4 -> 18363380569171879"
+  "2026-12-03 18:02 Posted trial reel 2026-12-03_4_a003.mp4 -> 18363380569171879",
+  "2026-12-03 19:36 Posted trial reel 2026-12-03_5_x002.mp4 -> 18152572384570678"
  ],
  "fal_spend": {
   "2026-11": 26.3
@@ -32780,9 +32942,13 @@
   [
    "2026-12-03T19:01+11:00",
    953
+  ],
+  [
+   "2026-12-03T19:37+11:00",
+   953
   ]
  ],
- "publish_heartbeat": "2026-12-03T19:01:32.501325+11:00",
+ "publish_heartbeat": "2026-12-03T19:36:12.904402+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
