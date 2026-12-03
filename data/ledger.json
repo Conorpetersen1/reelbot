@@ -4882,7 +4882,7 @@
      "note": "Good mechanical advice matching the turn shape, though voice is quite dry."
     },
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a",
     "style": "pov",
     "variation": {},
@@ -4892,7 +4892,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "analyst"
+    "source": "analyst",
+    "media_id": "18031361306702441",
+    "posted_at": "2026-12-03T16:01:51.534113+11:00"
    },
    {
     "date": "2026-12-03",
@@ -25816,7 +25818,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "follow",
    "voiceover": "I'm not nervous about the park. Also me, checking every feature twice. Looking first isn't scared, it's smart. Then start small and wait your turn.",
-   "insights_at": "2026-12-03T15:01:40.910865+11:00",
+   "insights_at": "2026-12-03T16:02:33.216791+11:00",
    "permalink": "https://www.instagram.com/reel/DgW0k7qtmlX/",
    "series": [
     [
@@ -26329,6 +26331,13 @@
      1305,
      0,
      0
+    ],
+    [
+     70.02,
+     1673,
+     1305,
+     0,
+     0
     ]
    ],
    "est_follows": 0.73
@@ -26363,7 +26372,7 @@
    "clip": "15s-3qEh5lBKkO9-NnMs2Jtu2SAHYfzlE#0",
    "cta": "share",
    "voiceover": "Everyone's like, wow, what a view. Meanwhile me, I'm just wondering, is it snowing at the hill yet?",
-   "insights_at": "2026-12-03T15:01:43.156149+11:00",
+   "insights_at": "2026-12-03T16:02:34.132849+11:00",
    "permalink": "https://www.instagram.com/reel/DgXCVmIMRG8/",
    "series": [
     [
@@ -26862,6 +26871,13 @@
      132,
      0,
      0
+    ],
+    [
+     68.01,
+     194,
+     132,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -26901,7 +26917,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:01:44.002789+11:00",
+   "insights_at": "2026-12-03T16:02:34.819442+11:00",
    "permalink": "https://www.instagram.com/reel/DgXQBIQzynp/",
    "series": [
     [
@@ -27386,6 +27402,13 @@
      215,
      0,
      0
+    ],
+    [
+     66.02,
+     267,
+     215,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -27420,7 +27443,7 @@
    "clip": "1DQP0UolRvpYbROvWx6xOc8nELfjEnxVR#0",
    "cta": "share",
    "voiceover": "Riding powder without nosediving? Don't just lean back. Push the board ahead as you hit the deep stuff. Keep it flowing, edging matters less in pow.",
-   "insights_at": "2026-12-03T15:01:44.917182+11:00",
+   "insights_at": "2026-12-03T16:02:35.549610+11:00",
    "permalink": "https://www.instagram.com/reel/DgYUrfiJeB-/",
    "series": [
     [
@@ -27828,6 +27851,13 @@
      1571,
      1,
      0
+    ],
+    [
+     56.02,
+     2259,
+     1571,
+     1,
+     0
     ]
    ],
    "alerted": [
@@ -27865,7 +27895,7 @@
    "clip": "1gI21fcS5IU7oCaUtZVjLIDZ-seVhNaKo#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:01:46.222809+11:00",
+   "insights_at": "2026-12-03T16:02:36.343387+11:00",
    "permalink": "https://www.instagram.com/reel/DgYbiv9PTFD/",
    "series": [
     [
@@ -28266,6 +28296,13 @@
      466,
      0,
      0
+    ],
+    [
+     55.02,
+     594,
+     466,
+     0,
+     0
     ]
    ],
    "est_follows": 0.07
@@ -28290,7 +28327,7 @@
    "clip": "1qFIyGKA9tvXG8uS3bjxuZc1v4yR2zYA9",
    "cta": "save",
    "voiceover": "How seasonnaires move on day ninety. Three hours sleep, still first lift. Legs running purely on vibes.",
-   "insights_at": "2026-12-03T15:01:53.545461+11:00",
+   "insights_at": "2026-12-03T16:02:40.972121+11:00",
    "permalink": "https://www.instagram.com/reel/DgY3AegJboB/",
    "series": [
     [
@@ -28663,6 +28700,13 @@
      0,
      0,
      0
+    ],
+    [
+     51.02,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "est_follows": 0.18
@@ -28697,7 +28741,7 @@
    "clip": "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH",
    "cta": "save",
    "voiceover": "Stop hiding in a squat. Rise up to let the old edge go, re-centre over the board, stay loose, not locked in a squat.",
-   "insights_at": "2026-12-03T15:01:54.414723+11:00",
+   "insights_at": "2026-12-03T16:02:41.840574+11:00",
    "permalink": "https://www.instagram.com/reel/DgZZWTRANXm/",
    "series": [
     [
@@ -29035,6 +29079,13 @@
      411,
      0,
      1
+    ],
+    [
+     46.02,
+     524,
+     411,
+     0,
+     1
     ]
    ],
    "est_follows": 0.01
@@ -29069,7 +29120,7 @@
    "clip": "1D4YBOdN1K8fuJAV6-2ERT1KdV9P1uAp7",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:01:55.564059+11:00",
+   "insights_at": "2026-12-03T16:02:42.706871+11:00",
    "permalink": "https://www.instagram.com/reel/DgZnEpBtMGw/",
    "series": [
     [
@@ -29386,6 +29437,13 @@
      173,
      0,
      0
+    ],
+    [
+     44.02,
+     206,
+     173,
+     0,
+     0
     ]
    ],
    "est_follows": 0.03
@@ -29420,7 +29478,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "save",
    "voiceover": "Turns skidding? Quit doing this. Stop pushing the board round. Sink into the turn instead. It should feel smooth, not shoved.",
-   "insights_at": "2026-12-03T15:01:56.331069+11:00",
+   "insights_at": "2026-12-03T16:02:43.417402+11:00",
    "permalink": "https://www.instagram.com/reel/Dga5iCmR0gr/",
    "series": [
     [
@@ -29653,6 +29711,13 @@
      435,
      0,
      0
+    ],
+    [
+     32.01,
+     601,
+     435,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -29677,7 +29742,7 @@
    "clip": "12Pr_jyt_lZ_u0rymOv84H-wTAwCvOygR#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:02:01.364856+11:00",
+   "insights_at": "2026-12-03T16:02:47.928690+11:00",
    "permalink": "https://www.instagram.com/reel/DgbU8XJBaDq/",
    "series": [
     [
@@ -29882,6 +29947,13 @@
      0,
      0,
      0
+    ],
+    [
+     28.02,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -29919,7 +29991,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "Mate says just follow me, it's easy. I'm like, that's what works for you, mate. A lesson fixes what's going wrong.",
-   "insights_at": "2026-12-03T15:02:03.135700+11:00",
+   "insights_at": "2026-12-03T16:02:48.835498+11:00",
    "permalink": "https://www.instagram.com/reel/DgbbzbHwzvx/",
    "series": [
     [
@@ -30117,6 +30189,13 @@
      293,
      0,
      0
+    ],
+    [
+     27.02,
+     404,
+     293,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -30129,14 +30208,14 @@
    "posted_at": "2026-12-02T18:01:41.403525+11:00",
    "file": "2026-12-02_4_md3b419.mp4",
    "insights": {
-    "views": 1527,
-    "reach": 1053,
+    "views": 1535,
+    "reach": 1058,
     "likes": 7,
     "comments": 1,
     "shares": 0,
     "saved": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 5565,
+    "ig_reels_avg_watch_time": 5563,
     "reels_skip_rate": 39.1
    },
    "category": "moment",
@@ -30151,7 +30230,7 @@
    "clip": "1fYpin2GFdhBhnWYY4Ldt_L2X4RqEoNc7#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:02:05.637524+11:00",
+   "insights_at": "2026-12-03T16:02:49.695323+11:00",
    "permalink": "https://www.instagram.com/reel/Dgb-I8chK-2/",
    "series": [
     [
@@ -30307,6 +30386,13 @@
      1053,
      0,
      0
+    ],
+    [
+     22.02,
+     1535,
+     1058,
+     0,
+     0
     ]
    ]
   },
@@ -30340,7 +30426,7 @@
    "clip": "1jAqvwgOL9q5_y__rNHinCYFCEXK1M1Pu",
    "cta": "share",
    "voiceover": "Seasonnaires on a clear Yotei day. Camera roll, ninety percent one volcano. Lap count, still one.",
-   "insights_at": "2026-12-03T15:02:06.465225+11:00",
+   "insights_at": "2026-12-03T16:02:50.463597+11:00",
    "permalink": "https://www.instagram.com/reel/DgcZno9C5Z-/",
    "series": [
     [
@@ -30468,6 +30554,13 @@
      133,
      0,
      0
+    ],
+    [
+     18.02,
+     165,
+     133,
+     0,
+     0
     ]
    ]
   },
@@ -30479,15 +30572,15 @@
    "posted_at": "2026-12-03T09:01:43.484650+11:00",
    "file": "2026-12-03_1_ma1f74f.mp4",
    "insights": {
-    "views": 547,
-    "reach": 435,
-    "likes": 14,
+    "views": 568,
+    "reach": 449,
+    "likes": 15,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 15,
-    "ig_reels_avg_watch_time": 3924,
-    "reels_skip_rate": 54.1
+    "total_interactions": 16,
+    "ig_reels_avg_watch_time": 3920,
+    "reels_skip_rate": 53.9
    },
    "category": "moment",
    "style": "pov",
@@ -30501,7 +30594,7 @@
    "clip": "12UMIaA61TUn85TvDqegh6WZcXQo5tsw2#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-03T15:02:07.868342+11:00",
+   "insights_at": "2026-12-03T16:02:52.577089+11:00",
    "permalink": "https://www.instagram.com/reel/DgdlKZ5RCky/",
    "series": [
     [
@@ -30552,6 +30645,13 @@
      435,
      0,
      0
+    ],
+    [
+     7.02,
+     568,
+     449,
+     0,
+     0
     ]
    ]
   },
@@ -30563,15 +30663,15 @@
    "posted_at": "2026-12-03T12:01:41.056844+11:00",
    "file": "2026-12-03_2_m369a91.mp4",
    "insights": {
-    "views": 278,
-    "reach": 196,
+    "views": 316,
+    "reach": 220,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4463,
-    "reels_skip_rate": 55.4
+    "ig_reels_avg_watch_time": 4603,
+    "reels_skip_rate": 54.1
    },
    "category": "moment",
    "style": "pov",
@@ -30585,7 +30685,7 @@
    "clip": "1I695ufy43EBZAupEW87hqtNiAMh0a_nE#0",
    "cta": "share",
    "voiceover": "Swap your commute for this? Ski town rush hour, mate. Nobody here is in a hurry.",
-   "insights_at": "2026-12-03T15:02:09.028038+11:00",
+   "insights_at": "2026-12-03T16:02:53.337649+11:00",
    "permalink": "https://www.instagram.com/reel/Dgd5vCEtVAA/",
    "series": [
     [
@@ -30613,6 +30713,55 @@
      3.01,
      278,
      196,
+     0,
+     0
+    ],
+    [
+     4.02,
+     316,
+     220,
+     0,
+     0
+    ]
+   ]
+  },
+  "18031361306702441": {
+   "topic": "a001",
+   "kind": "ai",
+   "hook": "Your top half can't turn it alone",
+   "date": "2026-12-03",
+   "posted_at": "2026-12-03T16:01:51.534113+11:00",
+   "file": "2026-12-03_3_a001.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {},
+   "source": "analyst",
+   "sound": "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a",
+   "fit": 3,
+   "clip": "16OPekT_KNYO2-kN9xPYyfxp0WXCA8EJe",
+   "cta": "follow",
+   "voiceover": null,
+   "insights_at": "2026-12-03T16:02:54.721797+11:00",
+   "permalink": "https://www.instagram.com/reel/DgeVOXxCeyx/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -30907,7 +31056,8 @@
   "2026-12-02 18:02 Posted trial reel 2026-12-02_4_md3b419.mp4 -> 18081250763775738",
   "2026-12-02 22:02 Posted trial reel 2026-12-02_5_n11.mp4 -> 17922842949527724",
   "2026-12-03 09:02 Posted trial reel 2026-12-03_1_ma1f74f.mp4 -> 18116152061176826",
-  "2026-12-03 12:02 Posted trial reel 2026-12-03_2_m369a91.mp4 -> 17972308281211585"
+  "2026-12-03 12:02 Posted trial reel 2026-12-03_2_m369a91.mp4 -> 17972308281211585",
+  "2026-12-03 16:02 Posted trial reel 2026-12-03_3_a001.mp4 -> 18031361306702441"
  ],
  "fal_spend": {
   "2026-11": 26.3
@@ -32012,9 +32162,13 @@
   [
    "2026-12-03T15:02+11:00",
    952
+  ],
+  [
+   "2026-12-03T16:02+11:00",
+   953
   ]
  ],
- "publish_heartbeat": "2026-12-03T15:01:35.428016+11:00",
+ "publish_heartbeat": "2026-12-03T16:01:51.534113+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
