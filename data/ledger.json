@@ -5207,7 +5207,7 @@
      "note": "Classic self-deprecating Me vs Also Me format that nails Conor's style and fits the instant tree tangle."
     },
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - eye of ra - purc.m4a",
     "style": "question",
     "variation": {},
@@ -5217,7 +5217,9 @@
     "sound_kind": "sound",
     "voiceover": "Me, I'm basically a powder natural. Born for it, honestly, no worries at all. Also me, ten seconds later.",
     "voice_name": "en-au-podcaster-2",
-    "source": "moment"
+    "source": "moment",
+    "media_id": "18172037137487497",
+    "posted_at": "2026-12-04T21:01:27.444827+11:00"
    }
   ],
   "2026-12-05": [
@@ -30784,7 +30786,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "save",
    "voiceover": "Turns skidding? Quit doing this. Stop pushing the board round. Sink into the turn instead. It should feel smooth, not shoved.",
-   "insights_at": "2026-12-04T20:01:39.819792+11:00",
+   "insights_at": "2026-12-04T21:02:13.939077+11:00",
    "permalink": "https://www.instagram.com/reel/Dga5iCmR0gr/",
    "series": [
     [
@@ -31227,6 +31229,13 @@
      438,
      0,
      0
+    ],
+    [
+     61.01,
+     606,
+     438,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -31251,7 +31260,7 @@
    "clip": "12Pr_jyt_lZ_u0rymOv84H-wTAwCvOygR#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:44.134712+11:00",
+   "insights_at": "2026-12-04T21:02:17.469377+11:00",
    "permalink": "https://www.instagram.com/reel/DgbU8XJBaDq/",
    "series": [
     [
@@ -31666,6 +31675,13 @@
      0,
      0,
      0
+    ],
+    [
+     57.01,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -31703,7 +31719,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "Mate says just follow me, it's easy. I'm like, that's what works for you, mate. A lesson fixes what's going wrong.",
-   "insights_at": "2026-12-04T20:01:45.128455+11:00",
+   "insights_at": "2026-12-04T21:02:18.280148+11:00",
    "permalink": "https://www.instagram.com/reel/DgbbzbHwzvx/",
    "series": [
     [
@@ -32111,6 +32127,13 @@
      296,
      0,
      0
+    ],
+    [
+     56.01,
+     409,
+     296,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -32123,15 +32146,15 @@
    "posted_at": "2026-12-02T18:01:41.403525+11:00",
    "file": "2026-12-02_4_md3b419.mp4",
    "insights": {
-    "views": 1617,
+    "views": 1619,
     "reach": 1122,
     "likes": 7,
     "comments": 1,
     "shares": 0,
     "saved": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 5543,
-    "reels_skip_rate": 38.9
+    "ig_reels_avg_watch_time": 5544,
+    "reels_skip_rate": 38.8
    },
    "category": "moment",
    "style": "question",
@@ -32145,7 +32168,7 @@
    "clip": "1fYpin2GFdhBhnWYY4Ldt_L2X4RqEoNc7#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:46.331830+11:00",
+   "insights_at": "2026-12-04T21:02:19.173577+11:00",
    "permalink": "https://www.instagram.com/reel/Dgb-I8chK-2/",
    "series": [
     [
@@ -32511,6 +32534,13 @@
      1122,
      0,
      0
+    ],
+    [
+     51.01,
+     1619,
+     1122,
+     0,
+     0
     ]
    ],
    "est_follows": 0.1
@@ -32545,7 +32575,7 @@
    "clip": "1jAqvwgOL9q5_y__rNHinCYFCEXK1M1Pu",
    "cta": "share",
    "voiceover": "Seasonnaires on a clear Yotei day. Camera roll, ninety percent one volcano. Lap count, still one.",
-   "insights_at": "2026-12-04T20:01:47.296183+11:00",
+   "insights_at": "2026-12-04T21:02:20.056951+11:00",
    "permalink": "https://www.instagram.com/reel/DgcZno9C5Z-/",
    "series": [
     [
@@ -32883,6 +32913,13 @@
      140,
      0,
      0
+    ],
+    [
+     47.01,
+     174,
+     140,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -32895,15 +32932,15 @@
    "posted_at": "2026-12-03T09:01:43.484650+11:00",
    "file": "2026-12-03_1_ma1f74f.mp4",
    "insights": {
-    "views": 1324,
-    "reach": 995,
+    "views": 1329,
+    "reach": 997,
     "likes": 39,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 44,
-    "ig_reels_avg_watch_time": 4722,
-    "reels_skip_rate": 47.3
+    "ig_reels_avg_watch_time": 4718,
+    "reels_skip_rate": 47.2
    },
    "category": "moment",
    "style": "pov",
@@ -32917,7 +32954,7 @@
    "clip": "12UMIaA61TUn85TvDqegh6WZcXQo5tsw2#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:48.274855+11:00",
+   "insights_at": "2026-12-04T21:02:20.928240+11:00",
    "permalink": "https://www.instagram.com/reel/DgdlKZ5RCky/",
    "series": [
     [
@@ -33178,6 +33215,13 @@
      995,
      2,
      1
+    ],
+    [
+     36.01,
+     1329,
+     997,
+     2,
+     1
     ]
    ],
    "est_follows": 0.34
@@ -33190,15 +33234,15 @@
    "posted_at": "2026-12-03T12:01:41.056844+11:00",
    "file": "2026-12-03_2_m369a91.mp4",
    "insights": {
-    "views": 372,
-    "reach": 270,
+    "views": 374,
+    "reach": 272,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4726,
-    "reels_skip_rate": 53.7
+    "ig_reels_avg_watch_time": 4775,
+    "reels_skip_rate": 53.5
    },
    "category": "moment",
    "style": "pov",
@@ -33212,7 +33256,7 @@
    "clip": "1I695ufy43EBZAupEW87hqtNiAMh0a_nE#0",
    "cta": "share",
    "voiceover": "Swap your commute for this? Ski town rush hour, mate. Nobody here is in a hurry.",
-   "insights_at": "2026-12-04T20:01:49.377650+11:00",
+   "insights_at": "2026-12-04T21:02:23.264775+11:00",
    "permalink": "https://www.instagram.com/reel/Dgd5vCEtVAA/",
    "series": [
     [
@@ -33452,6 +33496,13 @@
      270,
      0,
      0
+    ],
+    [
+     33.01,
+     374,
+     272,
+     0,
+     0
     ]
    ],
    "est_follows": 0.21
@@ -33486,7 +33537,7 @@
    "clip": "16OPekT_KNYO2-kN9xPYyfxp0WXCA8EJe",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:50.628991+11:00",
+   "insights_at": "2026-12-04T21:02:23.959106+11:00",
    "permalink": "https://www.instagram.com/reel/DgeVOXxCeyx/",
    "series": [
     [
@@ -33698,6 +33749,13 @@
      548,
      0,
      0
+    ],
+    [
+     29.01,
+     700,
+     548,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -33732,7 +33790,7 @@
    "clip": "1PbzrFwLxeWPvkn-fI79e0EgqP8Y5wuXy",
    "cta": "follow",
    "voiceover": "Powder doesn't care about your edges. Edging matters less in deep snow. Push the board ahead, let it glide. Relax, it's doing the work.",
-   "insights_at": "2026-12-04T20:01:51.564604+11:00",
+   "insights_at": "2026-12-04T21:02:24.839980+11:00",
    "permalink": "https://www.instagram.com/reel/Dgei8CuPDHt/",
    "series": [
     [
@@ -33930,6 +33988,13 @@
      1466,
      1,
      5
+    ],
+    [
+     27.01,
+     2150,
+     1466,
+     1,
+     5
     ]
    ],
    "alerted": [
@@ -33945,14 +34010,14 @@
    "posted_at": "2026-12-03T19:36:12.904402+11:00",
    "file": "2026-12-03_5_x002.mp4",
    "insights": {
-    "views": 1918,
-    "reach": 1286,
+    "views": 1935,
+    "reach": 1303,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 6753,
+    "ig_reels_avg_watch_time": 6790,
     "reels_skip_rate": 36.5
    },
    "category": "tip",
@@ -33972,7 +34037,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "follow",
    "voiceover": "First park lap? Make it boring. Features change every morning, so take a slow run through first. Feels boring. That's the point.",
-   "insights_at": "2026-12-04T20:01:52.597240+11:00",
+   "insights_at": "2026-12-04T21:02:25.753340+11:00",
    "permalink": "https://www.instagram.com/reel/DgetwLbsUiX/",
    "series": [
     [
@@ -34156,6 +34221,13 @@
      1286,
      0,
      1
+    ],
+    [
+     25.44,
+     1935,
+     1303,
+     0,
+     1
     ]
    ],
    "est_follows": 0.67
@@ -34168,15 +34240,15 @@
    "posted_at": "2026-12-04T08:01:28.936303+11:00",
    "file": "2026-12-04_1_x013.mp4",
    "insights": {
-    "views": 1443,
-    "reach": 1026,
+    "views": 1462,
+    "reach": 1034,
     "likes": 6,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 5658,
-    "reels_skip_rate": 47.1
+    "ig_reels_avg_watch_time": 5688,
+    "reels_skip_rate": 47
    },
    "category": "tip",
    "style": "list",
@@ -34195,7 +34267,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:53.636775+11:00",
+   "insights_at": "2026-12-04T21:02:26.582630+11:00",
    "permalink": "https://www.instagram.com/reel/DggDCtSxZpl/",
    "series": [
     [
@@ -34288,6 +34360,13 @@
      1026,
      1,
      1
+    ],
+    [
+     13.02,
+     1462,
+     1034,
+     1,
+     1
     ]
    ],
    "est_follows": 0.49
@@ -34300,15 +34379,15 @@
    "posted_at": "2026-12-04T09:01:36.286297+11:00",
    "file": "2026-12-04_2_m20e748.mp4",
    "insights": {
-    "views": 821,
-    "reach": 523,
+    "views": 859,
+    "reach": 545,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 6532,
-    "reels_skip_rate": 40
+    "ig_reels_avg_watch_time": 6505,
+    "reels_skip_rate": 40.4
    },
    "category": "moment",
    "style": "question",
@@ -34322,7 +34401,7 @@
    "clip": "15VsSqdWdhJC0vzBbtuLtSPa73dQ-Ucf9#0",
    "cta": "follow",
    "voiceover": "I've got a lesson at nine. Responsible adult, right here. Also me, one quick lap first. Just the one, obviously.",
-   "insights_at": "2026-12-04T20:01:54.443546+11:00",
+   "insights_at": "2026-12-04T21:02:27.509966+11:00",
    "permalink": "https://www.instagram.com/reel/DggKA2lBzau/",
    "series": [
     [
@@ -34408,6 +34487,13 @@
      523,
      0,
      0
+    ],
+    [
+     12.02,
+     859,
+     545,
+     0,
+     0
     ]
    ]
   },
@@ -34419,15 +34505,15 @@
    "posted_at": "2026-12-04T16:33:04.066561+11:00",
    "file": "2026-12-04_3_t23.mp4",
    "insights": {
-    "views": 1421,
-    "reach": 1129,
+    "views": 1442,
+    "reach": 1149,
     "likes": 10,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 6699,
-    "reels_skip_rate": 32.6
+    "ig_reels_avg_watch_time": 6679,
+    "reels_skip_rate": 32.5
    },
    "category": "tip",
    "style": "question",
@@ -34446,7 +34532,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "follow",
    "voiceover": "Small jumps keep ending in stacks? You're standing up too hard off the lip. Stay compact, compress in the air. Feels small, not stretched.",
-   "insights_at": "2026-12-04T20:01:55.282699+11:00",
+   "insights_at": "2026-12-04T21:02:28.334573+11:00",
    "permalink": "https://www.instagram.com/reel/Dgg9lsYBWy6/",
    "series": [
     [
@@ -34490,6 +34576,13 @@
      1129,
      0,
      0
+    ],
+    [
+     4.49,
+     1442,
+     1149,
+     0,
+     0
     ]
    ],
    "est_follows": 0.28
@@ -34502,15 +34595,15 @@
    "posted_at": "2026-12-04T17:57:06.127713+11:00",
    "file": "2026-12-04_4_x003.mp4",
    "insights": {
-    "views": 174,
-    "reach": 142,
+    "views": 178,
+    "reach": 146,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4366,
-    "reels_skip_rate": 45.5
+    "ig_reels_avg_watch_time": 4400,
+    "reels_skip_rate": 45.2
    },
    "category": "tip",
    "style": "pov",
@@ -34529,7 +34622,7 @@
    "clip": "1wSNZrDU42ymoQSy3KF0Ho5U_bcJ8IsFM",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-04T20:01:56.286199+11:00",
+   "insights_at": "2026-12-04T21:02:29.230852+11:00",
    "permalink": "https://www.instagram.com/reel/DghHNUSKs51/",
    "series": [
     [
@@ -34557,6 +34650,55 @@
      2.08,
      174,
      142,
+     0,
+     0
+    ],
+    [
+     3.09,
+     178,
+     146,
+     0,
+     0
+    ]
+   ]
+  },
+  "18172037137487497": {
+   "topic": "mec3683",
+   "kind": "real",
+   "hook": "Me: I'm basically a powder natural",
+   "date": "2026-12-04",
+   "posted_at": "2026-12-04T21:01:27.444827+11:00",
+   "file": "2026-12-04_5_mec3683.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "moment",
+   "style": "question",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "20:30",
+   "variation": {},
+   "source": "moment",
+   "sound": "sweep 2026-11-22 - eye of ra - purc.m4a",
+   "fit": 4,
+   "clip": "1ERLQGGkzZcq35ztTwZ-I98wwT3m0k_O2#0",
+   "cta": "share",
+   "voiceover": "Me, I'm basically a powder natural. Born for it, honestly, no worries at all. Also me, ten seconds later.",
+   "insights_at": "2026-12-04T21:02:30.093556+11:00",
+   "permalink": "https://www.instagram.com/reel/DghcUAUBJKF/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -34870,7 +35012,8 @@
   "2026-12-04 16:36 Critic rejected all 3 texts for mca9721 (attempt 1)",
   "2026-12-04 16:50 Queued 5 reels for 2026-12-05: ['mca9721', 'x012', 'mc14388', 'x011', 't08']",
   "2026-12-04 16:50 Notification sent: 📌 Top up Claude (Anthropic): about A$1.94 left (US$1.26) (console.anthro",
-  "2026-12-04 17:57 Posted trial reel 2026-12-04_4_x003.mp4 -> 18204565963382803"
+  "2026-12-04 17:57 Posted trial reel 2026-12-04_4_x003.mp4 -> 18204565963382803",
+  "2026-12-04 21:02 Posted trial reel 2026-12-04_5_mec3683.mp4 -> 18172037137487497"
  ],
  "fal_spend": {
   "2026-11": 26.3
@@ -36096,9 +36239,13 @@
   [
    "2026-12-04T20:01+11:00",
    956
+  ],
+  [
+   "2026-12-04T21:02+11:00",
+   956
   ]
  ],
- "publish_heartbeat": "2026-12-04T20:01:37.314597+11:00",
+ "publish_heartbeat": "2026-12-04T21:01:27.444827+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
