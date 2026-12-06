@@ -2562,7 +2562,7 @@
    "scene": "Mascot slowly cruising past park rails and kickers on a flat board, inspecting takeoffs carefully.",
    "last_used": "2026-12-02T16:16:06.803637+11:00",
    "last_style": "pov",
-   "winner": false,
+   "winner": true,
    "retired_clip": false
   },
   "1wSNZrDU42ymoQSy3KF0Ho5U_bcJ8IsFM": {
@@ -2748,7 +2748,9 @@
    "created": "2026-11-30T16:13:47.957719+11:00",
    "scene": "Animated mascot riding through fresh deep powder, the board gliding up and level on top of the snow with spray flying",
    "last_used": "2026-12-02T16:11:14.227290+11:00",
-   "last_style": "question"
+   "last_style": "question",
+   "winner": true,
+   "retired_clip": false
   },
   "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH": {
    "name": "a004_20261130_00.mp4",
@@ -2760,6 +2762,34 @@
    "last_style": "list",
    "winner": false,
    "retired_clip": false
+  },
+  "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb": {
+   "name": "f03_20261207_00.mp4",
+   "topic": "f03",
+   "uses": 0,
+   "created": "2026-12-07T01:06:03.906927+11:00",
+   "scene": "mascot pressing onto the nose of its board on a gentle slope, tail lifted, stylish"
+  },
+  "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH": {
+   "name": "t15_20261207_01.mp4",
+   "topic": "t15",
+   "uses": 0,
+   "created": "2026-12-07T01:09:01.220561+11:00",
+   "scene": "mascot falling over in slow motion, relaxed and rolling, then giving a thumbs up"
+  },
+  "1UvPk0NGsH-cz-AHFNVMo-TPKad8zgIWE": {
+   "name": "t17_20261207_02.mp4",
+   "topic": "t17",
+   "uses": 0,
+   "created": "2026-12-07T01:12:03.302676+11:00",
+   "scene": "two mascots riding a chairlift above snowy trees, bar down, relaxed"
+  },
+  "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK": {
+   "name": "t31_20261207_03.mp4",
+   "topic": "t31",
+   "uses": 0,
+   "created": "2026-12-07T01:14:33.493967+11:00",
+   "scene": "mascot instructor demonstrating a heelside edge to a smaller mascot on a gentle slope"
   }
  },
  "queue": {
@@ -10654,7 +10684,7 @@
      8
     ]
    ],
-   "est_follows": 0.77,
+   "est_follows": 0.78,
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI"
   },
   "18656049007045521": {
@@ -11852,7 +11882,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.65,
+   "est_follows": 0.66,
    "clip": "1hQ6By5ISvbat9XXRMHyg28a2xjHUGA55#0"
   },
   "18177196378458850": {
@@ -21428,7 +21458,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.13
+   "est_follows": 0.14
   },
   "17908866453605934": {
    "topic": "mb61514",
@@ -22027,7 +22057,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.05
+   "est_follows": 0.06
   },
   "18016914095993996": {
    "topic": "m0075d6",
@@ -31223,7 +31253,7 @@
      0
     ]
    ],
-   "est_follows": 0.03
+   "est_follows": 0.04
   },
   "17921995722540562": {
    "topic": "t18",
@@ -36380,7 +36410,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.81
+   "est_follows": 0.82
   },
   "18152572384570678": {
    "topic": "x002",
@@ -40491,7 +40521,7 @@
      0
     ]
    ],
-   "est_follows": 0.42
+   "est_follows": 0.43
   },
   "18129756403680645": {
    "topic": "x011",
@@ -41809,7 +41839,8 @@
      0,
      0
     ]
-   ]
+   ],
+   "est_follows": 0.0
   }
  },
  "followers": {
@@ -41830,11 +41861,6 @@
   "2026-12-06": 957
  },
  "log": [
-  "2026-11-22 20:31 IMG_1771.MOV (12s, gemini): 1 usable moments [['powder', 'turns']]",
-  "2026-11-22 20:32 IMG_1772.MOV (12s, gemini): 1 usable moments [['powder', 'turns']]",
-  "2026-11-22 20:32 Gemini unavailable (Extra data: line 13 column 4 (char 268)); leaving remaining clips for the next run",
-  "2026-11-22 21:12 IMG_1662.MOV (27s, gemini): 2 usable moments [['powder', 'turns'], ['powder', 'turns']]",
-  "2026-11-22 21:13 IMG_1765.MOV (29s, gemini): 1 usable moments [['lifestyle', 'scenery']]",
   "2026-11-22 21:13 IMG_1674.MOV (16s, gemini): 1 usable moments [['powder', 'turns']]",
   "2026-11-22 21:13 IMG_1668.MOV (21s, gemini): 1 usable moments [['powder', 'turns']]",
   "2026-11-22 21:14 IMG_1764.MOV (9s, gemini): 1 usable moments [['scenery', 'lifestyle']]",
@@ -42129,10 +42155,16 @@
   "2026-12-06 16:08 Reviewer rejected text for b03: gemini: 'Follow for part 2' is not an allowed call to action. Allowed CTAs are: follow for more tips, save this for your next day on snow, send this to a mate who needs it, tag the mate you ride with, or 'what should I cover next?'.",
   "2026-12-06 16:12 Queued 5 reels for 2026-12-07: ['m83e727', 's07', 'b03', 't30', 'a004']",
   "2026-12-06 17:01 View alert sent: Me: the groomer home is fine (2,038 views)",
-  "2026-12-06 18:02 Posted trial reel 2026-12-06_5_x004.mp4 -> 18113300528271388"
+  "2026-12-06 18:02 Posted trial reel 2026-12-06_5_x004.mp4 -> 18113300528271388",
+  "2026-12-07 01:03 Weekly analyst: 4 new topics ['a005', 'a006', 'a007', 'a008']",
+  "2026-12-07 01:03 Mascot clip x002_20261124_00.mp4: winner, 2 extra uses",
+  "2026-12-07 01:03 Mascot clip a003_20261130_00.mp4: winner, 2 extra uses",
+  "2026-12-07 01:03 This week's mascot clip budget: 4 clips (based on clips left and how mascot reels convert)",
+  "2026-12-07 01:14 Generated 4 AI clips"
  ],
  "fal_spend": {
-  "2026-11": 26.3
+  "2026-11": 26.3,
+  "2026-12": 3.16
  },
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
@@ -44640,6 +44672,62 @@
    "added": "2026-11-30T01:03:24.095437+11:00",
    "source": "weekly analyst",
    "source_kind": "analyst"
+  },
+  "a005": {
+   "id": "a005",
+   "category": "tip",
+   "level": "new_rider",
+   "hook": "Stop doing this on your heel turn",
+   "description": "Heelside needs more flexion|Sink through hips, don't fold|Core on, glutes tight",
+   "manual_ref": "Heel side turns: more flexion, core and glutes engaged",
+   "cta_keyword": "HEELS",
+   "clip_tags": "heelside,turning,tip",
+   "ai_scene": "Animated mascot linking heelside turns on a groomer, sinking low through the hips with a rounded back, then a thumbs up",
+   "added": "2026-12-07T01:03:02.125874+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a006": {
+   "id": "a006",
+   "category": "tip",
+   "level": "beginner",
+   "hook": "3 chairlift rules, no exceptions",
+   "description": "Board pointing up the lift line|Sit back, restraint down|Miss the unload? Stay on",
+   "manual_ref": "Lifts: lift line, sit back, restraint, missed unload",
+   "cta_keyword": "CHAIR",
+   "clip_tags": "chairlift,lift,beginner",
+   "ai_scene": "Animated mascot sitting back on a chairlift with the restraint down and the board pointing up the lift line",
+   "added": "2026-12-07T01:03:05.626765+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a007": {
+   "id": "a007",
+   "category": "tip",
+   "level": "new_rider",
+   "hook": "Scared of speed? Finish the turn",
+   "description": "Finish turns across the fall line|Closed turns control your speed|Stay on terrain you're ready for",
+   "manual_ref": "Speed control: finishing turns across the fall line",
+   "cta_keyword": "SPEED",
+   "clip_tags": "speed control,turning,groomer",
+   "ai_scene": "Animated mascot carving round, closed turns across a gentle blue run, slowing down and smiling",
+   "added": "2026-12-07T01:03:10.119257+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
+  },
+  "a008": {
+   "id": "a008",
+   "category": "tip",
+   "level": "new_rider",
+   "hook": "Before you drop in: the 4 checks",
+   "description": "Inspect the feature first|Start small, one rider at a time|Call your drop-in, clear the landing",
+   "manual_ref": "Park: inspect, start small, one per feature, call drop-in, clear landing",
+   "cta_keyword": "PARK",
+   "clip_tags": "park,freestyle,safety",
+   "ai_scene": "Animated mascot at the top of a small park jump, checking the landing, raising a hand to call the drop-in, then riding off",
+   "added": "2026-12-07T01:03:13.083674+11:00",
+   "source": "weekly analyst",
+   "source_kind": "analyst"
   }
  },
  "feed_formats": {
@@ -44956,23 +45044,23 @@
   ]
  },
  "model": {
-  "updated": "2026-12-06T16:04+11:00",
-  "reels_learned_from": 51,
-  "follower_data_weight": 0.12,
+  "updated": "2026-12-07T01:03+11:00",
+  "reels_learned_from": 53,
+  "follower_data_weight": 0.15,
   "background_follows_per_day": 0.7,
   "attributed_follows": 10.2,
   "effects": [
    {
     "group": "category",
     "level": "first_timer",
-    "x": 1.04,
+    "x": 1.05,
     "sure": 0.52,
     "better": true
    },
    {
     "group": "category",
     "level": "freestyle",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
@@ -44986,8 +45074,8 @@
    {
     "group": "category",
     "level": "moment",
-    "x": 1.0,
-    "sure": 0.5,
+    "x": 0.98,
+    "sure": 0.51,
     "better": false
    },
    {
@@ -45000,56 +45088,56 @@
    {
     "group": "category",
     "level": "snow_life",
-    "x": 0.93,
-    "sure": 0.53,
+    "x": 0.91,
+    "sure": 0.54,
     "better": false
    },
    {
     "group": "category",
     "level": "tip",
-    "x": 1.06,
-    "sure": 0.53,
+    "x": 1.09,
+    "sure": 0.54,
     "better": true
    },
    {
     "group": "cta",
     "level": "follow",
-    "x": 1.03,
-    "sure": 0.52,
+    "x": 1.07,
+    "sure": 0.54,
     "better": true
    },
    {
     "group": "cta",
     "level": "mixed",
-    "x": 0.95,
+    "x": 0.94,
     "sure": 0.53,
     "better": false
    },
    {
     "group": "cta",
     "level": "save",
-    "x": 0.98,
-    "sure": 0.51,
+    "x": 0.95,
+    "sure": 0.53,
     "better": false
    },
    {
     "group": "cta",
     "level": "share",
-    "x": 1.05,
-    "sure": 0.53,
+    "x": 1.03,
+    "sure": 0.52,
     "better": true
    },
    {
     "group": "hook",
     "level": "how_i",
-    "x": 1.05,
+    "x": 1.06,
     "sure": 0.52,
     "better": true
    },
    {
     "group": "hook",
     "level": "pov",
-    "x": 0.99,
+    "x": 0.97,
     "sure": 0.51,
     "better": false
    },
@@ -45063,14 +45151,14 @@
    {
     "group": "hook",
     "level": "statement",
-    "x": 1.02,
-    "sure": 0.51,
+    "x": 1.04,
+    "sure": 0.52,
     "better": true
    },
    {
     "group": "hook",
     "level": "why",
-    "x": 1.01,
+    "x": 1.0,
     "sure": 0.5,
     "better": true
    },
@@ -45078,56 +45166,56 @@
     "group": "kind",
     "level": "ai",
     "x": 0.85,
-    "sure": 0.58,
+    "sure": 0.57,
     "better": false
    },
    {
     "group": "kind",
     "level": "real",
-    "x": 1.18,
-    "sure": 0.58,
+    "x": 1.17,
+    "sure": 0.57,
     "better": true
    },
    {
     "group": "reuse",
     "level": "first",
-    "x": 1.04,
-    "sure": 0.52,
+    "x": 1.03,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "reuse",
     "level": "reuse",
-    "x": 0.96,
-    "sure": 0.52,
-    "better": false
-   },
-   {
-    "group": "slot",
-    "level": "07",
-    "x": 1.02,
-    "sure": 0.51,
-    "better": true
-   },
-   {
-    "group": "slot",
-    "level": "09",
-    "x": 0.99,
-    "sure": 0.51,
-    "better": false
-   },
-   {
-    "group": "slot",
-    "level": "11",
     "x": 0.98,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "slot",
+    "level": "07",
+    "x": 1.01,
+    "sure": 0.51,
+    "better": true
+   },
+   {
+    "group": "slot",
+    "level": "09",
+    "x": 0.98,
+    "sure": 0.51,
+    "better": false
+   },
+   {
+    "group": "slot",
+    "level": "11",
+    "x": 0.97,
+    "sure": 0.52,
+    "better": false
+   },
+   {
+    "group": "slot",
     "level": "13",
     "x": 1.06,
-    "sure": 0.54,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -45135,27 +45223,27 @@
     "level": "15",
     "x": 1.0,
     "sure": 0.5,
-    "better": true
+    "better": false
    },
    {
     "group": "slot",
     "level": "17",
-    "x": 1.01,
-    "sure": 0.5,
+    "x": 1.03,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "slot",
     "level": "18",
-    "x": 1.0,
+    "x": 0.99,
     "sure": 0.5,
     "better": false
    },
    {
     "group": "slot",
     "level": "19",
-    "x": 0.95,
-    "sure": 0.53,
+    "x": 0.97,
+    "sure": 0.52,
     "better": false
    },
    {
@@ -45189,35 +45277,35 @@
    {
     "group": "source",
     "level": "analyst",
-    "x": 0.94,
-    "sure": 0.53,
+    "x": 0.98,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "source",
     "level": "bank",
-    "x": 0.97,
-    "sure": 0.52,
+    "x": 0.93,
+    "sure": 0.54,
     "better": false
    },
    {
     "group": "source",
     "level": "moment",
-    "x": 1.0,
-    "sure": 0.5,
+    "x": 0.98,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "source",
     "level": "trend",
-    "x": 1.1,
-    "sure": 0.54,
+    "x": 1.12,
+    "sure": 0.55,
     "better": true
    },
    {
     "group": "style",
     "level": "list",
-    "x": 1.12,
+    "x": 1.1,
     "sure": 0.55,
     "better": true
    },
@@ -45231,42 +45319,49 @@
    {
     "group": "style",
     "level": "question",
-    "x": 0.92,
-    "sure": 0.54,
+    "x": 0.93,
+    "sure": 0.53,
     "better": false
    },
    {
     "group": "topic",
     "level": "a001",
-    "x": 0.98,
+    "x": 0.97,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "a002",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
+    "level": "a003",
+    "x": 1.09,
+    "sure": 0.53,
+    "better": true
+   },
+   {
+    "group": "topic",
     "level": "a004",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "b03",
-    "x": 1.06,
+    "x": 1.07,
     "sure": 0.52,
     "better": true
    },
    {
     "group": "topic",
     "level": "f03",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
@@ -45287,7 +45382,7 @@
    {
     "group": "topic",
     "level": "m0075d6",
-    "x": 1.0,
+    "x": 0.99,
     "sure": 0.5,
     "better": false
    },
@@ -45295,7 +45390,7 @@
     "group": "topic",
     "level": "m16871a",
     "x": 0.96,
-    "sure": 0.51,
+    "sure": 0.52,
     "better": false
    },
    {
@@ -45308,7 +45403,7 @@
    {
     "group": "topic",
     "level": "m66ad54",
-    "x": 1.04,
+    "x": 1.05,
     "sure": 0.52,
     "better": true
    },
@@ -45322,8 +45417,8 @@
    {
     "group": "topic",
     "level": "m9e5984",
-    "x": 0.94,
-    "sure": 0.52,
+    "x": 0.93,
+    "sure": 0.53,
     "better": false
    },
    {
@@ -45357,28 +45452,28 @@
    {
     "group": "topic",
     "level": "mda7594",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "n11",
-    "x": 0.96,
-    "sure": 0.52,
-    "better": false
-   },
-   {
-    "group": "topic",
-    "level": "s01",
     "x": 0.95,
     "sure": 0.52,
     "better": false
    },
    {
     "group": "topic",
+    "level": "s01",
+    "x": 0.94,
+    "sure": 0.52,
+    "better": false
+   },
+   {
+    "group": "topic",
     "level": "s04",
-    "x": 1.02,
+    "x": 1.03,
     "sure": 0.51,
     "better": true
    },
@@ -45393,13 +45488,13 @@
     "group": "topic",
     "level": "s07",
     "x": 0.96,
-    "sure": 0.51,
+    "sure": 0.52,
     "better": false
    },
    {
     "group": "topic",
     "level": "t01",
-    "x": 0.95,
+    "x": 0.94,
     "sure": 0.52,
     "better": false
    },
@@ -45413,7 +45508,7 @@
    {
     "group": "topic",
     "level": "t15",
-    "x": 1.01,
+    "x": 1.0,
     "sure": 0.5,
     "better": true
    },
@@ -45427,15 +45522,15 @@
    {
     "group": "topic",
     "level": "t18",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "t21",
-    "x": 1.05,
-    "sure": 0.52,
+    "x": 1.04,
+    "sure": 0.51,
     "better": true
    },
    {
@@ -45448,7 +45543,7 @@
    {
     "group": "topic",
     "level": "t24",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
@@ -45462,35 +45557,35 @@
    {
     "group": "topic",
     "level": "t30",
-    "x": 1.05,
+    "x": 1.04,
     "sure": 0.52,
     "better": true
    },
    {
     "group": "topic",
     "level": "t31",
-    "x": 0.94,
-    "sure": 0.52,
+    "x": 0.93,
+    "sure": 0.53,
     "better": false
    },
    {
     "group": "topic",
     "level": "x002",
-    "x": 0.96,
-    "sure": 0.51,
-    "better": false
+    "x": 1.01,
+    "sure": 0.5,
+    "better": true
    },
    {
     "group": "topic",
     "level": "x004",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
    {
     "group": "topic",
     "level": "x005",
-    "x": 1.0,
+    "x": 1.01,
     "sure": 0.5,
     "better": true
    },
@@ -45525,22 +45620,22 @@
    {
     "group": "topic",
     "level": "x013",
-    "x": 1.04,
+    "x": 1.03,
     "sure": 0.51,
     "better": true
    },
    {
     "group": "voice",
     "level": "none",
-    "x": 0.92,
-    "sure": 0.54,
+    "x": 0.9,
+    "sure": 0.55,
     "better": false
    },
    {
     "group": "voice",
     "level": "voice",
-    "x": 1.08,
-    "sure": 0.54,
+    "x": 1.11,
+    "sure": 0.55,
     "better": true
    }
   ]
@@ -45584,19 +45679,19 @@
   "binned_total": 2
  },
  "analyst": {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "insights": [
-   "Early signs: real footage of Conor beats the animated clips (about x1.12 vs x0.89), so use his own clips wherever he has them.",
-   "Early signs: list-style reels (x1.1) and reels with a voiceover (x1.08) gain more followers, while question-style reels (x0.94) and silent reels (x0.93) lag, and 3 of the 5 worst reels were questions.",
-   "Early signs: fix-it topics for new riders, like falling, a board that won't turn and powder, do better than snow-life stories (x0.95), and freestyle and first-timer content are slightly up (x1.04 each)."
+   "Early signs: Conor's real footage is out-earning the animated mascot clips, at about x1.17 against x0.85, so use real clips wherever possible.",
+   "Early signs: tip reels (x1.09) in list style (x1.1) with a voiceover (x1.11) beat snow-life reels, question-style reels (x0.93) and silent reels (x0.9).",
+   "Early signs: question hooks and question-style reels fill the worst list (four of the five worst reels), while 'follow' as the call to action (x1.07) and trend-inspired formats (x1.12) lean positive."
   ],
-  "focus": "Next week, lean into voiced, list-style reels using Conor's real footage, covering a new rider's problem (turning, falling, powder), and ease off question hooks, silent clips and snow-life topics.",
+  "focus": "Next week, make voiceover tip reels in list or statement style (not questions) from Conor's real footage where possible, ending on a follow call to action.",
   "added": [
-   "a001",
-   "a002",
-   "a003",
-   "a004"
+   "a005",
+   "a006",
+   "a007",
+   "a008"
   ]
  },
- "last_batch": "2026-11-30T01:16:51.767535+11:00"
+ "last_batch": "2026-12-07T01:14:33.518485+11:00"
 }
