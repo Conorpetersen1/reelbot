@@ -5837,7 +5837,7 @@
      "note": "Fits the powder stack well, though the teaching takeaway is a bit light."
     },
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
     "style": "question",
     "variation": {},
@@ -5847,7 +5847,9 @@
     "sound_kind": "sound",
     "voiceover": "Yep, I still eat snow, even as an instructor. Everyone falls, instructors included. So just relax and go with it.",
     "voice_name": "en-au-podcaster-2",
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18064635146544747",
+    "posted_at": "2026-12-07T16:01:36.077381+11:00"
    },
    {
     "date": "2026-12-07",
@@ -38224,7 +38226,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "follow",
    "voiceover": "Small jumps keep ending in stacks? You're standing up too hard off the lip. Stay compact, compress in the air. Feels small, not stretched.",
-   "insights_at": "2026-12-07T15:01:42.265513+11:00",
+   "insights_at": "2026-12-07T16:02:29.572589+11:00",
    "permalink": "https://www.instagram.com/reel/Dgg9lsYBWy6/",
    "series": [
     [
@@ -38793,6 +38795,13 @@
      1329,
      0,
      0
+    ],
+    [
+     71.49,
+     1666,
+     1329,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -38832,7 +38841,7 @@
    "clip": "1wSNZrDU42ymoQSy3KF0Ho5U_bcJ8IsFM",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:43.199424+11:00",
+   "insights_at": "2026-12-07T16:02:30.867904+11:00",
    "permalink": "https://www.instagram.com/reel/DghHNUSKs51/",
    "series": [
     [
@@ -39387,6 +39396,13 @@
      149,
      0,
      0
+    ],
+    [
+     70.09,
+     181,
+     149,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -39421,7 +39437,7 @@
    "clip": "1ERLQGGkzZcq35ztTwZ-I98wwT3m0k_O2#0",
    "cta": "share",
    "voiceover": "Me, I'm basically a powder natural. Born for it, honestly, no worries at all. Also me, ten seconds later.",
-   "insights_at": "2026-12-07T15:01:44.218215+11:00",
+   "insights_at": "2026-12-07T16:02:31.760415+11:00",
    "permalink": "https://www.instagram.com/reel/DghcUAUBJKF/",
    "series": [
     [
@@ -39948,6 +39964,13 @@
      321,
      0,
      0
+    ],
+    [
+     67.02,
+     388,
+     321,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -39982,7 +40005,7 @@
    "clip": "1yaz9N71WnI_0x9-xIZd-rvMg9cMTqeS6#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:45.086215+11:00",
+   "insights_at": "2026-12-07T16:02:32.613808+11:00",
    "permalink": "https://www.instagram.com/reel/Dgiuv18hszt/",
    "series": [
     [
@@ -40418,6 +40441,13 @@
      177,
      0,
      0
+    ],
+    [
+     55.02,
+     210,
+     177,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -40457,7 +40487,7 @@
    "clip": "1TBUlzgpClWZQBCS3S8Im1J6akIhkEQ3L",
    "cta": "share",
    "voiceover": "Japow depth chart, by my goggles. Ankle deep? Cute. Goggle deep? That's the first time in pow, in seconds.",
-   "insights_at": "2026-12-07T15:01:46.096048+11:00",
+   "insights_at": "2026-12-07T16:02:33.577094+11:00",
    "permalink": "https://www.instagram.com/reel/DgjDVBtTlMy/",
    "series": [
     [
@@ -40865,6 +40895,13 @@
      196,
      0,
      0
+    ],
+    [
+     52.02,
+     253,
+     196,
+     0,
+     0
     ]
    ],
    "est_follows": 0.07
@@ -40899,7 +40936,7 @@
    "clip": "1PUfndhTjrl1kEQ5eh4n7O61YI7gLf8Ls#0",
    "cta": "save",
    "voiceover": "Skier mate watching this clip. Takes a long look, doesn't say anything for a bit, then goes, fine. I get it now.",
-   "insights_at": "2026-12-07T15:01:46.962494+11:00",
+   "insights_at": "2026-12-07T16:02:34.516877+11:00",
    "permalink": "https://www.instagram.com/reel/DgjKK0uSODo/",
    "series": [
     [
@@ -41300,6 +41337,13 @@
      430,
      0,
      0
+    ],
+    [
+     51.02,
+     608,
+     430,
+     0,
+     0
     ]
    ],
    "est_follows": 0.43
@@ -41313,13 +41357,13 @@
    "file": "2026-12-05_4_x011.mp4",
    "insights": {
     "views": 2481,
-    "reach": 1589,
+    "reach": 1590,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7623,
+    "ig_reels_avg_watch_time": 7648,
     "reels_skip_rate": 30.6
    },
    "category": "tip",
@@ -41339,7 +41383,7 @@
    "clip": "1AmrLrSR682mNgEKTS0oUhOCmaIKHC7da",
    "cta": "save",
    "voiceover": "Toe turn myth I bust. You lift your heels to edge? Nah, heels stay down in your boots. Feel it in the balls of your feet.",
-   "insights_at": "2026-12-07T15:01:47.850988+11:00",
+   "insights_at": "2026-12-07T16:02:35.519361+11:00",
    "permalink": "https://www.instagram.com/reel/Dgjzf7-O3Na/",
    "series": [
     [
@@ -41698,6 +41742,13 @@
      1589,
      0,
      0
+    ],
+    [
+     45.02,
+     2481,
+     1590,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -41740,7 +41791,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:48.781802+11:00",
+   "insights_at": "2026-12-07T16:02:36.411370+11:00",
    "permalink": "https://www.instagram.com/reel/DgkBIGVJICa/",
    "series": [
     [
@@ -42085,6 +42136,13 @@
      221,
      0,
      0
+    ],
+    [
+     43.02,
+     274,
+     221,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -42124,7 +42182,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:49.748253+11:00",
+   "insights_at": "2026-12-07T16:02:37.243071+11:00",
    "permalink": "https://www.instagram.com/reel/DglMqxxJr__/",
    "series": [
     [
@@ -42385,6 +42443,13 @@
      146,
      0,
      0
+    ],
+    [
+     32.02,
+     176,
+     146,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -42419,7 +42484,7 @@
    "clip": "1rgYftjhmuuGImgfxSCqKermyBdsGwKVJ#0",
    "cta": "follow",
    "voiceover": "Me, telling myself the groomer home is totally fine. Yeah, sure mate. Also me, one pillow later.",
-   "insights_at": "2026-12-07T15:01:50.673192+11:00",
+   "insights_at": "2026-12-07T16:02:38.133259+11:00",
    "permalink": "https://www.instagram.com/reel/DglThaHB0b0/",
    "series": [
     [
@@ -42666,6 +42731,13 @@
      1474,
      0,
      0
+    ],
+    [
+     31.02,
+     2067,
+     1474,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -42708,7 +42780,7 @@
    "clip": "1MOKWz0m3YYQwISnuZTvCvbYXw0biMB0R",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:51.747233+11:00",
+   "insights_at": "2026-12-07T16:02:38.976843+11:00",
    "permalink": "https://www.instagram.com/reel/DgloHGhMSXm/",
    "series": [
     [
@@ -42934,6 +43006,13 @@
      191,
      0,
      0
+    ],
+    [
+     28.02,
+     239,
+     191,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -42968,7 +43047,7 @@
    "clip": "1AoHWWq-cpU7Lp7e3LBi1IMuj43H4qZG1#0",
    "cta": "follow",
    "voiceover": "Meant to be one cruisy lap. Then I spotted that snow bank. And yeah, you can probably guess how the cruisy part went.",
-   "insights_at": "2026-12-07T15:01:52.734141+11:00",
+   "insights_at": "2026-12-07T16:02:39.803907+11:00",
    "permalink": "https://www.instagram.com/reel/Dglu_JQu1pR/",
    "series": [
     [
@@ -43187,6 +43266,13 @@
      667,
      0,
      0
+    ],
+    [
+     27.02,
+     910,
+     667,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -43199,15 +43285,15 @@
    "posted_at": "2026-12-06T18:01:34.836953+11:00",
    "file": "2026-12-06_5_x004.mp4",
    "insights": {
-    "views": 537,
-    "reach": 380,
-    "likes": 1,
+    "views": 551,
+    "reach": 388,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5071,
-    "reels_skip_rate": 46.2
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5061,
+    "reels_skip_rate": 46.3
    },
    "category": "tip",
    "style": "pov",
@@ -43226,7 +43312,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "follow",
    "voiceover": "Quads on fire by lap two? Yeah, that's the lean back talking. Push your board ahead instead.",
-   "insights_at": "2026-12-07T15:01:53.530185+11:00",
+   "insights_at": "2026-12-07T16:02:40.866039+11:00",
    "permalink": "https://www.instagram.com/reel/DgmRToTh7rE/",
    "series": [
     [
@@ -43403,6 +43489,13 @@
      380,
      0,
      0
+    ],
+    [
+     22.02,
+     551,
+     388,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -43415,15 +43508,15 @@
    "posted_at": "2026-12-07T09:01:46.576981+11:00",
    "file": "2026-12-07_1_m83e727.mp4",
    "insights": {
-    "views": 362,
-    "reach": 299,
+    "views": 375,
+    "reach": 307,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3680,
-    "reels_skip_rate": 49.3
+    "ig_reels_avg_watch_time": 3711,
+    "reels_skip_rate": 49.5
    },
    "category": "moment",
    "style": "question",
@@ -43437,7 +43530,7 @@
    "clip": "1arKIIGkmgEAncNdO6JP-VXqAWKAVyhQD#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-07T15:01:54.500883+11:00",
+   "insights_at": "2026-12-07T16:02:41.749256+11:00",
    "permalink": "https://www.instagram.com/reel/Dgn4U7FBbOv/",
    "series": [
     [
@@ -43495,6 +43588,13 @@
      299,
      0,
      0
+    ],
+    [
+     7.02,
+     375,
+     307,
+     0,
+     0
     ]
    ]
   },
@@ -43506,15 +43606,15 @@
    "posted_at": "2026-12-07T13:01:42.820137+11:00",
    "file": "2026-12-07_2_s07.mp4",
    "insights": {
-    "views": 236,
-    "reach": 161,
+    "views": 261,
+    "reach": 184,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4809,
-    "reels_skip_rate": 51.2
+    "ig_reels_avg_watch_time": 4734,
+    "reels_skip_rate": 51.9
    },
    "category": "snow_life",
    "style": "question",
@@ -43533,7 +43633,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "When your mate's teaching you. Mate goes, just do what I do. Friends teach what works for them.",
-   "insights_at": "2026-12-07T15:01:55.402389+11:00",
+   "insights_at": "2026-12-07T16:02:42.593432+11:00",
    "permalink": "https://www.instagram.com/reel/DgoTyXHB4rX/",
    "series": [
     [
@@ -43554,6 +43654,55 @@
      2.0,
      236,
      161,
+     0,
+     0
+    ],
+    [
+     3.02,
+     261,
+     184,
+     0,
+     0
+    ]
+   ]
+  },
+  "18064635146544747": {
+   "topic": "b03",
+   "kind": "real",
+   "hook": "Why I still eat snow as an instructor",
+   "date": "2026-12-07",
+   "posted_at": "2026-12-07T16:01:36.077381+11:00",
+   "file": "2026-12-07_3_b03.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "first_timer",
+   "style": "question",
+   "hook_type": "why",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
+   "fit": 5,
+   "clip": "1LvJ9FSsH1WB7apDWbp1mOTNu-jn6DvlQ#0",
+   "cta": "follow",
+   "voiceover": "Yep, I still eat snow, even as an instructor. Everyone falls, instructors included. So just relax and go with it.",
+   "insights_at": "2026-12-07T16:02:43.242643+11:00",
+   "permalink": "https://www.instagram.com/reel/DgooYB0Sog6/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -43578,7 +43727,6 @@
   "2026-12-06": 957
  },
  "log": [
-  "2026-11-22 21:14 IMG_1764.MOV (9s, gemini): 1 usable moments [['scenery', 'lifestyle']]",
   "2026-11-22 21:14 IMG_1773.MOV (15s, gemini): 1 usable moments [['falling', 'powder']]",
   "2026-11-22 21:14 IMG_1774.MOV (13s, gemini): 1 usable moments [['powder', 'falling']]",
   "2026-11-22 21:15 IMG_1811.MOV (15s, gemini): 1 usable moments [['turns', 'scenery']]",
@@ -43877,7 +44025,8 @@
   "2026-12-07 01:03 This week's mascot clip budget: 4 clips (based on clips left and how mascot reels convert)",
   "2026-12-07 01:14 Generated 4 AI clips",
   "2026-12-07 09:02 Posted trial reel 2026-12-07_1_m83e727.mp4 -> 18112818863252683",
-  "2026-12-07 13:02 Posted trial reel 2026-12-07_2_s07.mp4 -> 18021168632746909"
+  "2026-12-07 13:02 Posted trial reel 2026-12-07_2_s07.mp4 -> 18021168632746909",
+  "2026-12-07 16:02 Posted trial reel 2026-12-07_3_b03.mp4 -> 18064635146544747"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -45404,9 +45553,13 @@
   [
    "2026-12-07T15:01+11:00",
    957
+  ],
+  [
+   "2026-12-07T16:02+11:00",
+   958
   ]
  ],
- "publish_heartbeat": "2026-12-07T15:01:39.909781+11:00",
+ "publish_heartbeat": "2026-12-07T16:01:36.077381+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
