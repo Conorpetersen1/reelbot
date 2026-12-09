@@ -6359,7 +6359,7 @@
      "note": "Matches the quiet lift footage well, but feels too wholesome and generic lifestyle influencer for Conor's degenerate humor."
     },
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
     "style": "question",
     "variation": {},
@@ -6369,7 +6369,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "moment"
+    "source": "moment",
+    "media_id": "18402171802160592",
+    "posted_at": "2026-12-09T16:01:32.599005+11:00"
    },
    {
     "date": "2026-12-09",
@@ -45887,7 +45889,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "follow",
    "voiceover": "Quads on fire by lap two? Yeah, that's the lean back talking. Push your board ahead instead.",
-   "insights_at": "2026-12-09T15:01:42.752966+11:00",
+   "insights_at": "2026-12-09T16:02:30.519053+11:00",
    "permalink": "https://www.instagram.com/reel/DgmRToTh7rE/",
    "series": [
     [
@@ -46421,6 +46423,13 @@
      416,
      0,
      0
+    ],
+    [
+     70.02,
+     595,
+     416,
+     0,
+     0
     ]
    ],
    "est_follows": 0.14
@@ -46455,7 +46464,7 @@
    "clip": "1arKIIGkmgEAncNdO6JP-VXqAWKAVyhQD#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-09T15:01:43.429870+11:00",
+   "insights_at": "2026-12-09T16:02:31.239428+11:00",
    "permalink": "https://www.instagram.com/reel/Dgn4U7FBbOv/",
    "series": [
     [
@@ -46870,6 +46879,13 @@
      713,
      0,
      1
+    ],
+    [
+     55.02,
+     901,
+     713,
+     0,
+     1
     ]
    ],
    "est_follows": 0.07
@@ -46909,7 +46925,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "When your mate's teaching you. Mate goes, just do what I do. Friends teach what works for them.",
-   "insights_at": "2026-12-09T15:01:44.230545+11:00",
+   "insights_at": "2026-12-09T16:02:31.965679+11:00",
    "permalink": "https://www.instagram.com/reel/DgoTyXHB4rX/",
    "series": [
     [
@@ -47289,6 +47305,13 @@
      296,
      0,
      0
+    ],
+    [
+     51.02,
+     426,
+     296,
+     0,
+     0
     ]
    ],
    "est_follows": 0.15
@@ -47323,7 +47346,7 @@
    "clip": "1LvJ9FSsH1WB7apDWbp1mOTNu-jn6DvlQ#0",
    "cta": "follow",
    "voiceover": "Yep, I still eat snow, even as an instructor. Everyone falls, instructors included. So just relax and go with it.",
-   "insights_at": "2026-12-09T15:01:44.983877+11:00",
+   "insights_at": "2026-12-09T16:02:32.602290+11:00",
    "permalink": "https://www.instagram.com/reel/DgooYB0Sog6/",
    "series": [
     [
@@ -47682,6 +47705,13 @@
      1095,
      0,
      0
+    ],
+    [
+     48.02,
+     1404,
+     1095,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -47721,7 +47751,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-09T15:01:45.679978+11:00",
+   "insights_at": "2026-12-09T16:02:33.353569+11:00",
    "permalink": "https://www.instagram.com/reel/Dgo2GbDPe5-/",
    "series": [
     [
@@ -48066,6 +48096,13 @@
      398,
      0,
      2
+    ],
+    [
+     46.02,
+     561,
+     398,
+     0,
+     2
     ]
    ],
    "est_follows": 0.0
@@ -48105,7 +48142,7 @@
    "clip": "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH",
    "cta": "share",
    "voiceover": "Thought turning was all muscle. Nah. Instructor me says rise, then re-centre. Smooth beats strong every time.",
-   "insights_at": "2026-12-09T15:01:46.365917+11:00",
+   "insights_at": "2026-12-09T16:02:33.968103+11:00",
    "permalink": "https://www.instagram.com/reel/DgpKtsuqwJv/",
    "series": [
     [
@@ -48429,6 +48466,13 @@
      191,
      0,
      0
+    ],
+    [
+     43.02,
+     222,
+     191,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -48441,15 +48485,15 @@
    "posted_at": "2026-12-08T09:01:36.897668+11:00",
    "file": "2026-12-08_1_f03.mp4",
    "insights": {
-    "views": 1490,
-    "reach": 1100,
+    "views": 1495,
+    "reach": 1105,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6357,
-    "reels_skip_rate": 39.1
+    "ig_reels_avg_watch_time": 6365,
+    "reels_skip_rate": 39
    },
    "category": "freestyle",
    "style": "pov",
@@ -48463,7 +48507,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "share",
    "voiceover": "Nose press not lifting the tail? Your weight isn't over the nose yet. Flex the front ankle and knee. Feels like sinking forward, not leaning.",
-   "insights_at": "2026-12-09T15:01:47.029142+11:00",
+   "insights_at": "2026-12-09T16:02:35.274233+11:00",
    "permalink": "https://www.instagram.com/reel/DgqdGrMt_xt/",
    "series": [
     [
@@ -48696,6 +48740,13 @@
      1100,
      0,
      1
+    ],
+    [
+     31.02,
+     1495,
+     1105,
+     0,
+     1
     ]
    ],
    "est_follows": 0.0
@@ -48720,7 +48771,7 @@
    "clip": "1nB2qP8G0M1lUXRC98JTFP3yqIAsKnh7T",
    "cta": "share",
    "voiceover": "You missed the unload. Stay on. Seriously, just stay on. Ten seconds of awkward beats a bad bail.",
-   "insights_at": "2026-12-09T15:01:51.786726+11:00",
+   "insights_at": "2026-12-09T16:02:39.038641+11:00",
    "permalink": "https://www.instagram.com/reel/Dgq4luKB8vV/",
    "series": [
     [
@@ -48918,6 +48969,13 @@
      0,
      0,
      0
+    ],
+    [
+     27.02,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -48932,15 +48990,15 @@
    "posted_at": "2026-12-08T16:02:06.149334+11:00",
    "file": "2026-12-08_3_t15.mp4",
    "insights": {
-    "views": 1126,
-    "reach": 800,
+    "views": 1129,
+    "reach": 801,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5555,
-    "reels_skip_rate": 42.1
+    "ig_reels_avg_watch_time": 5575,
+    "reels_skip_rate": 42
    },
    "category": "tip",
    "style": "pov",
@@ -48954,7 +49012,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "follow",
    "voiceover": "I can save this one. Fighting it just makes it hurt more. Let it happen, go with the roll. Then give the thumbs up.",
-   "insights_at": "2026-12-09T15:01:52.497250+11:00",
+   "insights_at": "2026-12-09T16:02:40.020236+11:00",
    "permalink": "https://www.instagram.com/reel/DgrNOcIxehb/",
    "series": [
     [
@@ -49131,6 +49189,13 @@
      800,
      0,
      0
+    ],
+    [
+     24.01,
+     1129,
+     801,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -49143,14 +49208,14 @@
    "posted_at": "2026-12-08T18:01:38.389432+11:00",
    "file": "2026-12-08_4_mc55225.mp4",
    "insights": {
-    "views": 1319,
-    "reach": 1031,
+    "views": 1324,
+    "reach": 1032,
     "likes": 12,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 4418,
+    "ig_reels_avg_watch_time": 4424,
     "reels_skip_rate": 49.2
    },
    "category": "moment",
@@ -49165,7 +49230,7 @@
    "clip": "13dVWH9BV4zvA8m4LAJ5uw-LdTJ8hnYfH#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-09T15:01:53.211576+11:00",
+   "insights_at": "2026-12-09T16:02:40.968387+11:00",
    "permalink": "https://www.instagram.com/reel/Dgra6EPJVhi/",
    "series": [
     [
@@ -49328,6 +49393,13 @@
      1031,
      0,
      0
+    ],
+    [
+     22.02,
+     1324,
+     1032,
+     0,
+     0
     ]
    ]
   },
@@ -49361,7 +49433,7 @@
    "clip": "13fi2uZIO4ePIlq6pzYHYZVgtJ_FLz1du#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-09T15:01:53.880188+11:00",
+   "insights_at": "2026-12-09T16:02:41.913484+11:00",
    "permalink": "https://www.instagram.com/reel/Dgrov6RuyIn/",
    "series": [
     [
@@ -49510,6 +49582,13 @@
      1570,
      1,
      0
+    ],
+    [
+     20.01,
+     2187,
+     1570,
+     1,
+     0
     ]
    ],
    "alerted": [
@@ -49546,7 +49625,7 @@
    "clip": "1k6BVA5Tjjf3Iieu9jyRnA3T1ttKbu4YJ",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-09T15:01:54.534221+11:00",
+   "insights_at": "2026-12-09T16:02:43.233768+11:00",
    "permalink": "https://www.instagram.com/reel/DgtB5dPgBq4/",
    "series": [
     [
@@ -49604,6 +49683,13 @@
      150,
      0,
      0
+    ],
+    [
+     7.02,
+     197,
+     150,
+     0,
+     0
     ]
    ]
   },
@@ -49615,15 +49701,15 @@
    "posted_at": "2026-12-09T12:01:28.519452+11:00",
    "file": "2026-12-09_2_m428344.mp4",
    "insights": {
-    "views": 722,
-    "reach": 551,
-    "likes": 7,
+    "views": 1037,
+    "reach": 776,
+    "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 4677,
-    "reels_skip_rate": 34.7
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 4673,
+    "reels_skip_rate": 34.2
    },
    "category": "moment",
    "style": "question",
@@ -49637,7 +49723,7 @@
    "clip": "1wGlDMp_52NVtD4oQCnXjrNzhbJxeHWMK#0",
    "cta": "follow",
    "voiceover": "One run then I'm heading in. Yeah, that's the plan. Also me, four tree laps later, still not heading in.",
-   "insights_at": "2026-12-09T15:01:55.199057+11:00",
+   "insights_at": "2026-12-09T16:02:44.035408+11:00",
    "permalink": "https://www.instagram.com/reel/DgtWgFehDAG/",
    "series": [
     [
@@ -49667,6 +49753,13 @@
      551,
      0,
      0
+    ],
+    [
+     4.02,
+     1037,
+     776,
+     0,
+     0
     ]
    ]
   },
@@ -49678,15 +49771,15 @@
    "posted_at": "2026-12-09T13:01:44.515806+11:00",
    "file": "2026-12-09_3_a005.mp4",
    "insights": {
-    "views": 270,
-    "reach": 180,
-    "likes": 1,
+    "views": 527,
+    "reach": 300,
+    "likes": 2,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7057,
-    "reels_skip_rate": 44.1
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7373,
+    "reels_skip_rate": 33.4
    },
    "category": "tip",
    "style": "list",
@@ -49700,7 +49793,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "follow",
    "voiceover": "Heel turn mistake, every single lesson. You're folding at the waist. Sink through the hips instead. Core on, glutes tight, back rounded.",
-   "insights_at": "2026-12-09T15:01:55.833881+11:00",
+   "insights_at": "2026-12-09T16:02:44.866019+11:00",
    "permalink": "https://www.instagram.com/reel/DgtdYRJhI5e/",
    "series": [
     [
@@ -49721,6 +49814,55 @@
      2.0,
      270,
      180,
+     0,
+     0
+    ],
+    [
+     3.02,
+     527,
+     300,
+     1,
+     0
+    ]
+   ]
+  },
+  "18402171802160592": {
+   "topic": "mdc0cad",
+   "kind": "real",
+   "hook": "Hot take: the chairlift is the best bit",
+   "date": "2026-12-09",
+   "posted_at": "2026-12-09T16:01:32.599005+11:00",
+   "file": "2026-12-09_4_mdc0cad.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "moment",
+   "style": "question",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {},
+   "source": "moment",
+   "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
+   "fit": 5,
+   "clip": "1GdcEFUTse48J2dPCLr9DlkBwQD-M23Ww#0",
+   "cta": "follow",
+   "voiceover": null,
+   "insights_at": "2026-12-09T16:02:45.936053+11:00",
+   "permalink": "https://www.instagram.com/reel/Dgtx-nwpgVd/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -49747,7 +49889,6 @@
   "2026-12-08": 958
  },
  "log": [
-  "2026-11-22 21:21 IMG_6144.MOV (8s, gemini): 1 usable moments [['gear', 'scenery']]",
   "2026-11-22 21:21 IMG_6102.MOV (6s, gemini): 1 usable moments []",
   "2026-11-22 21:21 IMG_6153.MOV (6s, gemini): 1 usable moments [['scenery', 'chairlift']]",
   "2026-11-22 21:22 IMG_6095.MOV (9s, gemini): 1 usable moments [['chairlift', 'scenery']]",
@@ -50046,7 +50187,8 @@
   "2026-12-09 00:02 View alert sent: Me: I'll dig the car out later (2,117 views)",
   "2026-12-09 09:02 Posted trial reel 2026-12-09_1_a008.mp4 -> 18136371482495214",
   "2026-12-09 12:02 Posted trial reel 2026-12-09_2_m428344.mp4 -> 18044673026846632",
-  "2026-12-09 13:02 Posted trial reel 2026-12-09_3_a005.mp4 -> 18138632176760209"
+  "2026-12-09 13:02 Posted trial reel 2026-12-09_3_a005.mp4 -> 18138632176760209",
+  "2026-12-09 16:02 Posted trial reel 2026-12-09_4_mdc0cad.mp4 -> 18402171802160592"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -51777,9 +51919,13 @@
   [
    "2026-12-09T15:01+11:00",
    959
+  ],
+  [
+   "2026-12-09T16:02+11:00",
+   959
   ]
  ],
- "publish_heartbeat": "2026-12-09T15:01:41.194757+11:00",
+ "publish_heartbeat": "2026-12-09T16:01:32.599005+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
