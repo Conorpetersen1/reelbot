@@ -6683,7 +6683,7 @@
      "note": "Accurately describes everyone standing around staring at the volcano; quintessential seasonnaire humor."
     },
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
     "style": "pov",
     "variation": {},
@@ -6693,7 +6693,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "moment"
+    "source": "moment",
+    "media_id": "18359744797267041",
+    "posted_at": "2026-12-11T08:01:43.626734+11:00"
    },
    {
     "date": "2026-12-11",
@@ -49787,7 +49789,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "share",
    "voiceover": "Nose press not lifting the tail? Your weight isn't over the nose yet. Flex the front ankle and knee. Feels like sinking forward, not leaning.",
-   "insights_at": "2026-12-11T07:02:15.552840+11:00",
+   "insights_at": "2026-12-11T08:02:24.970626+11:00",
    "permalink": "https://www.instagram.com/reel/DgqdGrMt_xt/",
    "series": [
     [
@@ -50321,6 +50323,13 @@
      1115,
      0,
      1
+    ],
+    [
+     71.02,
+     1506,
+     1115,
+     0,
+     1
     ]
    ],
    "est_follows": 0.08
@@ -50345,7 +50354,7 @@
    "clip": "1nB2qP8G0M1lUXRC98JTFP3yqIAsKnh7T",
    "cta": "share",
    "voiceover": "You missed the unload. Stay on. Seriously, just stay on. Ten seconds of awkward beats a bad bail.",
-   "insights_at": "2026-12-11T07:02:18.386446+11:00",
+   "insights_at": "2026-12-11T08:02:29.209139+11:00",
    "permalink": "https://www.instagram.com/reel/Dgq4luKB8vV/",
    "series": [
     [
@@ -50844,6 +50853,13 @@
      0,
      0,
      0
+    ],
+    [
+     67.02,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -50881,7 +50897,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "follow",
    "voiceover": "I can save this one. Fighting it just makes it hurt more. Let it happen, go with the roll. Then give the thumbs up.",
-   "insights_at": "2026-12-11T07:02:19.053106+11:00",
+   "insights_at": "2026-12-11T08:02:30.062450+11:00",
    "permalink": "https://www.instagram.com/reel/DgrNOcIxehb/",
    "series": [
     [
@@ -51359,6 +51375,13 @@
      807,
      0,
      0
+    ],
+    [
+     64.01,
+     1135,
+     807,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -51393,7 +51416,7 @@
    "clip": "13dVWH9BV4zvA8m4LAJ5uw-LdTJ8hnYfH#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:19.993054+11:00",
+   "insights_at": "2026-12-11T08:02:31.199394+11:00",
    "permalink": "https://www.instagram.com/reel/Dgra6EPJVhi/",
    "series": [
     [
@@ -51857,6 +51880,13 @@
      1071,
      0,
      0
+    ],
+    [
+     62.02,
+     1382,
+     1071,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -51891,7 +51921,7 @@
    "clip": "13fi2uZIO4ePIlq6pzYHYZVgtJ_FLz1du#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:20.823518+11:00",
+   "insights_at": "2026-12-11T08:02:31.936863+11:00",
    "permalink": "https://www.instagram.com/reel/Dgrov6RuyIn/",
    "series": [
     [
@@ -52341,6 +52371,13 @@
      1571,
      1,
      0
+    ],
+    [
+     60.01,
+     2188,
+     1571,
+     1,
+     0
     ]
    ],
    "alerted": [
@@ -52378,7 +52415,7 @@
    "clip": "1k6BVA5Tjjf3Iieu9jyRnA3T1ttKbu4YJ",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:21.822502+11:00",
+   "insights_at": "2026-12-11T08:02:32.913854+11:00",
    "permalink": "https://www.instagram.com/reel/DgtB5dPgBq4/",
    "series": [
     [
@@ -52737,6 +52774,13 @@
      170,
      0,
      0
+    ],
+    [
+     47.02,
+     231,
+     170,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -52749,15 +52793,15 @@
    "posted_at": "2026-12-09T12:01:28.519452+11:00",
    "file": "2026-12-09_2_m428344.mp4",
    "insights": {
-    "views": 1337,
-    "reach": 1115,
+    "views": 1340,
+    "reach": 1119,
     "likes": 13,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 4678,
-    "reels_skip_rate": 38.2
+    "ig_reels_avg_watch_time": 4666,
+    "reels_skip_rate": 38.4
    },
    "category": "moment",
    "style": "question",
@@ -52771,7 +52815,7 @@
    "clip": "1wGlDMp_52NVtD4oQCnXjrNzhbJxeHWMK#0",
    "cta": "follow",
    "voiceover": "One run then I'm heading in. Yeah, that's the plan. Also me, four tree laps later, still not heading in.",
-   "insights_at": "2026-12-11T07:02:22.546946+11:00",
+   "insights_at": "2026-12-11T08:02:33.786517+11:00",
    "permalink": "https://www.instagram.com/reel/DgtWgFehDAG/",
    "series": [
     [
@@ -53102,6 +53146,13 @@
      1115,
      1,
      0
+    ],
+    [
+     44.02,
+     1340,
+     1119,
+     1,
+     0
     ]
    ],
    "est_follows": 0.1
@@ -53136,7 +53187,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "follow",
    "voiceover": "Heel turn mistake, every single lesson. You're folding at the waist. Sink through the hips instead. Core on, glutes tight, back rounded.",
-   "insights_at": "2026-12-11T07:02:23.264519+11:00",
+   "insights_at": "2026-12-11T08:02:34.526853+11:00",
    "permalink": "https://www.instagram.com/reel/DgtdYRJhI5e/",
    "series": [
     [
@@ -53460,6 +53511,13 @@
      1231,
      1,
      1
+    ],
+    [
+     43.02,
+     1686,
+     1231,
+     1,
+     1
     ]
    ],
    "est_follows": 0.49
@@ -53494,7 +53552,7 @@
    "clip": "1GdcEFUTse48J2dPCLr9DlkBwQD-M23Ww#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:24.521375+11:00",
+   "insights_at": "2026-12-11T08:02:35.353285+11:00",
    "permalink": "https://www.instagram.com/reel/Dgtx-nwpgVd/",
    "series": [
     [
@@ -53797,6 +53855,13 @@
      693,
      0,
      0
+    ],
+    [
+     40.02,
+     930,
+     693,
+     0,
+     0
     ]
    ],
    "est_follows": 0.89
@@ -53809,14 +53874,14 @@
    "posted_at": "2026-12-09T22:01:38.481076+11:00",
    "file": "2026-12-09_5_t01.mp4",
    "insights": {
-    "views": 1604,
-    "reach": 1258,
+    "views": 1608,
+    "reach": 1262,
     "likes": 5,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 6176,
+    "ig_reels_avg_watch_time": 6168,
     "reels_skip_rate": 41.7
    },
    "category": "tip",
@@ -53836,7 +53901,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": "Me thinking folding in half is balance. Instructor me says hips over the board. Bend your ankles and knees instead. Don't break at the waist.",
-   "insights_at": "2026-12-11T07:02:25.458698+11:00",
+   "insights_at": "2026-12-11T08:02:36.586987+11:00",
    "permalink": "https://www.instagram.com/reel/DgubKpYurLQ/",
    "series": [
     [
@@ -54090,6 +54155,13 @@
      1258,
      1,
      1
+    ],
+    [
+     34.02,
+     1608,
+     1262,
+     1,
+     1
     ]
    ],
    "est_follows": 0.84
@@ -54102,15 +54174,15 @@
    "posted_at": "2026-12-10T08:01:46.969799+11:00",
    "file": "2026-12-10_1_a007.mp4",
    "insights": {
-    "views": 456,
-    "reach": 342,
+    "views": 461,
+    "reach": 344,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4729,
-    "reels_skip_rate": 53.8
+    "ig_reels_avg_watch_time": 4752,
+    "reels_skip_rate": 53.4
    },
    "category": "tip",
    "style": "pov",
@@ -54124,7 +54196,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:26.304591+11:00",
+   "insights_at": "2026-12-11T08:02:37.248698+11:00",
    "permalink": "https://www.instagram.com/reel/Dgvf2brB5Ot/",
    "series": [
     [
@@ -54308,6 +54380,13 @@
      342,
      0,
      0
+    ],
+    [
+     24.02,
+     461,
+     344,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -54320,15 +54399,15 @@
    "posted_at": "2026-12-10T09:01:37.008436+11:00",
    "file": "2026-12-10_2_t18.mp4",
    "insights": {
-    "views": 1018,
-    "reach": 717,
+    "views": 1054,
+    "reach": 737,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6718,
-    "reels_skip_rate": 45.2
+    "ig_reels_avg_watch_time": 6676,
+    "reels_skip_rate": 45.1
    },
    "category": "tip",
    "style": "list",
@@ -54347,7 +54426,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "follow",
    "voiceover": "One mistake behind every skidding turn. It's usually folding at the waist. Core strong, knees and hips into it. Sink into the turn, don't push.",
-   "insights_at": "2026-12-11T07:02:26.901945+11:00",
+   "insights_at": "2026-12-11T08:02:38.462915+11:00",
    "permalink": "https://www.instagram.com/reel/DgvmydIh2u3/",
    "series": [
     [
@@ -54524,6 +54603,13 @@
      717,
      0,
      1
+    ],
+    [
+     23.02,
+     1054,
+     737,
+     0,
+     1
     ]
    ],
    "est_follows": 0.03
@@ -54536,15 +54622,15 @@
    "posted_at": "2026-12-10T12:01:40.970670+11:00",
    "file": "2026-12-10_3_m92d51f.mp4",
    "insights": {
-    "views": 1465,
-    "reach": 993,
-    "likes": 4,
+    "views": 1472,
+    "reach": 996,
+    "likes": 5,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5497,
-    "reels_skip_rate": 35
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 5506,
+    "reels_skip_rate": 34.8
    },
    "category": "moment",
    "style": "pov",
@@ -54558,7 +54644,7 @@
    "clip": "1NfAV4f2FqcGQ-BAc7lQnbuO2xyRh4z-B#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T07:02:27.646233+11:00",
+   "insights_at": "2026-12-11T08:02:39.558719+11:00",
    "permalink": "https://www.instagram.com/reel/Dgv7W3phK8G/",
    "series": [
     [
@@ -54707,6 +54793,13 @@
      993,
      0,
      0
+    ],
+    [
+     20.02,
+     1472,
+     996,
+     0,
+     0
     ]
    ],
    "est_follows": 0.07
@@ -54741,7 +54834,7 @@
    "clip": "1IRvuoT5b5dRjOJVmCxODPZiid5fo-w_3#0",
    "cta": "follow",
    "voiceover": "Hot take: hands have a home. Front hand, heel edge, near the nose. Back hand, toe edge, near the tail. Should feel loose, not locked.",
-   "insights_at": "2026-12-11T07:02:28.323289+11:00",
+   "insights_at": "2026-12-11T08:02:40.511905+11:00",
    "permalink": "https://www.instagram.com/reel/DgwCMywKiLr/",
    "series": [
     [
@@ -54883,6 +54976,13 @@
      1739,
      1,
      5
+    ],
+    [
+     19.02,
+     2431,
+     1739,
+     1,
+     5
     ]
    ],
    "est_follows": 0.8,
@@ -54898,15 +54998,15 @@
    "posted_at": "2026-12-10T18:01:45.131110+11:00",
    "file": "2026-12-10_5_x002.mp4",
    "insights": {
-    "views": 1102,
-    "reach": 766,
+    "views": 1109,
+    "reach": 777,
     "likes": 0,
     "comments": 0,
     "shares": 2,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6042,
-    "reels_skip_rate": 40.1
+    "ig_reels_avg_watch_time": 6084,
+    "reels_skip_rate": 40.3
    },
    "category": "tip",
    "style": "pov",
@@ -54925,7 +55025,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "share",
    "voiceover": "I rode that rail yesterday. Cool story, but features change every morning. Slow run through first, every time.",
-   "insights_at": "2026-12-11T07:02:29.309988+11:00",
+   "insights_at": "2026-12-11T08:02:41.266361+11:00",
    "permalink": "https://www.instagram.com/reel/DgwkgscC0Xh/",
    "series": [
     [
@@ -55032,6 +55132,55 @@
      766,
      2,
      0
+    ],
+    [
+     14.02,
+     1109,
+     777,
+     2,
+     0
+    ]
+   ]
+  },
+  "18359744797267041": {
+   "topic": "m531b4c",
+   "kind": "real",
+   "hook": "How snow bums spend a sunny day:",
+   "date": "2026-12-11",
+   "posted_at": "2026-12-11T08:01:43.626734+11:00",
+   "file": "2026-12-11_1_m531b4c.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "moment",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "07:30",
+   "variation": {},
+   "source": "moment",
+   "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
+   "fit": 5,
+   "clip": "1Il689744C6gx4g6IxM0__zu5jjTJFMGI#0",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-11T08:02:42.091363+11:00",
+   "permalink": "https://www.instagram.com/reel/DgyEoxQB9iu/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -55058,7 +55207,6 @@
   "2026-12-10": 962
  },
  "log": [
-  "2026-11-22 21:40 Writer error for t31: 'ThinkingBlock' object has no attribute 'text'",
   "2026-11-22 21:40 Writer error for t31: 'ThinkingBlock' object has no attribute 'text'",
   "2026-11-22 21:40 Queued 5 reels for 2026-11-23: ['t01', 's04', 's05', 's01', 't31']",
   "2026-11-22 21:56 Re-rendered 2026-11-23 09:00 t01 with corrected text",
@@ -55357,7 +55505,8 @@
   "2026-12-10 16:11 Queued 5 reels for 2026-12-11: ['m531b4c', 't23', 't21', 'x013', 't08']",
   "2026-12-10 16:11 Cleanup: moved 8 old files to the Drive bin",
   "2026-12-10 17:01 View alert sent: Hot take: your hands have a home (2,376 views)",
-  "2026-12-10 18:02 Posted trial reel 2026-12-10_5_x002.mp4 -> 18234231007329562"
+  "2026-12-10 18:02 Posted trial reel 2026-12-10_5_x002.mp4 -> 18234231007329562",
+  "2026-12-11 08:02 Posted trial reel 2026-12-11_1_m531b4c.mp4 -> 18359744797267041"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -57260,9 +57409,13 @@
   [
    "2026-12-11T07:02+11:00",
    962
+  ],
+  [
+   "2026-12-11T08:02+11:00",
+   962
   ]
  ],
- "publish_heartbeat": "2026-12-11T07:02:11.602403+11:00",
+ "publish_heartbeat": "2026-12-11T08:01:43.626734+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
