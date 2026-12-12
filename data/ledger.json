@@ -213,8 +213,8 @@
   "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe": {
    "name": "IMG_1658.MOV",
    "duration": 34.866667,
-   "uses": 0,
-   "last_used": null,
+   "uses": 1,
+   "last_used": "2026-12-12T16:09:33.096298+11:00",
    "added": "2026-11-22T20:29:24.263831+11:00",
    "segments": [
     {
@@ -242,8 +242,9 @@
      "summary": "Conor continues making turns through the powder snow down the open slope.",
      "technique": "good",
      "usable": true,
-     "uses": 0,
-     "last_used": null
+     "uses": 1,
+     "last_used": "2026-12-12T16:09:33.096276+11:00",
+     "last_style": "question"
     }
    ],
    "analysed_by": "gemini",
@@ -257,8 +258,8 @@
   "1k0XE-2S4Y1NLB51XK0FcCA9gHEnAAw7q": {
    "name": "IMG_1661.MOV",
    "duration": 20.32,
-   "uses": 0,
-   "last_used": null,
+   "uses": 1,
+   "last_used": "2026-12-12T16:10:09.479303+11:00",
    "added": "2026-11-22T20:29:51.388757+11:00",
    "segments": [
     {
@@ -272,8 +273,9 @@
      "summary": "Conor snowboards smoothly down a slope in deep powder toward the camera.",
      "technique": "good",
      "usable": true,
-     "uses": 0,
-     "last_used": null
+     "uses": 1,
+     "last_used": "2026-12-12T16:10:09.479279+11:00",
+     "last_style": "question"
     }
    ],
    "analysed_by": "gemini",
@@ -2516,10 +2518,10 @@
   "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS": {
    "name": "t01_20261122_05.mp4",
    "topic": "t01",
-   "uses": 4,
+   "uses": 5,
    "created": "2026-11-22T18:11:46.635164+11:00",
-   "last_used": "2026-12-08T16:19:32.179450+11:00",
-   "last_style": "question",
+   "last_used": "2026-12-12T16:08:41.590646+11:00",
+   "last_style": "list",
    "rated_high": true,
    "winner": true,
    "retired_clip": false
@@ -2782,22 +2784,22 @@
   "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb": {
    "name": "f03_20261207_00.mp4",
    "topic": "f03",
-   "uses": 1,
+   "uses": 2,
    "created": "2026-12-07T01:06:03.906927+11:00",
    "scene": "mascot pressing onto the nose of its board on a gentle slope, tail lifted, stylish",
-   "last_used": "2026-12-07T16:20:13.511130+11:00",
-   "last_style": "pov",
+   "last_used": "2026-12-12T16:06:31.595796+11:00",
+   "last_style": "list",
    "winner": true,
    "retired_clip": false
   },
   "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH": {
    "name": "t15_20261207_01.mp4",
    "topic": "t15",
-   "uses": 1,
+   "uses": 2,
    "created": "2026-12-07T01:09:01.220561+11:00",
    "scene": "mascot falling over in slow motion, relaxed and rolling, then giving a thumbs up",
-   "last_used": "2026-12-07T16:22:33.346588+11:00",
-   "last_style": "pov",
+   "last_used": "2026-12-12T16:06:02.351227+11:00",
+   "last_style": "list",
    "winner": true,
    "retired_clip": false
   },
@@ -2825,7 +2827,9 @@
    "created": "2026-12-07T16:06:57.832831+11:00",
    "scene": "Animated mascot linking heelside turns on a groomer, sinking low through the hips with a rounded back, then a thumbs up",
    "last_used": "2026-12-08T16:10:32.560569+11:00",
-   "last_style": "list"
+   "last_style": "list",
+   "winner": true,
+   "retired_clip": false
   },
   "1nB2qP8G0M1lUXRC98JTFP3yqIAsKnh7T": {
    "name": "a006_20261207_00.mp4",
@@ -2854,7 +2858,9 @@
    "created": "2026-12-07T16:16:35.290849+11:00",
    "scene": "Animated mascot at the top of a small park jump, checking the landing, raising a hand to call the drop-in, then riding off",
    "last_used": "2026-12-08T16:07:33.533180+11:00",
-   "last_style": "list"
+   "last_style": "list",
+   "winner": false,
+   "retired_clip": true
   }
  },
  "queue": {
@@ -7038,6 +7044,183 @@
     "voice_name": null,
     "source": "bank"
    }
+  ],
+  "2026-12-13": [
+   {
+    "date": "2026-12-13",
+    "slot": 1,
+    "time": "07:30",
+    "kind": "ai",
+    "topic": "t15",
+    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
+    "file_id": "1DhsF9FGNioRcBv6Z2raezFO2L2v8Q2gU",
+    "file": "2026-12-13_1_t15.mp4",
+    "fit": 5,
+    "hook": "How to fall without getting hurt",
+    "description": [
+     "Don't fight it: relax and go with the fall",
+     "Tensing up is what makes falls hurt",
+     "Plenty of pros say relaxing saved them"
+    ],
+    "caption": "How to fall without getting hurt. Send this to a mate who needs it. #snowboarding #snowboardtips #learntosnowboard #snowboardinstructor",
+    "text_source": "topic_bank",
+    "critic": null,
+    "cta": "share",
+    "status": "queued",
+    "sound": "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a",
+    "style": "list",
+    "variation": {
+     "zoom": 1.1,
+     "pan": 0.7,
+     "mirror": true,
+     "speed": 1.05
+    },
+    "hook_type": "statement",
+    "category": "tip",
+    "asked_hook": "why",
+    "sound_kind": "sound",
+    "voiceover": null,
+    "voice_name": null,
+    "source": "bank"
+   },
+   {
+    "date": "2026-12-13",
+    "slot": 2,
+    "time": "09:00",
+    "kind": "ai",
+    "topic": "f03",
+    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
+    "file_id": "1RBxFPya24CwfWgmAGxIvJ3K3cvezXTwV",
+    "file": "2026-12-13_2_f03.mp4",
+    "fit": 3,
+    "hook": "How to butter (nose press)",
+    "description": [
+     "Move your weight over the nose",
+     "Flex your front ankle and knee",
+     "Lift the back leg to lighten the tail"
+    ],
+    "caption": "How to butter (nose press). Follow for more snowboard tips. #snowboarding #snowboardtips #learntosnowboard #snowboardinstructor",
+    "text_source": "topic_bank",
+    "critic": null,
+    "cta": "follow",
+    "status": "queued",
+    "sound": "sweep 2026-11-22 - Original audio - mitchbrothers.m4a",
+    "style": "list",
+    "variation": {
+     "zoom": 1.18,
+     "pan": 0.15,
+     "mirror": true,
+     "speed": 0.9
+    },
+    "hook_type": "statement",
+    "category": "freestyle",
+    "asked_hook": "why",
+    "sound_kind": "sound",
+    "voiceover": null,
+    "voice_name": null,
+    "source": "bank"
+   },
+   {
+    "date": "2026-12-13",
+    "slot": 3,
+    "time": "13:00",
+    "kind": "ai",
+    "topic": "t01",
+    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
+    "file_id": "1E0c9zcacAMRLbwi6PZGvFjN6ZcMGYAjp",
+    "file": "2026-12-13_3_t01.mp4",
+    "fit": 3,
+    "hook": "Why does my toeside keep washing out?",
+    "description": [
+     "Pressure through the balls of your feet",
+     "Keep ankles and knees bent, don't stand up straight",
+     "Hips over the board, no folding at the waist"
+    ],
+    "caption": "Why does my toeside keep washing out? Save this and try it next run. #snowboarding #snowboardtips #learntosnowboard #snowboardinstructor",
+    "text_source": "topic_bank",
+    "critic": null,
+    "cta": "save",
+    "status": "queued",
+    "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
+    "style": "list",
+    "variation": {
+     "zoom": 1.12,
+     "pan": 0.7,
+     "mirror": true,
+     "speed": 0.9
+    },
+    "hook_type": "why",
+    "category": "tip",
+    "asked_hook": "question",
+    "sound_kind": "sound",
+    "voiceover": null,
+    "voice_name": null,
+    "source": "bank"
+   },
+   {
+    "date": "2026-12-13",
+    "slot": 4,
+    "time": "19:30",
+    "kind": "real",
+    "topic": "a003",
+    "clip": "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe#1",
+    "file_id": "1Bu-NBieF1yfSB5rAedQ6nbNvDy6SmJAU",
+    "file": "2026-12-13_4_a003.mp4",
+    "fit": 3,
+    "hook": "3 powder fixes for a diving nose",
+    "description": [
+     "Push the board ahead into deep snow",
+     "That's not the same as leaning back",
+     "Edging matters less in deep powder"
+    ],
+    "caption": "3 powder fixes for a diving nose. Tag the mate you ride with. #snowboarding #snowboardtips #learntosnowboard #snowboardinstructor",
+    "text_source": "topic_bank",
+    "critic": null,
+    "cta": "share",
+    "status": "queued",
+    "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
+    "style": "question",
+    "variation": {},
+    "hook_type": "number",
+    "category": "tip",
+    "asked_hook": "why",
+    "sound_kind": "sound",
+    "voiceover": null,
+    "voice_name": null,
+    "source": "analyst"
+   },
+   {
+    "date": "2026-12-13",
+    "slot": 5,
+    "time": "21:30",
+    "kind": "real",
+    "topic": "t27",
+    "clip": "1k0XE-2S4Y1NLB51XK0FcCA9gHEnAAw7q#0",
+    "file_id": "1N4AAA2-H0vqxjTJw3w72VMYvvxOw-yLU",
+    "file": "2026-12-13_5_t27.mp4",
+    "fit": 5,
+    "hook": "The trick to linking turns smoothly",
+    "description": [
+     "Count it out: up 2 3, down 2 3",
+     "Rise between turns, sink through them",
+     "Follow someone's tracks to find a rhythm"
+    ],
+    "caption": "The trick to linking turns smoothly. Follow for a tip every day. #snowboarding #snowboardtips #learntosnowboard #snowboardinstructor",
+    "text_source": "topic_bank",
+    "critic": null,
+    "cta": "follow",
+    "status": "queued",
+    "sound": "sweep 2026-11-22 - two faced - purc.m4a",
+    "style": "question",
+    "variation": {},
+    "hook_type": "how_i",
+    "category": "tip",
+    "asked_hook": "number",
+    "sound_kind": "sound",
+    "voiceover": null,
+    "voice_name": null,
+    "source": "bank"
+   }
   ]
  },
  "posts": {
@@ -7068,7 +7251,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Draw You Out - Noah Kahan The Hunger Games.m4a",
    "fit": 5,
-   "insights_at": "2026-12-11T16:03:47.197787+11:00",
+   "insights_at": "2026-12-12T16:03:20.878139+11:00",
    "permalink": "https://www.instagram.com/reel/DgD5TrUh5-g/",
    "series": [
     [
@@ -7641,7 +7824,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - November Magic - Peaceful Reveries.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:47.730215+11:00",
+   "insights_at": "2026-12-12T16:03:22.068518+11:00",
    "permalink": "https://www.instagram.com/reel/DgESgPsBgd6/",
    "series": [
     [
@@ -8238,7 +8421,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
    "fit": 5,
-   "insights_at": "2026-12-11T16:03:48.252432+11:00",
+   "insights_at": "2026-12-12T16:03:23.305578+11:00",
    "permalink": "https://www.instagram.com/reel/DgElPLAN0gl/",
    "series": [
     [
@@ -8825,7 +9008,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Think I'm going dumb - ACE aqqugunk.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:48.758525+11:00",
+   "insights_at": "2026-12-12T16:03:24.729895+11:00",
    "permalink": "https://www.instagram.com/reel/DgEzBe-vgS5/",
    "series": [
     [
@@ -9419,7 +9602,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Vice City - Neon Dust.m4a",
    "fit": 4,
-   "insights_at": "2026-12-11T16:03:49.378300+11:00",
+   "insights_at": "2026-12-12T16:03:25.697822+11:00",
    "permalink": "https://www.instagram.com/reel/DgFOgt9A7CC/",
    "series": [
     [
@@ -10020,7 +10203,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
    "fit": 5,
-   "insights_at": "2026-12-11T16:03:49.992145+11:00",
+   "insights_at": "2026-12-12T16:03:26.579793+11:00",
    "permalink": "https://www.instagram.com/reel/DgGwxWqzuQ7/",
    "series": [
     [
@@ -10621,7 +10804,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - eye of ra - purc.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:50.532514+11:00",
+   "insights_at": "2026-12-12T16:03:27.594276+11:00",
    "permalink": "https://www.instagram.com/reel/DgG3EkWvC0h/",
    "series": [
     [
@@ -11222,7 +11405,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:51.043768+11:00",
+   "insights_at": "2026-12-12T16:03:28.854716+11:00",
    "permalink": "https://www.instagram.com/reel/DgHmoMepJGn/",
    "series": [
     [
@@ -11816,7 +11999,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - two faced - purc.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:51.541050+11:00",
+   "insights_at": "2026-12-12T16:03:30.028945+11:00",
    "permalink": "https://www.instagram.com/reel/DgHsYj3T0B2/",
    "series": [
     [
@@ -12410,7 +12593,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:52.821466+11:00",
+   "insights_at": "2026-12-12T16:03:31.177219+11:00",
    "permalink": "https://www.instagram.com/reel/DgHzPaFBlEB/",
    "series": [
     [
@@ -13014,7 +13197,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
    "fit": 5,
-   "insights_at": "2026-12-11T16:03:53.505745+11:00",
+   "insights_at": "2026-12-12T16:03:32.290065+11:00",
    "permalink": "https://www.instagram.com/reel/DgI35zQlTH6/",
    "series": [
     [
@@ -13608,7 +13791,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Blood in Your Eyes (from GTAVI The Album) - Tove Lo Grand Th.m4a",
    "fit": 3,
-   "insights_at": "2026-12-11T16:03:54.855512+11:00",
+   "insights_at": "2026-12-12T16:03:33.573648+11:00",
    "permalink": "https://www.instagram.com/reel/DgI-ylrSJKE/",
    "series": [
     [
@@ -14200,7 +14383,7 @@
    "source": "bank",
    "sound": "sweep 2026-11-22 - Goldeneye 007 (cinematic) - BERT0LI.m4a",
    "fit": 5,
-   "insights_at": "2026-12-11T16:03:55.430540+11:00",
+   "insights_at": "2026-12-12T16:03:34.663604+11:00",
    "permalink": "https://www.instagram.com/reel/DgJTYibMTwJ/",
    "series": [
     [
@@ -14794,7 +14977,7 @@
    "fit": 5,
    "clip": "1_LTIzgJdVaAolu5vcR41Q-kJ-GnSmBz8",
    "cta": null,
-   "insights_at": "2026-12-11T16:03:56.044052+11:00",
+   "insights_at": "2026-12-12T16:03:36.230387+11:00",
    "permalink": "https://www.instagram.com/reel/DgKKUA_BzDO/",
    "series": [
     [
@@ -15394,7 +15577,7 @@
    "fit": 3,
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": null,
-   "insights_at": "2026-12-11T16:03:56.670239+11:00",
+   "insights_at": "2026-12-12T16:03:37.408688+11:00",
    "permalink": "https://www.instagram.com/reel/DgKYBkEhFVx/",
    "series": [
     [
@@ -15990,7 +16173,7 @@
    "clip": "1Eh2xuE2V4YjfIXbSMfcE6Lvyr_YerePb#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:03:57.410029+11:00",
+   "insights_at": "2026-12-12T16:03:38.981199+11:00",
    "permalink": "https://www.instagram.com/reel/DgLjmFdhdKG/",
    "series": [
     [
@@ -16571,14 +16754,14 @@
    "posted_at": "2026-11-26T12:01:37.192014+11:00",
    "file": "2026-11-26_2_x013.mp4",
    "insights": {
-    "views": 2433,
+    "views": 2438,
     "reach": 1695,
     "likes": 9,
     "comments": 0,
     "shares": 6,
     "saved": 2,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 6418,
+    "ig_reels_avg_watch_time": 6422,
     "reels_skip_rate": 41.3
    },
    "category": "tip",
@@ -16593,7 +16776,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": "Board's fine. Your back foot isn't. Heavy back foot locks you straight. Bring your weight over the front foot. Front foot leads, board follows.",
-   "insights_at": "2026-12-11T16:03:58.312062+11:00",
+   "insights_at": "2026-12-12T16:03:40.148890+11:00",
    "permalink": "https://www.instagram.com/reel/DgL4KykhYVx/",
    "series": [
     [
@@ -17177,14 +17360,14 @@
    "posted_at": "2026-11-26T13:01:35.805149+11:00",
    "file": "2026-11-26_3_f03.mp4",
    "insights": {
-    "views": 2738,
+    "views": 2740,
     "reach": 1775,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 7252,
+    "ig_reels_avg_watch_time": 7253,
     "reels_skip_rate": 37.6
    },
    "category": "freestyle",
@@ -17199,7 +17382,7 @@
    "clip": "1SlFbP_kiC9IpPXQCdVjencJUvWKXJJJj#0",
    "cta": "follow",
    "voiceover": "Your back leg's doing nothing. Lift it to lighten the tail, keep your weight over the nose, and start small on flat, mellow ground.",
-   "insights_at": "2026-12-11T16:03:58.907997+11:00",
+   "insights_at": "2026-12-12T16:03:41.406875+11:00",
    "permalink": "https://www.instagram.com/reel/DgL_B6dhTx4/",
    "series": [
     [
@@ -17798,7 +17981,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:03:59.571533+11:00",
+   "insights_at": "2026-12-12T16:03:42.621353+11:00",
    "permalink": "https://www.instagram.com/reel/DgMhXKUiuvt/",
    "series": [
     [
@@ -18387,7 +18570,7 @@
    "clip": "1iMKdv2v4G6u6lY00VK0CbaqrfCxVqr7G#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:00.003855+11:00",
+   "insights_at": "2026-12-12T16:03:43.610249+11:00",
    "permalink": "https://www.instagram.com/reel/DgM2Cl4Ji9e/",
    "series": [
     [
@@ -18986,7 +19169,7 @@
    "clip": "1AGeMJfO3_l7fyB1VQUuzeiexE2qB3Xr-",
    "cta": "share",
    "voiceover": "How snow bums travel to Japan. Three boards I won't even ride, ten base layers, and two jackets.",
-   "insights_at": "2026-12-11T16:04:00.571814+11:00",
+   "insights_at": "2026-12-12T16:03:45.315745+11:00",
    "permalink": "https://www.instagram.com/reel/DgOc83HtZNP/",
    "series": [
     [
@@ -19567,14 +19750,14 @@
    "posted_at": "2026-11-27T13:01:38.966711+11:00",
    "file": "2026-11-27_2_t26.mp4",
    "insights": {
-    "views": 3810,
-    "reach": 2395,
+    "views": 3811,
+    "reach": 2396,
     "likes": 23,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 7075,
+    "ig_reels_avg_watch_time": 7072,
     "reels_skip_rate": 33
    },
    "category": "tip",
@@ -19589,7 +19772,7 @@
    "clip": "1ZbNhfC52tNsGHFsWRVurLj5-Ti3IlJyx#0",
    "cta": "save",
    "voiceover": "Board turns faster than you think. Commit to the fall line, don't bail before the turn starts, and practise on terrain you already know.",
-   "insights_at": "2026-12-11T16:04:01.145666+11:00",
+   "insights_at": "2026-12-12T16:03:46.863024+11:00",
    "permalink": "https://www.instagram.com/reel/DgOj4LSicQX/",
    "series": [
     [
@@ -20188,7 +20371,7 @@
    "clip": "1tH-45ve11miDaheeGio11de3QrY6mcKQ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:01.685027+11:00",
+   "insights_at": "2026-12-12T16:03:48.168386+11:00",
    "permalink": "https://www.instagram.com/reel/DgPGNW2A9gP/",
    "series": [
     [
@@ -20791,7 +20974,7 @@
    "clip": "1tbnEF-YfA0ClZIT1pfZkQo8inaPAv6St",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:02.291061+11:00",
+   "insights_at": "2026-12-12T16:03:49.041649+11:00",
    "permalink": "https://www.instagram.com/reel/DgPT5FCs-xQ/",
    "series": [
     [
@@ -21362,7 +21545,7 @@
      0
     ]
    ],
-   "est_follows": 0.77
+   "est_follows": 0.76
   },
   "18137974783775745": {
    "topic": "x012",
@@ -21394,7 +21577,7 @@
    "clip": "1TBUlzgpClWZQBCS3S8Im1J6akIhkEQ3L",
    "cta": "share",
    "voiceover": "Beginner's guide to deep Japow. Step one, push the board ahead. Step two, get buried to the goggles.",
-   "insights_at": "2026-12-11T16:04:02.854112+11:00",
+   "insights_at": "2026-12-12T16:03:49.976192+11:00",
    "permalink": "https://www.instagram.com/reel/DgQmSRIBFRH/",
    "series": [
     [
@@ -21971,8 +22154,8 @@
    "posted_at": "2026-11-28T09:01:42.060681+11:00",
    "file": "2026-11-28_2_x011.mp4",
    "insights": {
-    "views": 3107,
-    "reach": 2089,
+    "views": 3109,
+    "reach": 2091,
     "likes": 4,
     "comments": 0,
     "shares": 0,
@@ -21993,7 +22176,7 @@
    "clip": "1AmrLrSR682mNgEKTS0oUhOCmaIKHC7da",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:03.558691+11:00",
+   "insights_at": "2026-12-12T16:03:51.081414+11:00",
    "permalink": "https://www.instagram.com/reel/DgQtKnOBEa1/",
    "series": [
     [
@@ -22592,7 +22775,7 @@
    "clip": "1gPvKkeKKWzjyzTVCaJLRTem1GHK2U_vk#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:04.188422+11:00",
+   "insights_at": "2026-12-12T16:03:52.593415+11:00",
    "permalink": "https://www.instagram.com/reel/DgRInMtBHh4/",
    "series": [
     [
@@ -23191,7 +23374,7 @@
    "clip": "19pO01gmAPVPwSma8p8fnmQ3FnqmoMw2h#0",
    "cta": "follow",
    "voiceover": "Camera just got a haircut. Pow day, zero personal space. Yeah, that's the deal on a pow day, no personal space at all, mate.",
-   "insights_at": "2026-12-11T16:04:06.034590+11:00",
+   "insights_at": "2026-12-12T16:03:53.586280+11:00",
    "permalink": "https://www.instagram.com/reel/DgRx0PxqCf-/",
    "series": [
     [
@@ -23785,7 +23968,7 @@
    "clip": "1MOKWz0m3YYQwISnuZTvCvbYXw0biMB0R",
    "cta": "save",
    "voiceover": "Taking mates to the boring run. New skill, old terrain. Learning heelside? Use an easy run. Easy ground keeps it fun.",
-   "insights_at": "2026-12-11T16:04:06.627279+11:00",
+   "insights_at": "2026-12-12T16:03:54.973362+11:00",
    "permalink": "https://www.instagram.com/reel/DgTR8sQBTOH/",
    "series": [
     [
@@ -24367,7 +24550,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "save",
    "voiceover": "Powder's basically a beanbag, right? Meanwhile my quads are begging me to stop. Push the board ahead, core engaged.",
-   "insights_at": "2026-12-11T16:04:07.206573+11:00",
+   "insights_at": "2026-12-12T16:03:56.191722+11:00",
    "permalink": "https://www.instagram.com/reel/DgTmjDSALIn/",
    "series": [
     [
@@ -24927,14 +25110,14 @@
    "posted_at": "2026-11-29T16:01:54.901439+11:00",
    "file": "2026-11-29_3_m66ad54.mp4",
    "insights": {
-    "views": 2393,
-    "reach": 1628,
+    "views": 2397,
+    "reach": 1632,
     "likes": 10,
     "comments": 0,
     "shares": 4,
     "saved": 1,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 6038,
+    "ig_reels_avg_watch_time": 6041,
     "reels_skip_rate": 40.5
    },
    "category": "moment",
@@ -24949,7 +25132,7 @@
    "clip": "1o2oTrn_xNH1xBbdmml6XJFXnbnjGkhZW#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:07.777807+11:00",
+   "insights_at": "2026-12-12T16:03:57.376604+11:00",
    "permalink": "https://www.instagram.com/reel/DgUCDassdcb/",
    "series": [
     [
@@ -25546,7 +25729,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:08.388855+11:00",
+   "insights_at": "2026-12-12T16:03:58.499119+11:00",
    "permalink": "https://www.instagram.com/reel/DgUWm3cIS9S/",
    "series": [
     [
@@ -26135,7 +26318,7 @@
    "clip": "1XW_t12F-_kKpPdryEt-GCkiDBhitnsKo#0",
    "cta": "share",
    "voiceover": "How instructors ride when someone's filming. Suddenly every turn is textbook. Ask me about the other forty runs.",
-   "insights_at": "2026-12-11T16:04:08.994921+11:00",
+   "insights_at": "2026-12-12T16:03:59.656852+11:00",
    "permalink": "https://www.instagram.com/reel/DgUkbvjhPGE/",
    "series": [
     [
@@ -26720,7 +26903,7 @@
    "clip": "1vcAYzTU8AmY2q956WmaxpzRNrlxZUKdL#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:09.760814+11:00",
+   "insights_at": "2026-12-12T16:04:00.301008+11:00",
    "permalink": "https://www.instagram.com/reel/DgWSS_uORWt/",
    "series": [
     [
@@ -27273,14 +27456,14 @@
    "posted_at": "2026-11-30T16:01:31.393886+11:00",
    "file": "2026-11-30_2_t30.mp4",
    "insights": {
-    "views": 1519,
+    "views": 1521,
     "reach": 1129,
     "likes": 6,
     "comments": 0,
     "shares": 3,
     "saved": 3,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 5580,
+    "ig_reels_avg_watch_time": 5576,
     "reels_skip_rate": 40.3
    },
    "category": "tip",
@@ -27300,7 +27483,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "follow",
    "voiceover": "Trying switch for the first time? Skip the turns. Falling leaf first. Easy terrain, eyes up, stay centred.",
-   "insights_at": "2026-12-11T16:04:10.305990+11:00",
+   "insights_at": "2026-12-12T16:04:01.709445+11:00",
    "permalink": "https://www.instagram.com/reel/DgWmzmdhv3P/",
    "series": [
     [
@@ -27846,14 +28029,14 @@
    "posted_at": "2026-11-30T18:01:57.394458+11:00",
    "file": "2026-11-30_3_t24.mp4",
    "insights": {
-    "views": 1678,
-    "reach": 1309,
+    "views": 1679,
+    "reach": 1310,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 7489,
+    "ig_reels_avg_watch_time": 7485,
     "reels_skip_rate": 31.1
    },
    "category": "tip",
@@ -27873,7 +28056,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "follow",
    "voiceover": "I'm not nervous about the park. Also me, checking every feature twice. Looking first isn't scared, it's smart. Then start small and wait your turn.",
-   "insights_at": "2026-12-11T16:04:10.835260+11:00",
+   "insights_at": "2026-12-12T16:04:03.017440+11:00",
    "permalink": "https://www.instagram.com/reel/DgW0k7qtmlX/",
    "series": [
     [
@@ -28434,7 +28617,7 @@
    "clip": "15s-3qEh5lBKkO9-NnMs2Jtu2SAHYfzlE#0",
    "cta": "share",
    "voiceover": "Everyone's like, wow, what a view. Meanwhile me, I'm just wondering, is it snowing at the hill yet?",
-   "insights_at": "2026-12-11T16:04:11.514812+11:00",
+   "insights_at": "2026-12-12T16:04:05.043242+11:00",
    "permalink": "https://www.instagram.com/reel/DgXCVmIMRG8/",
    "series": [
     [
@@ -29014,7 +29197,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:12.145193+11:00",
+   "insights_at": "2026-12-12T16:04:06.228674+11:00",
    "permalink": "https://www.instagram.com/reel/DgXQBIQzynp/",
    "series": [
     [
@@ -29567,15 +29750,15 @@
    "posted_at": "2026-12-01T08:01:35.681496+11:00",
    "file": "2026-12-01_1_t21.mp4",
    "insights": {
-    "views": 2285,
+    "views": 2287,
     "reach": 1584,
     "likes": 7,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7157,
-    "reels_skip_rate": 35
+    "ig_reels_avg_watch_time": 7160,
+    "reels_skip_rate": 34.9
    },
    "category": "tip",
    "style": "pov",
@@ -29589,7 +29772,7 @@
    "clip": "1DQP0UolRvpYbROvWx6xOc8nELfjEnxVR#0",
    "cta": "share",
    "voiceover": "Riding powder without nosediving? Don't just lean back. Push the board ahead as you hit the deep stuff. Keep it flowing, edging matters less in pow.",
-   "insights_at": "2026-12-11T16:04:13.607003+11:00",
+   "insights_at": "2026-12-12T16:04:07.794842+11:00",
    "permalink": "https://www.instagram.com/reel/DgYUrfiJeB-/",
    "series": [
     [
@@ -30153,7 +30336,7 @@
    "clip": "1gI21fcS5IU7oCaUtZVjLIDZ-seVhNaKo#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:14.210702+11:00",
+   "insights_at": "2026-12-12T16:04:09.333435+11:00",
    "permalink": "https://www.instagram.com/reel/DgYbiv9PTFD/",
    "series": [
     [
@@ -30704,7 +30887,7 @@
    "clip": "1qFIyGKA9tvXG8uS3bjxuZc1v4yR2zYA9",
    "cta": "save",
    "voiceover": "How seasonnaires move on day ninety. Three hours sleep, still first lift. Legs running purely on vibes.",
-   "insights_at": "2026-12-11T16:04:16.459413+11:00",
+   "insights_at": "2026-12-12T16:04:14.820687+11:00",
    "permalink": "https://www.instagram.com/reel/DgY3AegJboB/",
    "series": [
     [
@@ -31265,7 +31448,7 @@
    "clip": "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH",
    "cta": "save",
    "voiceover": "Stop hiding in a squat. Rise up to let the old edge go, re-centre over the board, stay loose, not locked in a squat.",
-   "insights_at": "2026-12-11T16:04:17.373676+11:00",
+   "insights_at": "2026-12-12T16:04:16.241870+11:00",
    "permalink": "https://www.instagram.com/reel/DgZZWTRANXm/",
    "series": [
     [
@@ -31833,7 +32016,7 @@
    "clip": "1D4YBOdN1K8fuJAV6-2ERT1KdV9P1uAp7",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:17.855694+11:00",
+   "insights_at": "2026-12-12T16:04:17.560772+11:00",
    "permalink": "https://www.instagram.com/reel/DgZnEpBtMGw/",
    "series": [
     [
@@ -32387,7 +32570,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "save",
    "voiceover": "Turns skidding? Quit doing this. Stop pushing the board round. Sink into the turn instead. It should feel smooth, not shoved.",
-   "insights_at": "2026-12-11T16:04:18.505710+11:00",
+   "insights_at": "2026-12-12T16:04:19.528823+11:00",
    "permalink": "https://www.instagram.com/reel/Dga5iCmR0gr/",
    "series": [
     [
@@ -32945,7 +33128,7 @@
    "clip": "12Pr_jyt_lZ_u0rymOv84H-wTAwCvOygR#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:20.776184+11:00",
+   "insights_at": "2026-12-12T16:04:24.390811+11:00",
    "permalink": "https://www.instagram.com/reel/DgbU8XJBaDq/",
    "series": [
     [
@@ -33516,7 +33699,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "Mate says just follow me, it's easy. I'm like, that's what works for you, mate. A lesson fixes what's going wrong.",
-   "insights_at": "2026-12-11T16:04:22.739419+11:00",
+   "insights_at": "2026-12-12T16:04:26.437368+11:00",
    "permalink": "https://www.instagram.com/reel/DgbbzbHwzvx/",
    "series": [
     [
@@ -34084,7 +34267,7 @@
    "clip": "1fYpin2GFdhBhnWYY4Ldt_L2X4RqEoNc7#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:23.304295+11:00",
+   "insights_at": "2026-12-12T16:04:27.784155+11:00",
    "permalink": "https://www.instagram.com/reel/Dgb-I8chK-2/",
    "series": [
     [
@@ -34652,7 +34835,7 @@
    "clip": "1jAqvwgOL9q5_y__rNHinCYFCEXK1M1Pu",
    "cta": "share",
    "voiceover": "Seasonnaires on a clear Yotei day. Camera roll, ninety percent one volcano. Lap count, still one.",
-   "insights_at": "2026-12-11T16:04:24.508699+11:00",
+   "insights_at": "2026-12-12T16:04:29.290556+11:00",
    "permalink": "https://www.instagram.com/reel/DgcZno9C5Z-/",
    "series": [
     [
@@ -35220,7 +35403,7 @@
    "clip": "12UMIaA61TUn85TvDqegh6WZcXQo5tsw2#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:25.150719+11:00",
+   "insights_at": "2026-12-12T16:04:30.542686+11:00",
    "permalink": "https://www.instagram.com/reel/DgdlKZ5RCky/",
    "series": [
     [
@@ -35795,7 +35978,7 @@
    "clip": "1I695ufy43EBZAupEW87hqtNiAMh0a_nE#0",
    "cta": "share",
    "voiceover": "Swap your commute for this? Ski town rush hour, mate. Nobody here is in a hurry.",
-   "insights_at": "2026-12-11T16:04:25.749512+11:00",
+   "insights_at": "2026-12-12T16:04:31.512247+11:00",
    "permalink": "https://www.instagram.com/reel/Dgd5vCEtVAA/",
    "series": [
     [
@@ -36338,7 +36521,7 @@
      0
     ]
    ],
-   "est_follows": 0.23
+   "est_follows": 0.22
   },
   "18031361306702441": {
    "topic": "a001",
@@ -36370,7 +36553,7 @@
    "clip": "16OPekT_KNYO2-kN9xPYyfxp0WXCA8EJe",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:26.325611+11:00",
+   "insights_at": "2026-12-12T16:04:32.648493+11:00",
    "permalink": "https://www.instagram.com/reel/DgeVOXxCeyx/",
    "series": [
     [
@@ -36937,15 +37120,15 @@
    "posted_at": "2026-12-03T18:01:42.266530+11:00",
    "file": "2026-12-03_4_a003.mp4",
    "insights": {
-    "views": 2194,
-    "reach": 1489,
+    "views": 2201,
+    "reach": 1493,
     "likes": 21,
     "comments": 0,
     "shares": 1,
     "saved": 5,
     "total_interactions": 27,
-    "ig_reels_avg_watch_time": 7116,
-    "reels_skip_rate": 32.6
+    "ig_reels_avg_watch_time": 7113,
+    "reels_skip_rate": 32.7
    },
    "category": "tip",
    "style": "question",
@@ -36959,7 +37142,7 @@
    "clip": "1PbzrFwLxeWPvkn-fI79e0EgqP8Y5wuXy",
    "cta": "follow",
    "voiceover": "Powder doesn't care about your edges. Edging matters less in deep snow. Push the board ahead, let it glide. Relax, it's doing the work.",
-   "insights_at": "2026-12-11T16:04:26.855120+11:00",
+   "insights_at": "2026-12-12T16:04:33.933567+11:00",
    "permalink": "https://www.instagram.com/reel/Dgei8CuPDHt/",
    "series": [
     [
@@ -37549,7 +37732,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "follow",
    "voiceover": "First park lap? Make it boring. Features change every morning, so take a slow run through first. Feels boring. That's the point.",
-   "insights_at": "2026-12-11T16:04:27.400523+11:00",
+   "insights_at": "2026-12-12T16:04:35.299628+11:00",
    "permalink": "https://www.instagram.com/reel/DgetwLbsUiX/",
    "series": [
     [
@@ -38112,14 +38295,14 @@
    "posted_at": "2026-12-04T08:01:28.936303+11:00",
    "file": "2026-12-04_1_x013.mp4",
    "insights": {
-    "views": 1789,
+    "views": 1790,
     "reach": 1253,
     "likes": 6,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 6279,
+    "ig_reels_avg_watch_time": 6275,
     "reels_skip_rate": 45.1
    },
    "category": "tip",
@@ -38139,7 +38322,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:27.979585+11:00",
+   "insights_at": "2026-12-12T16:04:36.677272+11:00",
    "permalink": "https://www.instagram.com/reel/DggDCtSxZpl/",
    "series": [
     [
@@ -38728,7 +38911,7 @@
    "clip": "15VsSqdWdhJC0vzBbtuLtSPa73dQ-Ucf9#0",
    "cta": "follow",
    "voiceover": "I've got a lesson at nine. Responsible adult, right here. Also me, one quick lap first. Just the one, obviously.",
-   "insights_at": "2026-12-11T16:04:28.600344+11:00",
+   "insights_at": "2026-12-12T16:04:37.990157+11:00",
    "permalink": "https://www.instagram.com/reel/DggKA2lBzau/",
    "series": [
     [
@@ -39295,14 +39478,14 @@
    "posted_at": "2026-12-04T16:33:04.066561+11:00",
    "file": "2026-12-04_3_t23.mp4",
    "insights": {
-    "views": 1667,
-    "reach": 1330,
+    "views": 1670,
+    "reach": 1332,
     "likes": 11,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 6576,
+    "ig_reels_avg_watch_time": 6577,
     "reels_skip_rate": 33
    },
    "category": "tip",
@@ -39322,7 +39505,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "follow",
    "voiceover": "Small jumps keep ending in stacks? You're standing up too hard off the lip. Stay compact, compress in the air. Feels small, not stretched.",
-   "insights_at": "2026-12-11T16:04:29.191144+11:00",
+   "insights_at": "2026-12-12T16:04:39.781046+11:00",
    "permalink": "https://www.instagram.com/reel/Dgg9lsYBWy6/",
    "series": [
     [
@@ -39937,7 +40120,7 @@
    "clip": "1wSNZrDU42ymoQSy3KF0Ho5U_bcJ8IsFM",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:29.816260+11:00",
+   "insights_at": "2026-12-12T16:04:40.775205+11:00",
    "permalink": "https://www.instagram.com/reel/DghHNUSKs51/",
    "series": [
     [
@@ -40540,7 +40723,7 @@
    "clip": "1ERLQGGkzZcq35ztTwZ-I98wwT3m0k_O2#0",
    "cta": "share",
    "voiceover": "Me, I'm basically a powder natural. Born for it, honestly, no worries at all. Also me, ten seconds later.",
-   "insights_at": "2026-12-11T16:04:30.366215+11:00",
+   "insights_at": "2026-12-12T16:04:42.162243+11:00",
    "permalink": "https://www.instagram.com/reel/DghcUAUBJKF/",
    "series": [
     [
@@ -41136,7 +41319,7 @@
    "clip": "1yaz9N71WnI_0x9-xIZd-rvMg9cMTqeS6#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:31.021444+11:00",
+   "insights_at": "2026-12-12T16:04:42.968241+11:00",
    "permalink": "https://www.instagram.com/reel/Dgiuv18hszt/",
    "series": [
     [
@@ -41737,7 +41920,7 @@
    "clip": "1TBUlzgpClWZQBCS3S8Im1J6akIhkEQ3L",
    "cta": "share",
    "voiceover": "Japow depth chart, by my goggles. Ankle deep? Cute. Goggle deep? That's the first time in pow, in seconds.",
-   "insights_at": "2026-12-11T16:04:31.640369+11:00",
+   "insights_at": "2026-12-12T16:04:44.393512+11:00",
    "permalink": "https://www.instagram.com/reel/DgjDVBtTlMy/",
    "series": [
     [
@@ -42318,15 +42501,15 @@
    "posted_at": "2026-12-05T13:01:27.725169+11:00",
    "file": "2026-12-05_3_mc14388.mp4",
    "insights": {
-    "views": 609,
+    "views": 611,
     "reach": 431,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5175,
-    "reels_skip_rate": 50.2
+    "ig_reels_avg_watch_time": 5183,
+    "reels_skip_rate": 50.1
    },
    "category": "moment",
    "style": "question",
@@ -42340,7 +42523,7 @@
    "clip": "1PUfndhTjrl1kEQ5eh4n7O61YI7gLf8Ls#0",
    "cta": "save",
    "voiceover": "Skier mate watching this clip. Takes a long look, doesn't say anything for a bit, then goes, fine. I get it now.",
-   "insights_at": "2026-12-11T16:04:32.219148+11:00",
+   "insights_at": "2026-12-12T16:04:45.813278+11:00",
    "permalink": "https://www.instagram.com/reel/DgjKK0uSODo/",
    "series": [
     [
@@ -42941,7 +43124,7 @@
    "clip": "1AmrLrSR682mNgEKTS0oUhOCmaIKHC7da",
    "cta": "save",
    "voiceover": "Toe turn myth I bust. You lift your heels to edge? Nah, heels stay down in your boots. Feel it in the balls of your feet.",
-   "insights_at": "2026-12-11T16:04:32.773931+11:00",
+   "insights_at": "2026-12-12T16:04:46.904156+11:00",
    "permalink": "https://www.instagram.com/reel/Dgjzf7-O3Na/",
    "series": [
     [
@@ -43545,7 +43728,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:33.303145+11:00",
+   "insights_at": "2026-12-12T16:04:48.670673+11:00",
    "permalink": "https://www.instagram.com/reel/DgkBIGVJICa/",
    "series": [
     [
@@ -44146,7 +44329,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:33.787459+11:00",
+   "insights_at": "2026-12-12T16:04:49.913206+11:00",
    "permalink": "https://www.instagram.com/reel/DglMqxxJr__/",
    "series": [
     [
@@ -44735,7 +44918,7 @@
    "clip": "1rgYftjhmuuGImgfxSCqKermyBdsGwKVJ#0",
    "cta": "follow",
    "voiceover": "Me, telling myself the groomer home is totally fine. Yeah, sure mate. Also me, one pillow later.",
-   "insights_at": "2026-12-11T16:04:34.480375+11:00",
+   "insights_at": "2026-12-12T16:04:50.889510+11:00",
    "permalink": "https://www.instagram.com/reel/DglThaHB0b0/",
    "series": [
     [
@@ -45325,7 +45508,7 @@
    "clip": "1MOKWz0m3YYQwISnuZTvCvbYXw0biMB0R",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:35.023851+11:00",
+   "insights_at": "2026-12-12T16:04:53.088600+11:00",
    "permalink": "https://www.instagram.com/reel/DgloHGhMSXm/",
    "series": [
     [
@@ -45914,7 +46097,7 @@
    "clip": "1AoHWWq-cpU7Lp7e3LBi1IMuj43H4qZG1#0",
    "cta": "follow",
    "voiceover": "Meant to be one cruisy lap. Then I spotted that snow bank. And yeah, you can probably guess how the cruisy part went.",
-   "insights_at": "2026-12-11T16:04:35.584247+11:00",
+   "insights_at": "2026-12-12T16:04:53.919681+11:00",
    "permalink": "https://www.instagram.com/reel/Dglu_JQu1pR/",
    "series": [
     [
@@ -46508,7 +46691,7 @@
    "clip": "1F4d8O-OdVSon7K4AMH_G-4H9I902D6L9",
    "cta": "follow",
    "voiceover": "Quads on fire by lap two? Yeah, that's the lean back talking. Push your board ahead instead.",
-   "insights_at": "2026-12-11T16:04:36.065006+11:00",
+   "insights_at": "2026-12-12T16:04:55.088033+11:00",
    "permalink": "https://www.instagram.com/reel/DgmRToTh7rE/",
    "series": [
     [
@@ -47097,7 +47280,7 @@
    "clip": "1arKIIGkmgEAncNdO6JP-VXqAWKAVyhQD#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:36.643657+11:00",
+   "insights_at": "2026-12-12T16:04:56.434002+11:00",
    "permalink": "https://www.instagram.com/reel/Dgn4U7FBbOv/",
    "series": [
     [
@@ -47677,7 +47860,7 @@
    "clip": "1DkU2E4xzVUdsNbJ66P2obruxbbLeceDG",
    "cta": "follow",
    "voiceover": "When your mate's teaching you. Mate goes, just do what I do. Friends teach what works for them.",
-   "insights_at": "2026-12-11T16:04:37.156977+11:00",
+   "insights_at": "2026-12-12T16:04:57.639131+11:00",
    "permalink": "https://www.instagram.com/reel/DgoTyXHB4rX/",
    "series": [
     [
@@ -48252,7 +48435,7 @@
    "clip": "1LvJ9FSsH1WB7apDWbp1mOTNu-jn6DvlQ#0",
    "cta": "follow",
    "voiceover": "Yep, I still eat snow, even as an instructor. Everyone falls, instructors included. So just relax and go with it.",
-   "insights_at": "2026-12-11T16:04:37.663026+11:00",
+   "insights_at": "2026-12-12T16:04:58.986542+11:00",
    "permalink": "https://www.instagram.com/reel/DgooYB0Sog6/",
    "series": [
     [
@@ -48832,7 +49015,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-11T16:04:38.337707+11:00",
+   "insights_at": "2026-12-12T16:05:00.456557+11:00",
    "permalink": "https://www.instagram.com/reel/Dgo2GbDPe5-/",
    "series": [
     [
@@ -49412,7 +49595,7 @@
    "clip": "1aQwvJpFcKiyz67jgSdC52ygj74XDR4JH",
    "cta": "share",
    "voiceover": "Thought turning was all muscle. Nah. Instructor me says rise, then re-centre. Smooth beats strong every time.",
-   "insights_at": "2026-12-11T16:04:38.913049+11:00",
+   "insights_at": "2026-12-12T16:05:01.679434+11:00",
    "permalink": "https://www.instagram.com/reel/DgpKtsuqwJv/",
    "series": [
     [
@@ -49965,14 +50148,14 @@
    "posted_at": "2026-12-08T09:01:36.897668+11:00",
    "file": "2026-12-08_1_f03.mp4",
    "insights": {
-    "views": 1506,
-    "reach": 1115,
+    "views": 1508,
+    "reach": 1117,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6377,
+    "ig_reels_avg_watch_time": 6375,
     "reels_skip_rate": 38.9
    },
    "category": "freestyle",
@@ -49987,7 +50170,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "share",
    "voiceover": "Nose press not lifting the tail? Your weight isn't over the nose yet. Flex the front ankle and knee. Feels like sinking forward, not leaning.",
-   "insights_at": "2026-12-11T16:04:39.421179+11:00",
+   "insights_at": "2026-12-12T16:05:02.773068+11:00",
    "permalink": "https://www.instagram.com/reel/DgqdGrMt_xt/",
    "series": [
     [
@@ -50552,7 +50735,7 @@
    "clip": "1nB2qP8G0M1lUXRC98JTFP3yqIAsKnh7T",
    "cta": "share",
    "voiceover": "You missed the unload. Stay on. Seriously, just stay on. Ten seconds of awkward beats a bad bail.",
-   "insights_at": "2026-12-11T16:04:41.550635+11:00",
+   "insights_at": "2026-12-12T16:05:08.726853+11:00",
    "permalink": "https://www.instagram.com/reel/Dgq4luKB8vV/",
    "series": [
     [
@@ -51130,7 +51313,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "follow",
    "voiceover": "I can save this one. Fighting it just makes it hurt more. Let it happen, go with the roll. Then give the thumbs up.",
-   "insights_at": "2026-12-11T16:04:42.783295+11:00",
+   "insights_at": "2026-12-12T16:05:09.844959+11:00",
    "permalink": "https://www.instagram.com/reel/DgrNOcIxehb/",
    "series": [
     [
@@ -51698,7 +51881,7 @@
    "clip": "13dVWH9BV4zvA8m4LAJ5uw-LdTJ8hnYfH#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-11T17:01:40.410317+11:00",
+   "insights_at": "2026-12-12T16:05:10.967578+11:00",
    "permalink": "https://www.instagram.com/reel/Dgra6EPJVhi/",
    "series": [
     [
@@ -52273,7 +52456,7 @@
    "clip": "13fi2uZIO4ePIlq6pzYHYZVgtJ_FLz1du#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-11T20:01:54.073364+11:00",
+   "insights_at": "2026-12-12T16:05:11.966124+11:00",
    "permalink": "https://www.instagram.com/reel/Dgrov6RuyIn/",
    "series": [
     [
@@ -52858,7 +53041,7 @@
    "clip": "1k6BVA5Tjjf3Iieu9jyRnA3T1ttKbu4YJ",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T08:01:46.522157+11:00",
+   "insights_at": "2026-12-12T16:05:12.762335+11:00",
    "permalink": "https://www.instagram.com/reel/DgtB5dPgBq4/",
    "series": [
     [
@@ -53433,7 +53616,7 @@
    "clip": "1wGlDMp_52NVtD4oQCnXjrNzhbJxeHWMK#0",
    "cta": "follow",
    "voiceover": "One run then I'm heading in. Yeah, that's the plan. Also me, four tree laps later, still not heading in.",
-   "insights_at": "2026-12-12T11:01:34.636137+11:00",
+   "insights_at": "2026-12-12T16:05:14.560486+11:00",
    "permalink": "https://www.instagram.com/reel/DgtWgFehDAG/",
    "series": [
     [
@@ -54008,7 +54191,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "follow",
    "voiceover": "Heel turn mistake, every single lesson. You're folding at the waist. Sink through the hips instead. Core on, glutes tight, back rounded.",
-   "insights_at": "2026-12-12T13:01:35.468261+11:00",
+   "insights_at": "2026-12-12T16:05:15.871623+11:00",
    "permalink": "https://www.instagram.com/reel/DgtdYRJhI5e/",
    "series": [
     [
@@ -54590,7 +54773,7 @@
    "clip": "1GdcEFUTse48J2dPCLr9DlkBwQD-M23Ww#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T15:01:36.873812+11:00",
+   "insights_at": "2026-12-12T16:05:17.123834+11:00",
    "permalink": "https://www.instagram.com/reel/Dgtx-nwpgVd/",
    "series": [
     [
@@ -55133,7 +55316,7 @@
      0
     ]
    ],
-   "est_follows": 0.89
+   "est_follows": 0.88
   },
   "18098307479661948": {
    "topic": "t01",
@@ -55170,7 +55353,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": "Me thinking folding in half is balance. Instructor me says hips over the board. Bend your ankles and knees instead. Don't break at the waist.",
-   "insights_at": "2026-12-12T16:02:25.802494+11:00",
+   "insights_at": "2026-12-12T16:05:18.114723+11:00",
    "permalink": "https://www.instagram.com/reel/DgubKpYurLQ/",
    "series": [
     [
@@ -55703,7 +55886,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:26.845877+11:00",
+   "insights_at": "2026-12-12T16:05:19.559710+11:00",
    "permalink": "https://www.instagram.com/reel/Dgvf2brB5Ot/",
    "series": [
     [
@@ -56171,7 +56354,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "follow",
    "voiceover": "One mistake behind every skidding turn. It's usually folding at the waist. Core strong, knees and hips into it. Sink into the turn, don't push.",
-   "insights_at": "2026-12-12T16:02:27.994914+11:00",
+   "insights_at": "2026-12-12T16:05:20.557179+11:00",
    "permalink": "https://www.instagram.com/reel/DgvmydIh2u3/",
    "series": [
     [
@@ -56627,7 +56810,7 @@
    "clip": "1NfAV4f2FqcGQ-BAc7lQnbuO2xyRh4z-B#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:29.350971+11:00",
+   "insights_at": "2026-12-12T16:05:22.507255+11:00",
    "permalink": "https://www.instagram.com/reel/Dgv7W3phK8G/",
    "series": [
     [
@@ -57055,7 +57238,7 @@
    "clip": "1IRvuoT5b5dRjOJVmCxODPZiid5fo-w_3#0",
    "cta": "follow",
    "voiceover": "Hot take: hands have a home. Front hand, heel edge, near the nose. Back hand, toe edge, near the tail. Should feel loose, not locked.",
-   "insights_at": "2026-12-12T16:02:30.421376+11:00",
+   "insights_at": "2026-12-12T16:05:23.925191+11:00",
    "permalink": "https://www.instagram.com/reel/DgwCMywKiLr/",
    "series": [
     [
@@ -57484,7 +57667,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "share",
    "voiceover": "I rode that rail yesterday. Cool story, but features change every morning. Slow run through first, every time.",
-   "insights_at": "2026-12-12T16:02:31.371968+11:00",
+   "insights_at": "2026-12-12T16:05:25.046031+11:00",
    "permalink": "https://www.instagram.com/reel/DgwkgscC0Xh/",
    "series": [
     [
@@ -57870,7 +58053,7 @@
    "clip": "1Il689744C6gx4g6IxM0__zu5jjTJFMGI#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:32.495551+11:00",
+   "insights_at": "2026-12-12T16:05:26.210308+11:00",
    "permalink": "https://www.instagram.com/reel/DgyEoxQB9iu/",
    "series": [
     [
@@ -58156,7 +58339,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:33.655576+11:00",
+   "insights_at": "2026-12-12T16:05:28.056281+11:00",
    "permalink": "https://www.instagram.com/reel/DgyLfwbho4K/",
    "series": [
     [
@@ -58397,7 +58580,8 @@
      0,
      1
     ]
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18055623458810514": {
    "topic": "t21",
@@ -58429,7 +58613,7 @@
    "clip": "1BIS4KZag24GYc3PyY5kbValKtf0MN_2n#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:34.730647+11:00",
+   "insights_at": "2026-12-12T16:05:29.243305+11:00",
    "permalink": "https://www.instagram.com/reel/Dgy7mZbugYv/",
    "series": [
     [
@@ -58635,7 +58819,7 @@
    "posted_at": "2026-12-11T18:01:29.382105+11:00",
    "file": "2026-12-11_4_x013.mp4",
    "insights": {
-    "views": 758,
+    "views": 759,
     "reach": 523,
     "likes": 0,
     "comments": 0,
@@ -58643,7 +58827,7 @@
     "saved": 3,
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5851,
-    "reels_skip_rate": 45.2
+    "reels_skip_rate": 45.1
    },
    "category": "tip",
    "style": "list",
@@ -58662,7 +58846,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:35.704733+11:00",
+   "insights_at": "2026-12-12T16:05:30.005070+11:00",
    "permalink": "https://www.instagram.com/reel/DgzJdWfgEop/",
    "series": [
     [
@@ -58833,7 +59017,8 @@
      0,
      3
     ]
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18103285640654257": {
    "topic": "t08",
@@ -58870,7 +59055,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:36.489485+11:00",
+   "insights_at": "2026-12-12T16:05:32.567765+11:00",
    "permalink": "https://www.instagram.com/reel/DgzkwHnCTFL/",
    "series": [
     [
@@ -59013,7 +59198,8 @@
      0,
      0
     ]
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18068219600799703": {
    "topic": "t26",
@@ -59030,8 +59216,8 @@
     "shares": 3,
     "saved": 7,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 7094,
-    "reels_skip_rate": 32.5
+    "ig_reels_avg_watch_time": 7092,
+    "reels_skip_rate": 32.6
    },
    "category": "tip",
    "style": "pov",
@@ -59045,7 +59231,7 @@
    "clip": "1qbug0CtBuEZjhig-dxdZeRbwjyB2oJ8u#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:37.653554+11:00",
+   "insights_at": "2026-12-12T16:05:33.617980+11:00",
    "permalink": "https://www.instagram.com/reel/Dg0wUCeMov6/",
    "series": [
     [
@@ -59114,7 +59300,8 @@
    ],
    "alerted": [
     2000
-   ]
+   ],
+   "est_follows": 0.0
   },
   "18124648802069716": {
    "topic": "t24",
@@ -59151,7 +59338,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-12T16:02:38.728969+11:00",
+   "insights_at": "2026-12-12T16:05:36.679272+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1E6cAqIxG/",
    "series": [
     [
@@ -59231,7 +59418,8 @@
      0,
      0
     ]
-   ]
+   ],
+   "est_follows": 0.0
   }
  },
  "followers": {
@@ -59254,34 +59442,10 @@
   "2026-12-08": 958,
   "2026-12-09": 959,
   "2026-12-10": 962,
-  "2026-12-11": 962
+  "2026-12-11": 962,
+  "2026-12-12": 961
  },
  "log": [
-  "2026-11-24 02:47 Writer error for i01: Expecting property name enclosed in double quotes: line 2 column 402 (char 418)",
-  "2026-11-24 02:48 Reviewer rejected text for i01: gemini: The reel content does not address the assigned topic (APSI Level 1 certification pathway / how to become a snowboard instructor in Australia) and is completely off-topic.",
-  "2026-11-24 02:48 Skipped i01: no good life text",
-  "2026-11-24 02:52 Critic rejected all 3 texts for t24 (attempt 1)",
-  "2026-11-24 03:06 Queued 5 reels for 2026-11-25: ['t23', 't24', 's05', 's01', 't01']",
-  "2026-11-24 12:21 Posted trial reel 2026-11-24_1_t08.mp4 -> 18001465518105133",
-  "2026-11-24 12:21 Saved 14 ratings from you",
-  "2026-11-24 12:36 Studied 85 of your reels for your voice: Conor's voice is self-deprecating, irreverent, and deeply rooted in authentic ski-town and seasonnaire culture. His audi",
-  "2026-11-24 13:16 Posted trial reel 2026-11-24_2_i05.mp4 -> 18111453002627188",
-  "2026-11-24 14:57 Re-rendered 2026-11-25 07:30 t23 with sound sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
-  "2026-11-24 16:25 Trend idea rejected (gemini: The rule for Niseko snowfall requires stating that it averages 'around' 15 metres a season ('around', never exact). Stating an exact 'Fifteen metres of light powder' contradicts this rule and is misleading.): That first look at Mount Yotei",
-  "2026-11-24 16:28 Trend 'Screen Recording 2026-11-24 at 1.09.56 pm.mov' (gemini (scroll)) -> Park safety near miss / hazard callout, Beginner struggle vs pro execution contrast, Camera flip scenic mountain reveal: 5 new ideas ['x001', 'x002', 'x003', 'x004', 'x005']",
-  "2026-11-24 16:29 Updated insights for 7 reels",
-  "2026-11-24 18:04 Post failed for 2026-11-24_3_t30.mp4 (attempt 1): Client error '403 Forbidden' for url 'https://rest.fal.ai/storage/auth/token?storage_type=fal-cdn-v3'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-  "2026-11-24 19:01 Post failed for 2026-11-24_3_t30.mp4 (attempt 2): Client error '403 Forbidden' for url 'https://rest.fal.ai/storage/auth/token?storage_type=fal-cdn-v3'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-  "2026-11-24 20:02 Post failed for 2026-11-24_3_t30.mp4 (attempt 3): Client error '403 Forbidden' for url 'https://rest.fal.ai/storage/auth/token?storage_type=fal-cdn-v3'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-  "2026-11-24 20:02 Notification sent: ❌ A reel failed to post: How to learn switch faster",
-  "2026-11-24 20:12 Posted trial reel 2026-11-24_3_t30.mp4 -> 18001353348104587",
-  "2026-11-24 21:02 Posted trial reel 2026-11-24_4_f05.mp4 -> 18656049007045521",
-  "2026-11-24 22:02 Posted trial reel 2026-11-24_5_b03.mp4 -> 18119617553107797",
-  "2026-11-25 06:02 View alert sent: The one cue that makes falling less scary (2,016 views)",
-  "2026-11-25 08:02 Attached Instagram sound Young Folks - NCWU Spectrum to 2026-11-25_1_t23.mp4",
-  "2026-11-25 08:02 Posted trial reel 2026-11-25_1_t23.mp4 -> 18177196378458850",
-  "2026-11-25 09:02 Posted trial reel 2026-11-25_2_t24.mp4 -> 18079248290739988",
-  "2026-11-25 12:02 Posted trial reel 2026-11-25_3_s05.mp4 -> 18118440533037939",
   "2026-11-25 16:02 Instagram trending music: 25 songs, 25 new today",
   "2026-11-25 16:02 Updated insights for 13 reels",
   "2026-11-25 16:06 Fit check 1/5, swapped out x006 (ai): The text states 'board in other [hand]', but the board is under his feet; additionally, the AI footage glitches with his feet stepping through the board and a random object falling from the sky at the end.",
@@ -59556,7 +59720,32 @@
   "2026-12-12 09:02 Posted trial reel 2026-12-12_1_t26.mp4 -> 18068219600799703",
   "2026-12-12 12:02 Posted trial reel 2026-12-12_2_t24.mp4 -> 18124648802069716",
   "2026-12-12 12:02 View alert sent: Scared of pointing down the hill? (2,008 views)",
-  "2026-12-12 16:02 Posted trial reel 2026-12-12_3_b03.mp4 -> 18065335763546001"
+  "2026-12-12 16:03 Instagram trending music: 25 songs, 3 new today",
+  "2026-12-12 16:05 Updated insights for 95 reels",
+  "2026-12-12 16:05 Mascot clip a008_20261207_00.mp4: flop, retired",
+  "2026-12-12 16:05 Mascot clip a005_20261207_00.mp4: winner, 2 extra uses",
+  "2026-12-12 16:05 Writer error for t15: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFS3RCNBgjy1c63TmwG, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:05 Writer error for t15: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFS4WRkijSc6aniico5, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:05 Voiceover failed for t15, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFS7fgWnFwTTXWqRfQH, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFThfc9cY537djj7e8S, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFTiUj9fUrL2ZaAvhBc, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Voiceover failed for f03, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFTmb12rxuPLXDBH2uh, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVrT172Phhz3cBXRq3, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVsG7u1Upu4266r8UG, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Skipped x012: no good life text",
+  "2026-12-12 16:06 Writer error for t01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVyQhz138CwA7AKS6Q, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Writer error for t01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVzCpz61XW6sAG5e2E, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:06 Voiceover failed for t01, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFW2ymMUoLyqvpj24Fa, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFfzhdPaEQUYYKDCe5g, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFg1cC8dro9V9Vy9bNj, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:08 Skipped m21782d: no good moment text",
+  "2026-12-12 16:09 Writer error for a003: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFhgx5yJ2K54jkaje7e, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for a003: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFhhpRd59nERuv8J75M, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for t27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkWUPGBYV2H9cHDDLV, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for t27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkXVu2vuXQ3X3pfb3Q, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Voiceover failed for t27, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkaHpxQe62ZevMdR83, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:10 Queued 5 reels for 2026-12-13: ['t15', 'f03', 't01', 'a003', 't27']",
+  "2026-12-12 16:10 Cleanup: moved 1 old files to the Drive bin"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -59565,24 +59754,24 @@
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
   "sweep 2026-11-22 - GTA 6 Main Theme (EPIC Version) - Apex Sound Odyssey.m4a": 4,
-  "sweep 2026-11-22 - Original audio - mitchbrothers.m4a": 3,
+  "sweep 2026-11-22 - Original audio - mitchbrothers.m4a": 4,
   "sweep 2026-11-22 - Time - Pink Floyd.m4a": 5,
   "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a": 7,
-  "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a": 7,
+  "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a": 8,
   "sweep 2026-11-22 - Draw You Out - Noah Kahan The Hunger Games.m4a": 8,
   "sweep 2026-11-22 - November Magic - Peaceful Reveries.m4a": 1,
   "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a": 7,
   "sweep 2026-11-22 - Think I'm going dumb - ACE aqqugunk.m4a": 1,
   "sweep 2026-11-22 - Vice City - Neon Dust.m4a": 5,
-  "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a": 6,
+  "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a": 7,
   "sweep 2026-11-22 - eye of ra - purc.m4a": 7,
   "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a": 7,
-  "sweep 2026-11-22 - two faced - purc.m4a": 6,
+  "sweep 2026-11-22 - two faced - purc.m4a": 7,
   "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a": 3,
   "sweep 2026-11-22 - Blood in Your Eyes (from GTAVI The Album) - Tove Lo Grand Th.m4a": 5,
   "sweep 2026-11-22 - Goldeneye 007 (cinematic) - BERT0LI.m4a": 3,
   "sweep 2026-11-22 - A GTA 6 - Dianzi.m4a": 9,
-  "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a": 6,
+  "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a": 7,
   "sweep 2026-11-22 - Midnight City - M83.m4a": 2,
   "sweep 2026-11-22 - Think I'm going dumb - ACE aqougounk.m4a": 3
  },
@@ -62895,10 +63084,13 @@
   "meet you at the graveyard - cleffy": "2026-12-11",
   "calico christmas - lana del rey": "2026-12-11",
   "la isla bonita - madonna": "2026-12-11",
-  "vintage vuitton - earfzilla": "2026-12-11"
+  "vintage vuitton - earfzilla": "2026-12-11",
+  "shine your light - jvke, forrest frank": "2026-12-12",
+  "christmas joy - vladimir takinov": "2026-12-12",
+  "dolce nonna - italian music": "2026-12-12"
  },
  "ig_trending": {
-  "date": "2026-12-11T16:03:46.128463+11:00",
+  "date": "2026-12-12T16:03:18.467787+11:00",
   "items": [
    {
     "sound": "VOGUE (feat. Tame Impala & FKA Twigs) - Don Toliver",
@@ -62907,15 +63099,15 @@
     "new": false
    },
    {
-    "sound": "December Magic - Peaceful Reveries",
+    "sound": "Shooting Stars - Bag Raiders",
     "rank": 2,
-    "first_seen": "2026-12-06",
+    "first_seen": "2026-12-07",
     "new": false
    },
    {
-    "sound": "Shooting Stars - Bag Raiders",
+    "sound": "December Magic - Peaceful Reveries",
     "rank": 3,
-    "first_seen": "2026-12-07",
+    "first_seen": "2026-12-06",
     "new": false
    },
    {
@@ -62931,9 +63123,9 @@
     "new": false
    },
    {
-    "sound": "Santa Baby - Gwen Stefani",
+    "sound": "Underneath the Tree - Kelly Clarkson",
     "rank": 6,
-    "first_seen": "2026-12-06",
+    "first_seen": "2026-12-05",
     "new": false
    },
    {
@@ -62943,9 +63135,9 @@
     "new": false
    },
    {
-    "sound": "Underneath the Tree - Kelly Clarkson",
+    "sound": "Solace - Txmy",
     "rank": 8,
-    "first_seen": "2026-12-05",
+    "first_seen": "2026-12-06",
     "new": false
    },
    {
@@ -62955,107 +63147,107 @@
     "new": false
    },
    {
-    "sound": "The End Of The World (From “Avengers: Doomsday”) - SIENNA SPIRO",
+    "sound": "SHINE YOUR LIGHT - JVKE, Forrest Frank",
     "rank": 10,
-    "first_seen": "2026-12-08",
+    "first_seen": "2026-12-12",
+    "new": true
+   },
+   {
+    "sound": "vintage vuitton - earfzilla",
+    "rank": 11,
+    "first_seen": "2026-12-11",
+    "new": false
+   },
+   {
+    "sound": "Meet you at the Graveyard - Cleffy",
+    "rank": 12,
+    "first_seen": "2026-12-11",
+    "new": false
+   },
+   {
+    "sound": "Blessings - Calvin Harris, Clementine Douglas",
+    "rank": 13,
+    "first_seen": "2026-12-10",
     "new": false
    },
    {
     "sound": "Deck The Halls (Jazz) - Global Genius",
-    "rank": 11,
-    "first_seen": "2026-12-05",
-    "new": false
-   },
-   {
-    "sound": "Solace - Txmy",
-    "rank": 12,
-    "first_seen": "2026-12-06",
-    "new": false
-   },
-   {
-    "sound": "What a Lovely Little Day! - EMMA JAZZ",
-    "rank": 13,
-    "first_seen": "2026-12-11",
-    "new": true
-   },
-   {
-    "sound": "Boom Clap - Charli xcx",
     "rank": 14,
     "first_seen": "2026-12-05",
     "new": false
    },
    {
-    "sound": "Evergreen - Richy Mitch & the Coal Miners",
+    "sound": "Boom Clap - Charli xcx",
     "rank": 15,
-    "first_seen": "2026-12-08",
-    "new": false
-   },
-   {
-    "sound": "Meet you at the Graveyard - Cleffy",
-    "rank": 16,
-    "first_seen": "2026-12-11",
-    "new": true
-   },
-   {
-    "sound": "Calico Christmas - Lana Del Rey",
-    "rank": 17,
-    "first_seen": "2026-12-11",
-    "new": true
-   },
-   {
-    "sound": "Extraordinary Moment - Chilløut, D'Michel Leb",
-    "rank": 18,
-    "first_seen": "2026-12-07",
-    "new": false
-   },
-   {
-    "sound": "Champagne Coast - Instrumental - Lewis Hanton",
-    "rank": 19,
     "first_seen": "2026-12-05",
     "new": false
    },
    {
     "sound": "Не виновен - ICEGERGERT, A-THIS 52",
-    "rank": 20,
+    "rank": 16,
     "first_seen": "2026-12-07",
     "new": false
    },
    {
+    "sound": "What a Lovely Little Day! - EMMA JAZZ",
+    "rank": 17,
+    "first_seen": "2026-12-11",
+    "new": false
+   },
+   {
+    "sound": "Evergreen - Richy Mitch & the Coal Miners",
+    "rank": 18,
+    "first_seen": "2026-12-08",
+    "new": false
+   },
+   {
+    "sound": "Christmas Came Early - LISA",
+    "rank": 19,
+    "first_seen": "2026-12-10",
+    "new": false
+   },
+   {
     "sound": "All I Want for Christmas Is Gains - Kassie K.",
+    "rank": 20,
+    "first_seen": "2026-12-10",
+    "new": false
+   },
+   {
+    "sound": "Overboard x Just a Dream (Deep House) - Mashify",
     "rank": 21,
-    "first_seen": "2026-12-10",
+    "first_seen": "2026-11-29",
     "new": false
    },
    {
-    "sound": "Free Bird - MOONLGHT",
+    "sound": "Christmas Joy - Vladimir Takinov",
     "rank": 22,
-    "first_seen": "2026-12-09",
+    "first_seen": "2026-12-12",
+    "new": true
+   },
+   {
+    "sound": "Dolce Nonna - Italian Music",
+    "rank": 23,
+    "first_seen": "2026-12-12",
+    "new": true
+   },
+   {
+    "sound": "Champagne Coast - Instrumental - Lewis Hanton",
+    "rank": 24,
+    "first_seen": "2026-12-05",
     "new": false
    },
    {
-    "sound": "La Isla Bonita - Madonna",
-    "rank": 23,
-    "first_seen": "2026-12-11",
-    "new": true
-   },
-   {
-    "sound": "vintage vuitton - earfzilla",
-    "rank": 24,
-    "first_seen": "2026-12-11",
-    "new": true
-   },
-   {
-    "sound": "Blessings - Calvin Harris, Clementine Douglas",
+    "sound": "Calico Christmas - Lana Del Rey",
     "rank": 25,
-    "first_seen": "2026-12-10",
+    "first_seen": "2026-12-11",
     "new": false
    }
   ]
  },
  "model": {
-  "updated": "2026-12-11T16:04+11:00",
-  "reels_learned_from": 76,
-  "follower_data_weight": 0.18,
+  "updated": "2026-12-12T16:05+11:00",
+  "reels_learned_from": 82,
+  "follower_data_weight": 0.21,
   "background_follows_per_day": 0.7,
   "attributed_follows": 14.2,
   "effects": [
@@ -63069,7 +63261,7 @@
    {
     "group": "category",
     "level": "freestyle",
-    "x": 1.04,
+    "x": 1.03,
     "sure": 0.51,
     "better": true
    },
@@ -63083,7 +63275,7 @@
    {
     "group": "category",
     "level": "moment",
-    "x": 0.97,
+    "x": 0.98,
     "sure": 0.51,
     "better": false
    },
@@ -63104,7 +63296,7 @@
    {
     "group": "category",
     "level": "tip",
-    "x": 1.09,
+    "x": 1.08,
     "sure": 0.53,
     "better": true
    },
@@ -63119,7 +63311,7 @@
     "group": "cta",
     "level": "mixed",
     "x": 0.97,
-    "sure": 0.52,
+    "sure": 0.51,
     "better": false
    },
    {
@@ -63133,7 +63325,7 @@
     "group": "cta",
     "level": "share",
     "x": 0.97,
-    "sure": 0.51,
+    "sure": 0.52,
     "better": false
    },
    {
@@ -63162,19 +63354,19 @@
     "level": "statement",
     "x": 1.0,
     "sure": 0.5,
-    "better": false
+    "better": true
    },
    {
     "group": "hook",
     "level": "why",
-    "x": 1.02,
-    "sure": 0.51,
+    "x": 1.01,
+    "sure": 0.5,
     "better": true
    },
    {
     "group": "kind",
     "level": "ai",
-    "x": 0.85,
+    "x": 0.84,
     "sure": 0.56,
     "better": false
    },
@@ -63209,14 +63401,14 @@
    {
     "group": "slot",
     "level": "09",
-    "x": 0.99,
-    "sure": 0.5,
+    "x": 0.97,
+    "sure": 0.51,
     "better": false
    },
    {
     "group": "slot",
     "level": "11",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.52,
     "better": false
    },
@@ -63230,8 +63422,8 @@
    {
     "group": "slot",
     "level": "15",
-    "x": 1.0,
-    "sure": 0.5,
+    "x": 1.02,
+    "sure": 0.51,
     "better": true
    },
    {
@@ -63251,9 +63443,9 @@
    {
     "group": "slot",
     "level": "19",
-    "x": 0.99,
+    "x": 1.01,
     "sure": 0.5,
-    "better": false
+    "better": true
    },
    {
     "group": "slot",
@@ -63286,7 +63478,7 @@
    {
     "group": "source",
     "level": "analyst",
-    "x": 0.95,
+    "x": 0.94,
     "sure": 0.52,
     "better": false
    },
@@ -63300,22 +63492,22 @@
    {
     "group": "source",
     "level": "moment",
-    "x": 0.97,
+    "x": 0.98,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "source",
     "level": "trend",
-    "x": 1.14,
+    "x": 1.15,
     "sure": 0.55,
     "better": true
    },
    {
     "group": "style",
     "level": "list",
-    "x": 1.13,
-    "sure": 0.55,
+    "x": 1.12,
+    "sure": 0.54,
     "better": true
    },
    {
@@ -63328,8 +63520,8 @@
    {
     "group": "style",
     "level": "question",
-    "x": 0.91,
-    "sure": 0.54,
+    "x": 0.92,
+    "sure": 0.53,
     "better": false
    },
    {
@@ -63349,7 +63541,7 @@
    {
     "group": "topic",
     "level": "a003",
-    "x": 1.11,
+    "x": 1.12,
     "sure": 0.53,
     "better": true
    },
@@ -63362,9 +63554,23 @@
    },
    {
     "group": "topic",
+    "level": "a005",
+    "x": 1.03,
+    "sure": 0.51,
+    "better": true
+   },
+   {
+    "group": "topic",
     "level": "a006",
     "x": 0.95,
-    "sure": 0.52,
+    "sure": 0.51,
+    "better": false
+   },
+   {
+    "group": "topic",
+    "level": "a008",
+    "x": 0.95,
+    "sure": 0.51,
     "better": false
    },
    {
@@ -63405,7 +63611,7 @@
    {
     "group": "topic",
     "level": "m16871a",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
     "better": false
    },
@@ -63420,7 +63626,7 @@
     "group": "topic",
     "level": "m2abac7",
     "x": 1.02,
-    "sure": 0.51,
+    "sure": 0.5,
     "better": true
    },
    {
@@ -63433,8 +63639,15 @@
    {
     "group": "topic",
     "level": "m3f4e02",
-    "x": 0.97,
+    "x": 0.96,
     "sure": 0.51,
+    "better": false
+   },
+   {
+    "group": "topic",
+    "level": "m428344",
+    "x": 0.99,
+    "sure": 0.5,
     "better": false
    },
    {
@@ -63461,7 +63674,7 @@
    {
     "group": "topic",
     "level": "m9e5984",
-    "x": 0.95,
+    "x": 0.94,
     "sure": 0.52,
     "better": false
    },
@@ -63469,7 +63682,7 @@
     "group": "topic",
     "level": "ma1f74f",
     "x": 1.02,
-    "sure": 0.5,
+    "sure": 0.51,
     "better": true
    },
    {
@@ -63495,15 +63708,22 @@
    },
    {
     "group": "topic",
+    "level": "mc55225",
+    "x": 1.0,
+    "sure": 0.5,
+    "better": false
+   },
+   {
+    "group": "topic",
     "level": "mca9721",
-    "x": 0.96,
+    "x": 0.95,
     "sure": 0.51,
     "better": false
    },
    {
     "group": "topic",
     "level": "md3b419",
-    "x": 1.02,
+    "x": 1.01,
     "sure": 0.5,
     "better": true
    },
@@ -63513,6 +63733,20 @@
     "x": 0.97,
     "sure": 0.51,
     "better": false
+   },
+   {
+    "group": "topic",
+    "level": "mdc0cad",
+    "x": 1.05,
+    "sure": 0.51,
+    "better": true
+   },
+   {
+    "group": "topic",
+    "level": "me897bc",
+    "x": 1.03,
+    "sure": 0.51,
+    "better": true
    },
    {
     "group": "topic",
@@ -63532,13 +63766,13 @@
     "group": "topic",
     "level": "s01",
     "x": 0.95,
-    "sure": 0.51,
+    "sure": 0.52,
     "better": false
    },
    {
     "group": "topic",
     "level": "s04",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
@@ -63560,7 +63794,7 @@
     "group": "topic",
     "level": "t01",
     "x": 0.95,
-    "sure": 0.52,
+    "sure": 0.51,
     "better": false
    },
    {
@@ -63580,7 +63814,7 @@
    {
     "group": "topic",
     "level": "t17",
-    "x": 0.99,
+    "x": 1.0,
     "sure": 0.5,
     "better": false
    },
@@ -63594,7 +63828,7 @@
    {
     "group": "topic",
     "level": "t21",
-    "x": 1.06,
+    "x": 1.05,
     "sure": 0.52,
     "better": true
    },
@@ -63608,7 +63842,7 @@
    {
     "group": "topic",
     "level": "t24",
-    "x": 1.01,
+    "x": 1.02,
     "sure": 0.5,
     "better": true
    },
@@ -63658,7 +63892,7 @@
     "group": "topic",
     "level": "x005",
     "x": 1.02,
-    "sure": 0.5,
+    "sure": 0.51,
     "better": true
    },
    {
