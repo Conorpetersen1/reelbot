@@ -7070,7 +7070,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a",
     "style": "list",
     "variation": {
@@ -7085,7 +7085,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18134592322878016",
+    "posted_at": "2026-12-13T08:01:34.237572+11:00"
    },
    {
     "date": "2026-12-13",
@@ -56512,7 +56514,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "follow",
    "voiceover": "One mistake behind every skidding turn. It's usually folding at the waist. Core strong, knees and hips into it. Sink into the turn, don't push.",
-   "insights_at": "2026-12-13T07:01:32.711789+11:00",
+   "insights_at": "2026-12-13T08:02:14.200894+11:00",
    "permalink": "https://www.instagram.com/reel/DgvmydIh2u3/",
    "series": [
     [
@@ -57046,6 +57048,13 @@
      828,
      0,
      1
+    ],
+    [
+     71.01,
+     1162,
+     828,
+     0,
+     1
     ]
    ],
    "est_follows": 0.03
@@ -57080,7 +57089,7 @@
    "clip": "1NfAV4f2FqcGQ-BAc7lQnbuO2xyRh4z-B#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:33.636643+11:00",
+   "insights_at": "2026-12-13T08:02:15.118402+11:00",
    "permalink": "https://www.instagram.com/reel/Dgv7W3phK8G/",
    "series": [
     [
@@ -57586,6 +57595,13 @@
      1026,
      0,
      0
+    ],
+    [
+     68.01,
+     1520,
+     1026,
+     0,
+     0
     ]
    ],
    "est_follows": 0.06
@@ -57620,7 +57636,7 @@
    "clip": "1IRvuoT5b5dRjOJVmCxODPZiid5fo-w_3#0",
    "cta": "follow",
    "voiceover": "Hot take: hands have a home. Front hand, heel edge, near the nose. Back hand, toe edge, near the tail. Should feel loose, not locked.",
-   "insights_at": "2026-12-13T07:01:34.681806+11:00",
+   "insights_at": "2026-12-13T08:02:15.828899+11:00",
    "permalink": "https://www.instagram.com/reel/DgwCMywKiLr/",
    "series": [
     [
@@ -58119,6 +58135,13 @@
      1749,
      1,
      5
+    ],
+    [
+     67.02,
+     2445,
+     1749,
+     1,
+     5
     ]
    ],
    "est_follows": 0.8,
@@ -58161,7 +58184,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "share",
    "voiceover": "I rode that rail yesterday. Cool story, but features change every morning. Slow run through first, every time.",
-   "insights_at": "2026-12-13T07:01:35.630834+11:00",
+   "insights_at": "2026-12-13T08:02:16.671540+11:00",
    "permalink": "https://www.instagram.com/reel/DgwkgscC0Xh/",
    "series": [
     [
@@ -58625,6 +58648,13 @@
      943,
      2,
      0
+    ],
+    [
+     62.01,
+     1362,
+     943,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -58659,7 +58689,7 @@
    "clip": "1Il689744C6gx4g6IxM0__zu5jjTJFMGI#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:36.511693+11:00",
+   "insights_at": "2026-12-13T08:02:18.009007+11:00",
    "permalink": "https://www.instagram.com/reel/DgyEoxQB9iu/",
    "series": [
     [
@@ -59018,6 +59048,13 @@
      1248,
      0,
      0
+    ],
+    [
+     48.01,
+     1874,
+     1248,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -59057,7 +59094,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:37.828789+11:00",
+   "insights_at": "2026-12-13T08:02:18.810771+11:00",
    "permalink": "https://www.instagram.com/reel/DgyLfwbho4K/",
    "series": [
     [
@@ -59409,6 +59446,13 @@
      330,
      0,
      1
+    ],
+    [
+     47.01,
+     414,
+     330,
+     0,
+     1
     ]
    ],
    "est_follows": 0.0
@@ -59443,7 +59487,7 @@
    "clip": "1BIS4KZag24GYc3PyY5kbValKtf0MN_2n#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:38.809603+11:00",
+   "insights_at": "2026-12-13T08:02:19.668085+11:00",
    "permalink": "https://www.instagram.com/reel/Dgy7mZbugYv/",
    "series": [
     [
@@ -59746,6 +59790,13 @@
      1774,
      1,
      5
+    ],
+    [
+     40.01,
+     2737,
+     1774,
+     1,
+     5
     ]
    ],
    "est_follows": 0.0,
@@ -59788,7 +59839,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:39.738971+11:00",
+   "insights_at": "2026-12-13T08:02:20.733528+11:00",
    "permalink": "https://www.instagram.com/reel/DgzJdWfgEop/",
    "series": [
     [
@@ -60070,6 +60121,13 @@
      554,
      0,
      3
+    ],
+    [
+     38.02,
+     801,
+     554,
+     0,
+     3
     ]
    ],
    "est_follows": 0.0
@@ -60082,15 +60140,15 @@
    "posted_at": "2026-12-11T22:01:35.064950+11:00",
    "file": "2026-12-11_5_t08.mp4",
    "insights": {
-    "views": 362,
-    "reach": 284,
+    "views": 364,
+    "reach": 285,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5160,
-    "reels_skip_rate": 51.4
+    "reels_skip_rate": 51
    },
    "category": "tip",
    "style": "question",
@@ -60109,7 +60167,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:40.586905+11:00",
+   "insights_at": "2026-12-13T08:02:21.572756+11:00",
    "permalink": "https://www.instagram.com/reel/DgzkwHnCTFL/",
    "series": [
     [
@@ -60363,6 +60421,13 @@
      284,
      0,
      0
+    ],
+    [
+     34.02,
+     364,
+     285,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -60375,14 +60440,14 @@
    "posted_at": "2026-12-12T09:01:42.433132+11:00",
    "file": "2026-12-12_1_t26.mp4",
    "insights": {
-    "views": 2722,
-    "reach": 1707,
+    "views": 2730,
+    "reach": 1709,
     "likes": 6,
     "comments": 0,
     "shares": 3,
     "saved": 7,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 7202,
+    "ig_reels_avg_watch_time": 7214,
     "reels_skip_rate": 32.4
    },
    "category": "tip",
@@ -60397,7 +60462,7 @@
    "clip": "1qbug0CtBuEZjhig-dxdZeRbwjyB2oJ8u#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:41.505098+11:00",
+   "insights_at": "2026-12-13T08:02:23.689694+11:00",
    "permalink": "https://www.instagram.com/reel/Dg0wUCeMov6/",
    "series": [
     [
@@ -60574,6 +60639,13 @@
      1707,
      3,
      7
+    ],
+    [
+     23.01,
+     2730,
+     1709,
+     3,
+     7
     ]
    ],
    "alerted": [
@@ -60616,7 +60688,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:42.365694+11:00",
+   "insights_at": "2026-12-13T08:02:25.317745+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1E6cAqIxG/",
    "series": [
     [
@@ -60765,6 +60837,13 @@
      195,
      0,
      0
+    ],
+    [
+     20.01,
+     238,
+     195,
+     0,
+     0
     ]
    ]
   },
@@ -60776,15 +60855,15 @@
    "posted_at": "2026-12-12T16:01:32.282257+11:00",
    "file": "2026-12-12_3_b03.mp4",
    "insights": {
-    "views": 1516,
-    "reach": 1103,
+    "views": 1524,
+    "reach": 1108,
     "likes": 9,
     "comments": 1,
     "shares": 4,
     "saved": 1,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 5374,
-    "reels_skip_rate": 44.9
+    "ig_reels_avg_watch_time": 5376,
+    "reels_skip_rate": 44.8
    },
    "category": "first_timer",
    "style": "pov",
@@ -60798,7 +60877,7 @@
    "clip": "1BljuXinPR5PVG78CzbAr03EqZw9yYGfJ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:43.493354+11:00",
+   "insights_at": "2026-12-13T08:02:26.000708+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1gVuoRLlF/",
    "series": [
     [
@@ -60919,6 +60998,13 @@
      1103,
      4,
      1
+    ],
+    [
+     16.02,
+     1524,
+     1108,
+     4,
+     1
     ]
    ],
    "est_follows": 0.0
@@ -60953,7 +61039,7 @@
    "clip": "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:44.431028+11:00",
+   "insights_at": "2026-12-13T08:02:27.235403+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1uLobhYll/",
    "series": [
     [
@@ -61060,6 +61146,13 @@
      175,
      0,
      0
+    ],
+    [
+     14.01,
+     224,
+     175,
+     0,
+     0
     ]
    ]
   },
@@ -61071,15 +61164,15 @@
    "posted_at": "2026-12-12T20:02:05.685494+11:00",
    "file": "2026-12-12_5_t30.mp4",
    "insights": {
-    "views": 470,
-    "reach": 383,
+    "views": 472,
+    "reach": 385,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 4422,
-    "reels_skip_rate": 56.1
+    "ig_reels_avg_watch_time": 4415,
+    "reels_skip_rate": 56
    },
    "category": "tip",
    "style": "question",
@@ -61098,7 +61191,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T07:01:45.208738+11:00",
+   "insights_at": "2026-12-13T08:02:28.082358+11:00",
    "permalink": "https://www.instagram.com/reel/Dg173gQhRIT/",
    "series": [
     [
@@ -61191,6 +61284,60 @@
      383,
      0,
      1
+    ],
+    [
+     12.01,
+     472,
+     385,
+     0,
+     1
+    ]
+   ]
+  },
+  "18134592322878016": {
+   "topic": "t15",
+   "kind": "ai",
+   "hook": "How to fall without getting hurt",
+   "date": "2026-12-13",
+   "posted_at": "2026-12-13T08:01:34.237572+11:00",
+   "file": "2026-12-13_1_t15.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "list",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "07:30",
+   "variation": {
+    "zoom": 1.1,
+    "pan": 0.7,
+    "mirror": true,
+    "speed": 1.05
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Dancing On My Own (Instrumental) - Pink Gloves.m4a",
+   "fit": 5,
+   "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-13T08:02:29.144608+11:00",
+   "permalink": "https://www.instagram.com/reel/Dg3ONYQpQoS/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -61219,7 +61366,6 @@
   "2026-12-12": 961
  },
  "log": [
-  "2026-11-25 16:06 Fit check 1/5, swapped out x006 (ai): The text states 'board in other [hand]', but the board is under his feet; additionally, the AI footage glitches with his feet stepping through the board and a random object falling from the sky at the end.",
   "2026-11-25 16:07 Reviewer rejected text for x011: gemini: \"Follow for part 2\" is not one of the allowed calls to action and misleadingly promises a follow-up reel.",
   "2026-11-25 16:08 Fit check 2/5, swapped out x011 (ai): The footage shows static, animated legs/boots on a board without bindings, failing to demonstrate an actual toe turn or heels lifting inside boots.",
   "2026-11-25 16:15 Queued 5 reels for 2026-11-26: ['mda7594', 'x013', 'f03', 'x002', 't21']",
@@ -61518,7 +61664,8 @@
   "2026-12-12 16:10 Queued 5 reels for 2026-12-13: ['t15', 'f03', 't01', 'a003', 't27']",
   "2026-12-12 16:10 Cleanup: moved 1 old files to the Drive bin",
   "2026-12-12 18:03 Posted trial reel 2026-12-12_4_t31.mp4 -> 18076312427685033",
-  "2026-12-12 20:02 Posted trial reel 2026-12-12_5_t30.mp4 -> 18034786910870771"
+  "2026-12-12 20:02 Posted trial reel 2026-12-12_5_t30.mp4 -> 18034786910870771",
+  "2026-12-13 08:02 Posted trial reel 2026-12-13_1_t15.mp4 -> 18134592322878016"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -63625,9 +63772,13 @@
   [
    "2026-12-13T07:01+11:00",
    964
+  ],
+  [
+   "2026-12-13T08:02+11:00",
+   964
   ]
  ],
- "publish_heartbeat": "2026-12-13T07:01:29.614572+11:00",
+ "publish_heartbeat": "2026-12-13T08:01:34.237572+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
