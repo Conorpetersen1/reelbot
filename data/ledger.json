@@ -2868,6 +2868,41 @@
    "last_style": "list",
    "winner": false,
    "retired_clip": true
+  },
+  "1fNRmd0A2uCAXrvVr1uNBCv2OZR3Go69V": {
+   "name": "t17_20261214_00.mp4",
+   "topic": "t17",
+   "uses": 0,
+   "created": "2026-12-14T01:06:02.627937+11:00",
+   "scene": "two mascots riding a chairlift above snowy trees, bar down, relaxed"
+  },
+  "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6": {
+   "name": "t21_20261214_01.mp4",
+   "topic": "t21",
+   "uses": 0,
+   "created": "2026-12-14T01:09:28.785134+11:00",
+   "scene": "mascot riding deep powder between snowy trees, huge spray, face shots"
+  },
+  "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX": {
+   "name": "t26_20261214_02.mp4",
+   "topic": "t26",
+   "uses": 0,
+   "created": "2026-12-14T01:12:39.074876+11:00",
+   "scene": "mascot nervously pointing its board downhill, then committing and turning smoothly"
+  },
+  "1LCti-5SCuzQtTLXlk7BYKL-BrddJWsdb": {
+   "name": "n11_20261214_03.mp4",
+   "topic": "n11",
+   "uses": 0,
+   "created": "2026-12-14T01:17:15.988161+11:00",
+   "scene": "mascot sitting on a ridge looking at a perfect cone-shaped snowy volcano across a valley"
+  },
+  "1EwDgAlc9oljN9GBB8sdKkFga3yIIpQjY": {
+   "name": "t01_20261214_04.mp4",
+   "topic": "t01",
+   "uses": 0,
+   "created": "2026-12-14T01:20:16.034883+11:00",
+   "scene": "mascot making a toeside turn on a groomed run, leaning slightly forward, snow spray"
   }
  },
  "queue": {
@@ -12167,7 +12202,7 @@
      8
     ]
    ],
-   "est_follows": 0.82,
+   "est_follows": 0.83,
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI"
   },
   "18656049007045521": {
@@ -22941,7 +22976,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.15
+   "est_follows": 0.16
   },
   "17908866453605934": {
    "topic": "mb61514",
@@ -28783,7 +28818,7 @@
      0
     ]
    ],
-   "est_follows": 0.8
+   "est_follows": 0.81
   },
   "18056884466615519": {
    "topic": "m9e5984",
@@ -31614,7 +31649,7 @@
      0
     ]
    ],
-   "est_follows": 0.24
+   "est_follows": 0.25
   },
   "17968827816214369": {
    "topic": "a004",
@@ -35001,7 +35036,7 @@
      0
     ]
    ],
-   "est_follows": 0.11
+   "est_follows": 0.12
   },
   "17922842949527724": {
    "topic": "n11",
@@ -36719,7 +36754,7 @@
      0
     ]
    ],
-   "est_follows": 0.24
+   "est_follows": 0.25
   },
   "18031361306702441": {
    "topic": "a001",
@@ -37893,7 +37928,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.83
+   "est_follows": 0.84
   },
   "18152572384570678": {
    "topic": "x002",
@@ -39666,7 +39701,7 @@
      0
     ]
    ],
-   "est_follows": 0.27
+   "est_follows": 0.28
   },
   "18121354447800234": {
    "topic": "t23",
@@ -46852,7 +46887,7 @@
      0
     ]
    ],
-   "est_follows": 0.08
+   "est_follows": 0.09
   },
   "18113300528271388": {
    "topic": "x004",
@@ -47446,7 +47481,7 @@
      0
     ]
    ],
-   "est_follows": 0.15
+   "est_follows": 0.16
   },
   "18112818863252683": {
    "topic": "m83e727",
@@ -54357,7 +54392,7 @@
      0
     ]
    ],
-   "est_follows": 0.1
+   "est_follows": 0.11
   },
   "18138632176760209": {
    "topic": "a005",
@@ -55514,7 +55549,7 @@
      0
     ]
    ],
-   "est_follows": 0.91
+   "est_follows": 0.92
   },
   "18098307479661948": {
    "topic": "t01",
@@ -61725,7 +61760,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.06
+   "est_follows": 0.07
   },
   "18124648802069716": {
    "topic": "t24",
@@ -62334,7 +62369,7 @@
      1
     ]
    ],
-   "est_follows": 1.67
+   "est_follows": 1.71
   },
   "18076312427685033": {
    "topic": "t31",
@@ -62873,7 +62908,7 @@
      0
     ]
    ],
-   "est_follows": 0.57
+   "est_follows": 0.58
   },
   "18134592322878016": {
    "topic": "t15",
@@ -63047,7 +63082,7 @@
      0
     ]
    ],
-   "est_follows": 0.0
+   "est_follows": 0.03
   },
   "18151800550499686": {
    "topic": "f03",
@@ -63214,7 +63249,7 @@
      1
     ]
    ],
-   "est_follows": 0.01
+   "est_follows": 0.03
   },
   "18140816395752524": {
    "topic": "t01",
@@ -63353,7 +63388,7 @@
      3
     ]
    ],
-   "est_follows": 0.76
+   "est_follows": 1.51
   },
   "17916329529482922": {
    "topic": "a003",
@@ -63433,7 +63468,8 @@
    ],
    "alerted": [
     2000
-   ]
+   ],
+   "est_follows": 0.91
   },
   "17973769616965115": {
    "topic": "t27",
@@ -63496,7 +63532,8 @@
      0,
      1
     ]
-   ]
+   ],
+   "est_follows": 0.0
   }
  },
  "followers": {
@@ -63524,8 +63561,6 @@
   "2026-12-13": 965
  },
  "log": [
-  "2026-11-27 16:03 Updated insights for 22 reels",
-  "2026-11-27 16:04 Learned from 2 binned clips: Stick to active downhill snowboarding on snow, avoiding off-slope settings, passive chairlift rides with reversed motion, and idioms that cause literal AI hallucinations.",
   "2026-11-27 16:04 Fit check 2/5, swapped out x004 (ai): The footage is an AI animation of a character cruising on a groomer rather than demonstrating powder riding techniques, with an obvious glitch where goggles suddenly appear on the face.",
   "2026-11-27 16:08 Reviewer rejected text for mb61514: gemini: The hook explicitly jokes about a hangover, which violates the brand safety rule prohibiting jokes about drugs or being drunk (keep it to light 'rough morning / first lift after a big night' phrasing).",
   "2026-11-27 16:13 Queued 5 reels for 2026-11-28: ['x012', 'x011', 'mb61514', 'x003', 'm0075d6']",
@@ -63823,11 +63858,13 @@
   "2026-12-13 16:16 Cleanup: moved 8 old files to the Drive bin",
   "2026-12-13 20:02 Posted trial reel 2026-12-13_4_a003.mp4 -> 17916329529482922",
   "2026-12-13 22:02 Posted trial reel 2026-12-13_5_t27.mp4 -> 17973769616965115",
-  "2026-12-13 22:02 View alert sent: 3 powder fixes for a diving nose (2,039 views)"
+  "2026-12-13 22:02 View alert sent: 3 powder fixes for a diving nose (2,039 views)",
+  "2026-12-14 01:03 This week's mascot clip budget: 5 clips (based on clips left and how mascot reels convert)",
+  "2026-12-14 01:20 Generated 5 AI clips"
  ],
  "fal_spend": {
   "2026-11": 26.3,
-  "2026-12": 6.32
+  "2026-12": 10.27
  },
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
@@ -67468,11 +67505,11 @@
   ]
  },
  "model": {
-  "updated": "2026-12-13T16:04+11:00",
-  "reels_learned_from": 87,
-  "follower_data_weight": 0.24,
+  "updated": "2026-12-14T01:03+11:00",
+  "reels_learned_from": 88,
+  "follower_data_weight": 0.25,
   "background_follows_per_day": 0.6,
-  "attributed_follows": 17.9,
+  "attributed_follows": 19.7,
   "effects": [
    {
     "group": "category",
@@ -67540,7 +67577,7 @@
    {
     "group": "cta",
     "level": "save",
-    "x": 0.99,
+    "x": 1.0,
     "sure": 0.5,
     "better": false
    },
@@ -67729,7 +67766,7 @@
    {
     "group": "source",
     "level": "trend",
-    "x": 1.15,
+    "x": 1.14,
     "sure": 0.55,
     "better": true
    },
@@ -67820,7 +67857,7 @@
    {
     "group": "topic",
     "level": "f03",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.51,
     "better": true
    },
@@ -67982,7 +68019,7 @@
     "group": "topic",
     "level": "mdc0cad",
     "x": 1.06,
-    "sure": 0.51,
+    "sure": 0.52,
     "better": true
    },
    {
@@ -68121,7 +68158,7 @@
    {
     "group": "topic",
     "level": "x002",
-    "x": 1.04,
+    "x": 1.03,
     "sure": 0.51,
     "better": true
    },
@@ -68250,5 +68287,5 @@
    "a008"
   ]
  },
- "last_batch": "2026-12-07T01:14:33.518485+11:00"
+ "last_batch": "2026-12-14T01:20:16.063931+11:00"
 }
