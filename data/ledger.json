@@ -7148,7 +7148,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
     "style": "list",
     "variation": {
@@ -7163,7 +7163,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18140816395752524",
+    "posted_at": "2026-12-13T13:01:49.466282+11:00"
    },
    {
     "date": "2026-12-13",
@@ -58235,7 +58237,7 @@
    "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
    "cta": "share",
    "voiceover": "I rode that rail yesterday. Cool story, but features change every morning. Slow run through first, every time.",
-   "insights_at": "2026-12-13T12:01:58.863527+11:00",
+   "insights_at": "2026-12-13T13:02:41.523539+11:00",
    "permalink": "https://www.instagram.com/reel/DgwkgscC0Xh/",
    "series": [
     [
@@ -58734,6 +58736,13 @@
      943,
      2,
      0
+    ],
+    [
+     67.02,
+     1362,
+     943,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -58768,7 +58777,7 @@
    "clip": "1Il689744C6gx4g6IxM0__zu5jjTJFMGI#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:01:59.650261+11:00",
+   "insights_at": "2026-12-13T13:02:42.171383+11:00",
    "permalink": "https://www.instagram.com/reel/DgyEoxQB9iu/",
    "series": [
     [
@@ -59162,6 +59171,13 @@
      1248,
      0,
      0
+    ],
+    [
+     53.02,
+     1874,
+     1248,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -59201,7 +59217,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:00.413935+11:00",
+   "insights_at": "2026-12-13T13:02:42.850164+11:00",
    "permalink": "https://www.instagram.com/reel/DgyLfwbho4K/",
    "series": [
     [
@@ -59588,6 +59604,13 @@
      330,
      0,
      1
+    ],
+    [
+     52.02,
+     414,
+     330,
+     0,
+     1
     ]
    ],
    "est_follows": 0.0
@@ -59622,7 +59645,7 @@
    "clip": "1BIS4KZag24GYc3PyY5kbValKtf0MN_2n#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:01.219093+11:00",
+   "insights_at": "2026-12-13T13:02:43.504774+11:00",
    "permalink": "https://www.instagram.com/reel/Dgy7mZbugYv/",
    "series": [
     [
@@ -59960,6 +59983,13 @@
      1774,
      1,
      5
+    ],
+    [
+     45.01,
+     2737,
+     1774,
+     1,
+     5
     ]
    ],
    "est_follows": 0.0,
@@ -60002,7 +60032,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:01.784028+11:00",
+   "insights_at": "2026-12-13T13:02:44.264082+11:00",
    "permalink": "https://www.instagram.com/reel/DgzJdWfgEop/",
    "series": [
     [
@@ -60319,6 +60349,13 @@
      554,
      0,
      3
+    ],
+    [
+     43.02,
+     801,
+     554,
+     0,
+     3
     ]
    ],
    "est_follows": 0.0
@@ -60358,7 +60395,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:02.491554+11:00",
+   "insights_at": "2026-12-13T13:02:44.973826+11:00",
    "permalink": "https://www.instagram.com/reel/DgzkwHnCTFL/",
    "series": [
     [
@@ -60647,6 +60684,13 @@
      286,
      0,
      0
+    ],
+    [
+     39.02,
+     364,
+     286,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -60659,14 +60703,14 @@
    "posted_at": "2026-12-12T09:01:42.433132+11:00",
    "file": "2026-12-12_1_t26.mp4",
    "insights": {
-    "views": 2736,
+    "views": 2740,
     "reach": 1718,
     "likes": 6,
     "comments": 0,
     "shares": 3,
     "saved": 7,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 7206,
+    "ig_reels_avg_watch_time": 7216,
     "reels_skip_rate": 32.3
    },
    "category": "tip",
@@ -60681,7 +60725,7 @@
    "clip": "1qbug0CtBuEZjhig-dxdZeRbwjyB2oJ8u#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:03.143474+11:00",
+   "insights_at": "2026-12-13T13:02:45.680691+11:00",
    "permalink": "https://www.instagram.com/reel/Dg0wUCeMov6/",
    "series": [
     [
@@ -60893,6 +60937,13 @@
      1718,
      3,
      7
+    ],
+    [
+     28.02,
+     2740,
+     1718,
+     3,
+     7
     ]
    ],
    "alerted": [
@@ -60935,7 +60986,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:03.743718+11:00",
+   "insights_at": "2026-12-13T13:02:47.424053+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1E6cAqIxG/",
    "series": [
     [
@@ -61119,6 +61170,13 @@
      200,
      0,
      0
+    ],
+    [
+     25.02,
+     245,
+     200,
+     0,
+     0
     ]
    ]
   },
@@ -61130,15 +61188,15 @@
    "posted_at": "2026-12-12T16:01:32.282257+11:00",
    "file": "2026-12-12_3_b03.mp4",
    "insights": {
-    "views": 1552,
-    "reach": 1130,
+    "views": 1555,
+    "reach": 1131,
     "likes": 9,
     "comments": 1,
     "shares": 4,
     "saved": 1,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 5401,
-    "reels_skip_rate": 44.4
+    "ig_reels_avg_watch_time": 5405,
+    "reels_skip_rate": 44.3
    },
    "category": "first_timer",
    "style": "pov",
@@ -61152,7 +61210,7 @@
    "clip": "1BljuXinPR5PVG78CzbAr03EqZw9yYGfJ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:04.531860+11:00",
+   "insights_at": "2026-12-13T13:02:48.154341+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1gVuoRLlF/",
    "series": [
     [
@@ -61308,6 +61366,13 @@
      1130,
      4,
      1
+    ],
+    [
+     21.02,
+     1555,
+     1131,
+     4,
+     1
     ]
    ],
    "est_follows": 0.0
@@ -61320,15 +61385,15 @@
    "posted_at": "2026-12-12T18:01:40.988155+11:00",
    "file": "2026-12-12_4_t31.mp4",
    "insights": {
-    "views": 226,
-    "reach": 177,
+    "views": 228,
+    "reach": 178,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5065,
-    "reels_skip_rate": 61.7
+    "ig_reels_avg_watch_time": 5048,
+    "reels_skip_rate": 61.9
    },
    "category": "tip",
    "style": "question",
@@ -61342,7 +61407,7 @@
    "clip": "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:05.525586+11:00",
+   "insights_at": "2026-12-13T13:02:48.884714+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1uLobhYll/",
    "series": [
     [
@@ -61484,6 +61549,13 @@
      177,
      0,
      0
+    ],
+    [
+     19.02,
+     228,
+     178,
+     0,
+     0
     ]
    ]
   },
@@ -61495,14 +61567,14 @@
    "posted_at": "2026-12-12T20:02:05.685494+11:00",
    "file": "2026-12-12_5_t30.mp4",
    "insights": {
-    "views": 490,
-    "reach": 397,
+    "views": 497,
+    "reach": 402,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4483,
+    "ig_reels_avg_watch_time": 4490,
     "reels_skip_rate": 56.6
    },
    "category": "tip",
@@ -61522,7 +61594,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:06.065442+11:00",
+   "insights_at": "2026-12-13T13:02:49.678267+11:00",
    "permalink": "https://www.instagram.com/reel/Dg173gQhRIT/",
    "series": [
     [
@@ -61650,6 +61722,13 @@
      397,
      0,
      0
+    ],
+    [
+     17.01,
+     497,
+     402,
+     0,
+     0
     ]
    ]
   },
@@ -61661,15 +61740,15 @@
    "posted_at": "2026-12-13T08:01:34.237572+11:00",
    "file": "2026-12-13_1_t15.mp4",
    "insights": {
-    "views": 235,
-    "reach": 184,
+    "views": 249,
+    "reach": 194,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4004,
-    "reels_skip_rate": 64.7
+    "ig_reels_avg_watch_time": 4110,
+    "reels_skip_rate": 65.8
    },
    "category": "tip",
    "style": "list",
@@ -61688,7 +61767,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:06.831309+11:00",
+   "insights_at": "2026-12-13T13:02:50.440523+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3ONYQpQoS/",
    "series": [
     [
@@ -61725,6 +61804,13 @@
      184,
      0,
      0
+    ],
+    [
+     5.02,
+     249,
+     194,
+     0,
+     0
     ]
    ]
   },
@@ -61736,15 +61822,15 @@
    "posted_at": "2026-12-13T09:01:30.079895+11:00",
    "file": "2026-12-13_2_f03.mp4",
    "insights": {
-    "views": 228,
-    "reach": 186,
+    "views": 236,
+    "reach": 194,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4068,
-    "reels_skip_rate": 58.1
+    "ig_reels_avg_watch_time": 4063,
+    "reels_skip_rate": 57.9
    },
    "category": "freestyle",
    "style": "list",
@@ -61763,7 +61849,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T12:02:07.494203+11:00",
+   "insights_at": "2026-12-13T13:02:51.081857+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3VESFxyBH/",
    "series": [
     [
@@ -61793,6 +61879,60 @@
      186,
      0,
      1
+    ],
+    [
+     4.02,
+     236,
+     194,
+     0,
+     1
+    ]
+   ]
+  },
+  "18140816395752524": {
+   "topic": "t01",
+   "kind": "ai",
+   "hook": "Why does my toeside keep washing out?",
+   "date": "2026-12-13",
+   "posted_at": "2026-12-13T13:01:49.466282+11:00",
+   "file": "2026-12-13_3_t01.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "list",
+   "hook_type": "why",
+   "sound_kind": "sound",
+   "time": "13:00",
+   "variation": {
+    "zoom": 1.12,
+    "pan": 0.7,
+    "mirror": true,
+    "speed": 0.9
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
+   "fit": 3,
+   "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-13T13:02:51.806914+11:00",
+   "permalink": "https://www.instagram.com/reel/Dg3wklzSUHg/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -61821,7 +61961,6 @@
   "2026-12-12": 961
  },
  "log": [
-  "2026-11-25 16:08 Fit check 2/5, swapped out x011 (ai): The footage shows static, animated legs/boots on a board without bindings, failing to demonstrate an actual toe turn or heels lifting inside boots.",
   "2026-11-25 16:15 Queued 5 reels for 2026-11-26: ['mda7594', 'x013', 'f03', 'x002', 't21']",
   "2026-11-25 20:02 Posted trial reel 2026-11-25_4_s01.mp4 -> 17980362068935922",
   "2026-11-25 22:02 Posted trial reel 2026-11-25_5_t01.mp4 -> 18136460410741523",
@@ -62120,7 +62259,8 @@
   "2026-12-12 18:03 Posted trial reel 2026-12-12_4_t31.mp4 -> 18076312427685033",
   "2026-12-12 20:02 Posted trial reel 2026-12-12_5_t30.mp4 -> 18034786910870771",
   "2026-12-13 08:02 Posted trial reel 2026-12-13_1_t15.mp4 -> 18134592322878016",
-  "2026-12-13 09:02 Posted trial reel 2026-12-13_2_f03.mp4 -> 18151800550499686"
+  "2026-12-13 09:02 Posted trial reel 2026-12-13_2_f03.mp4 -> 18151800550499686",
+  "2026-12-13 13:02 Posted trial reel 2026-12-13_3_t01.mp4 -> 18140816395752524"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -64247,9 +64387,13 @@
   [
    "2026-12-13T12:02+11:00",
    964
+  ],
+  [
+   "2026-12-13T13:02+11:00",
+   964
   ]
  ],
- "publish_heartbeat": "2026-12-13T12:01:56.175543+11:00",
+ "publish_heartbeat": "2026-12-13T13:01:49.466282+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
