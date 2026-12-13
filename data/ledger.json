@@ -7194,7 +7194,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
     "style": "question",
     "variation": {},
@@ -7204,7 +7204,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "analyst"
+    "source": "analyst",
+    "media_id": "17916329529482922",
+    "posted_at": "2026-12-13T20:01:35.789105+11:00"
    },
    {
     "date": "2026-12-13",
@@ -59003,7 +59005,7 @@
    "clip": "1Il689744C6gx4g6IxM0__zu5jjTJFMGI#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:38.451226+11:00",
+   "insights_at": "2026-12-13T20:02:28.292079+11:00",
    "permalink": "https://www.instagram.com/reel/DgyEoxQB9iu/",
    "series": [
     [
@@ -59453,6 +59455,13 @@
      1248,
      0,
      0
+    ],
+    [
+     60.02,
+     1874,
+     1248,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -59492,7 +59501,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:39.661195+11:00",
+   "insights_at": "2026-12-13T20:02:29.015854+11:00",
    "permalink": "https://www.instagram.com/reel/DgyLfwbho4K/",
    "series": [
     [
@@ -59935,6 +59944,13 @@
      331,
      0,
      1
+    ],
+    [
+     59.02,
+     415,
+     331,
+     0,
+     1
     ]
    ],
    "est_follows": 0.01
@@ -59969,7 +59985,7 @@
    "clip": "1BIS4KZag24GYc3PyY5kbValKtf0MN_2n#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:40.866753+11:00",
+   "insights_at": "2026-12-13T20:02:30.123592+11:00",
    "permalink": "https://www.instagram.com/reel/Dgy7mZbugYv/",
    "series": [
     [
@@ -60363,6 +60379,13 @@
      1779,
      1,
      5
+    ],
+    [
+     52.01,
+     2744,
+     1779,
+     1,
+     5
     ]
    ],
    "est_follows": 0.01,
@@ -60405,7 +60428,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:41.868536+11:00",
+   "insights_at": "2026-12-13T20:02:31.906461+11:00",
    "permalink": "https://www.instagram.com/reel/DgzJdWfgEop/",
    "series": [
     [
@@ -60778,6 +60801,13 @@
      555,
      0,
      3
+    ],
+    [
+     50.02,
+     803,
+     555,
+     0,
+     3
     ]
    ],
    "est_follows": 0.04
@@ -60817,7 +60847,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:42.984384+11:00",
+   "insights_at": "2026-12-13T20:02:32.455343+11:00",
    "permalink": "https://www.instagram.com/reel/DgzkwHnCTFL/",
    "series": [
     [
@@ -61162,6 +61192,13 @@
      286,
      0,
      0
+    ],
+    [
+     46.02,
+     364,
+     286,
+     0,
+     0
     ]
    ],
    "est_follows": 0.05
@@ -61174,15 +61211,15 @@
    "posted_at": "2026-12-12T09:01:42.433132+11:00",
    "file": "2026-12-12_1_t26.mp4",
    "insights": {
-    "views": 2781,
-    "reach": 1737,
+    "views": 2784,
+    "reach": 1739,
     "likes": 6,
     "comments": 0,
     "shares": 4,
     "saved": 7,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 7268,
-    "reels_skip_rate": 32.1
+    "ig_reels_avg_watch_time": 7257,
+    "reels_skip_rate": 32.2
    },
    "category": "tip",
    "style": "pov",
@@ -61196,7 +61233,7 @@
    "clip": "1qbug0CtBuEZjhig-dxdZeRbwjyB2oJ8u#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:44.286517+11:00",
+   "insights_at": "2026-12-13T20:02:33.869147+11:00",
    "permalink": "https://www.instagram.com/reel/Dg0wUCeMov6/",
    "series": [
     [
@@ -61464,6 +61501,13 @@
      1737,
      4,
      7
+    ],
+    [
+     35.02,
+     2784,
+     1739,
+     4,
+     7
     ]
    ],
    "alerted": [
@@ -61506,7 +61550,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:45.546013+11:00",
+   "insights_at": "2026-12-13T20:02:34.792754+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1E6cAqIxG/",
    "series": [
     [
@@ -61746,6 +61790,13 @@
      200,
      0,
      0
+    ],
+    [
+     32.01,
+     245,
+     200,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -61758,15 +61809,15 @@
    "posted_at": "2026-12-12T16:01:32.282257+11:00",
    "file": "2026-12-12_3_b03.mp4",
    "insights": {
-    "views": 1582,
-    "reach": 1149,
+    "views": 1591,
+    "reach": 1155,
     "likes": 10,
     "comments": 1,
     "shares": 4,
     "saved": 1,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 5401,
-    "reels_skip_rate": 44.3
+    "ig_reels_avg_watch_time": 5423,
+    "reels_skip_rate": 44.2
    },
    "category": "first_timer",
    "style": "pov",
@@ -61780,7 +61831,7 @@
    "clip": "1BljuXinPR5PVG78CzbAr03EqZw9yYGfJ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:46.533114+11:00",
+   "insights_at": "2026-12-13T20:02:35.509114+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1gVuoRLlF/",
    "series": [
     [
@@ -61992,6 +62043,13 @@
      1149,
      4,
      1
+    ],
+    [
+     28.02,
+     1591,
+     1155,
+     4,
+     1
     ]
    ],
    "est_follows": 1.67
@@ -62026,7 +62084,7 @@
    "clip": "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:48.151962+11:00",
+   "insights_at": "2026-12-13T20:02:36.548589+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1uLobhYll/",
    "series": [
     [
@@ -62224,6 +62282,13 @@
      183,
      0,
      0
+    ],
+    [
+     26.02,
+     234,
+     183,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -62236,15 +62301,15 @@
    "posted_at": "2026-12-12T20:02:05.685494+11:00",
    "file": "2026-12-12_5_t30.mp4",
    "insights": {
-    "views": 533,
-    "reach": 429,
+    "views": 536,
+    "reach": 430,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4522,
-    "reels_skip_rate": 57.6
+    "ig_reels_avg_watch_time": 4528,
+    "reels_skip_rate": 57.2
    },
    "category": "tip",
    "style": "question",
@@ -62263,7 +62328,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:49.133147+11:00",
+   "insights_at": "2026-12-13T20:02:37.857485+11:00",
    "permalink": "https://www.instagram.com/reel/Dg173gQhRIT/",
    "series": [
     [
@@ -62447,6 +62512,13 @@
      429,
      0,
      0
+    ],
+    [
+     24.01,
+     536,
+     430,
+     0,
+     0
     ]
    ],
    "est_follows": 0.57
@@ -62459,15 +62531,15 @@
    "posted_at": "2026-12-13T08:01:34.237572+11:00",
    "file": "2026-12-13_1_t15.mp4",
    "insights": {
-    "views": 285,
-    "reach": 210,
+    "views": 297,
+    "reach": 219,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4490,
-    "reels_skip_rate": 62.1
+    "ig_reels_avg_watch_time": 4517,
+    "reels_skip_rate": 62
    },
    "category": "tip",
    "style": "list",
@@ -62486,7 +62558,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:49.959307+11:00",
+   "insights_at": "2026-12-13T20:02:38.852030+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3ONYQpQoS/",
    "series": [
     [
@@ -62579,6 +62651,13 @@
      210,
      1,
      0
+    ],
+    [
+     12.02,
+     297,
+     219,
+     1,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -62591,15 +62670,15 @@
    "posted_at": "2026-12-13T09:01:30.079895+11:00",
    "file": "2026-12-13_2_f03.mp4",
    "insights": {
-    "views": 288,
-    "reach": 230,
+    "views": 292,
+    "reach": 234,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4228,
-    "reels_skip_rate": 59
+    "ig_reels_avg_watch_time": 4234,
+    "reels_skip_rate": 58.4
    },
    "category": "freestyle",
    "style": "list",
@@ -62618,7 +62697,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:51.043189+11:00",
+   "insights_at": "2026-12-13T20:02:40.205143+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3VESFxyBH/",
    "series": [
     [
@@ -62704,6 +62783,13 @@
      230,
      0,
      1
+    ],
+    [
+     11.02,
+     292,
+     234,
+     0,
+     1
     ]
    ],
    "est_follows": 0.01
@@ -62716,15 +62802,15 @@
    "posted_at": "2026-12-13T13:01:49.466282+11:00",
    "file": "2026-12-13_3_t01.mp4",
    "insights": {
-    "views": 1453,
-    "reach": 1053,
+    "views": 1533,
+    "reach": 1100,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 3,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6039,
-    "reels_skip_rate": 44.7
+    "ig_reels_avg_watch_time": 6019,
+    "reels_skip_rate": 44
    },
    "category": "tip",
    "style": "list",
@@ -62743,7 +62829,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-13T19:01:52.446996+11:00",
+   "insights_at": "2026-12-13T20:02:41.771878+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3wklzSUHg/",
    "series": [
     [
@@ -62801,9 +62887,58 @@
      1053,
      0,
      3
+    ],
+    [
+     7.02,
+     1533,
+     1100,
+     0,
+     3
     ]
    ],
    "est_follows": 0.76
+  },
+  "17916329529482922": {
+   "topic": "a003",
+   "kind": "real",
+   "hook": "3 powder fixes for a diving nose",
+   "date": "2026-12-13",
+   "posted_at": "2026-12-13T20:01:35.789105+11:00",
+   "file": "2026-12-13_4_a003.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "number",
+   "sound_kind": "sound",
+   "time": "19:30",
+   "variation": {},
+   "source": "analyst",
+   "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
+   "fit": 3,
+   "clip": "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe#1",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-13T20:02:42.895159+11:00",
+   "permalink": "https://www.instagram.com/reel/Dg4gnBDhI9m/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  },
  "followers": {
@@ -62831,7 +62966,6 @@
   "2026-12-13": 965
  },
  "log": [
-  "2026-11-27 13:02 Posted trial reel 2026-11-27_2_t26.mp4 -> 17997818439118601",
   "2026-11-27 15:01 View alert sent: Your board turns faster than you think (2,860 views)",
   "2026-11-27 16:03 Instagram trending music: 25 songs, 5 new today",
   "2026-11-27 16:03 Updated insights for 22 reels",
@@ -63130,7 +63264,8 @@
   "2026-12-13 16:16 Writer error for x002: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA2gHVTzrVg6j82aUXN, path: /v1/messages, type: invalid_request_error)",
   "2026-12-13 16:16 Voiceover failed for x002, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA2iQyuJE2qqE7Xyuxi, path: /v1/messages, type: invalid_request_error)",
   "2026-12-13 16:16 Queued 5 reels for 2026-12-14: ['t18', 't07', 't12', 'a005', 'x002']",
-  "2026-12-13 16:16 Cleanup: moved 8 old files to the Drive bin"
+  "2026-12-13 16:16 Cleanup: moved 8 old files to the Drive bin",
+  "2026-12-13 20:02 Posted trial reel 2026-12-13_4_a003.mp4 -> 17916329529482922"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -65289,9 +65424,13 @@
   [
    "2026-12-13T19:01+11:00",
    966
+  ],
+  [
+   "2026-12-13T20:02+11:00",
+   966
   ]
  ],
- "publish_heartbeat": "2026-12-13T19:01:36.216179+11:00",
+ "publish_heartbeat": "2026-12-13T20:01:35.789105+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
