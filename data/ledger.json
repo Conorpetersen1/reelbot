@@ -7450,7 +7450,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
     "style": "pov",
     "variation": {
@@ -7465,7 +7465,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "trend"
+    "source": "trend",
+    "media_id": "18656931568031340",
+    "posted_at": "2026-12-14T19:51:45.259257+11:00"
    }
   ],
   "2026-12-15": [
@@ -61545,7 +61547,7 @@
    "clip": "1xe7i9CctYa-aoVYJN7xhmKtnPBzLH_0O",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:36.511382+11:00",
+   "insights_at": "2026-12-14T19:52:32.598897+11:00",
    "permalink": "https://www.instagram.com/reel/DgzkwHnCTFL/",
    "series": [
     [
@@ -62065,6 +62067,13 @@
      286,
      0,
      0
+    ],
+    [
+     69.85,
+     364,
+     286,
+     0,
+     0
     ]
    ],
    "est_follows": 0.05
@@ -62099,7 +62108,7 @@
    "clip": "1qbug0CtBuEZjhig-dxdZeRbwjyB2oJ8u#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:37.333388+11:00",
+   "insights_at": "2026-12-14T19:52:33.250382+11:00",
    "permalink": "https://www.instagram.com/reel/Dg0wUCeMov6/",
    "series": [
     [
@@ -62542,6 +62551,13 @@
      1753,
      4,
      7
+    ],
+    [
+     58.85,
+     2816,
+     1753,
+     4,
+     7
     ]
    ],
    "alerted": [
@@ -62584,7 +62600,7 @@
    "clip": "1w1rTFqv41EzdSrEspp29hi3DjMbMLEhS",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:38.656944+11:00",
+   "insights_at": "2026-12-14T19:52:34.239344+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1E6cAqIxG/",
    "series": [
     [
@@ -62999,6 +63015,13 @@
      200,
      0,
      0
+    ],
+    [
+     55.85,
+     245,
+     200,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -63033,7 +63056,7 @@
    "clip": "1BljuXinPR5PVG78CzbAr03EqZw9yYGfJ#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:39.968354+11:00",
+   "insights_at": "2026-12-14T19:52:35.083564+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1gVuoRLlF/",
    "series": [
     [
@@ -63420,6 +63443,13 @@
      1181,
      4,
      1
+    ],
+    [
+     51.85,
+     1623,
+     1181,
+     4,
+     1
     ]
    ],
    "est_follows": 1.72
@@ -63454,7 +63484,7 @@
    "clip": "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:40.784575+11:00",
+   "insights_at": "2026-12-14T19:52:35.890978+11:00",
    "permalink": "https://www.instagram.com/reel/Dg1uLobhYll/",
    "series": [
     [
@@ -63827,6 +63857,13 @@
      183,
      0,
      0
+    ],
+    [
+     49.85,
+     234,
+     183,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -63839,7 +63876,7 @@
    "posted_at": "2026-12-12T20:02:05.685494+11:00",
    "file": "2026-12-12_5_t30.mp4",
    "insights": {
-    "views": 552,
+    "views": 553,
     "reach": 444,
     "likes": 3,
     "comments": 0,
@@ -63847,7 +63884,7 @@
     "saved": 0,
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 4537,
-    "reels_skip_rate": 57.3
+    "reels_skip_rate": 57.1
    },
    "category": "tip",
    "style": "question",
@@ -63866,7 +63903,7 @@
    "clip": "18r0PTErnWnaplo-PV-wchUteOjYgrbEI",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:41.848704+11:00",
+   "insights_at": "2026-12-14T19:52:36.691871+11:00",
    "permalink": "https://www.instagram.com/reel/Dg173gQhRIT/",
    "series": [
     [
@@ -64225,6 +64262,13 @@
      444,
      0,
      0
+    ],
+    [
+     47.84,
+     553,
+     444,
+     0,
+     0
     ]
    ],
    "est_follows": 0.61
@@ -64237,7 +64281,7 @@
    "posted_at": "2026-12-13T08:01:34.237572+11:00",
    "file": "2026-12-13_1_t15.mp4",
    "insights": {
-    "views": 383,
+    "views": 384,
     "reach": 286,
     "likes": 1,
     "comments": 0,
@@ -64245,7 +64289,7 @@
     "saved": 0,
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 4639,
-    "reels_skip_rate": 60.7
+    "reels_skip_rate": 60.5
    },
    "category": "tip",
    "style": "list",
@@ -64264,7 +64308,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:42.803159+11:00",
+   "insights_at": "2026-12-14T19:52:37.392204+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3ONYQpQoS/",
    "series": [
     [
@@ -64532,6 +64576,13 @@
      286,
      1,
      0
+    ],
+    [
+     35.85,
+     384,
+     286,
+     1,
+     0
     ]
    ],
    "est_follows": 0.05
@@ -64544,7 +64595,7 @@
    "posted_at": "2026-12-13T09:01:30.079895+11:00",
    "file": "2026-12-13_2_f03.mp4",
    "insights": {
-    "views": 371,
+    "views": 373,
     "reach": 303,
     "likes": 2,
     "comments": 0,
@@ -64552,7 +64603,7 @@
     "saved": 2,
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4209,
-    "reels_skip_rate": 57.5
+    "reels_skip_rate": 57.1
    },
    "category": "freestyle",
    "style": "list",
@@ -64571,7 +64622,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:43.738184+11:00",
+   "insights_at": "2026-12-14T19:52:38.007222+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3VESFxyBH/",
    "series": [
     [
@@ -64832,6 +64883,13 @@
      303,
      0,
      2
+    ],
+    [
+     34.85,
+     373,
+     303,
+     0,
+     2
     ]
    ],
    "est_follows": 0.07
@@ -64844,7 +64902,7 @@
    "posted_at": "2026-12-13T13:01:49.466282+11:00",
    "file": "2026-12-13_3_t01.mp4",
    "insights": {
-    "views": 1942,
+    "views": 1952,
     "reach": 1411,
     "likes": 2,
     "comments": 0,
@@ -64852,7 +64910,7 @@
     "saved": 3,
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 6257,
-    "reels_skip_rate": 43.3
+    "reels_skip_rate": 43.1
    },
    "category": "tip",
    "style": "list",
@@ -64871,7 +64929,7 @@
    "clip": "1P_cy5jfnbKn54Q5rGDrXZmO7I8XT-JoS",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:44.591137+11:00",
+   "insights_at": "2026-12-14T19:52:38.590869+11:00",
    "permalink": "https://www.instagram.com/reel/Dg3wklzSUHg/",
    "series": [
     [
@@ -65104,6 +65162,13 @@
      1411,
      0,
      3
+    ],
+    [
+     30.85,
+     1952,
+     1411,
+     0,
+     3
     ]
    ],
    "est_follows": 1.91
@@ -65116,7 +65181,7 @@
    "posted_at": "2026-12-13T20:01:35.789105+11:00",
    "file": "2026-12-13_4_a003.mp4",
    "insights": {
-    "views": 2515,
+    "views": 2524,
     "reach": 1771,
     "likes": 4,
     "comments": 0,
@@ -65124,7 +65189,7 @@
     "saved": 1,
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 6058,
-    "reels_skip_rate": 39.6
+    "reels_skip_rate": 39.5
    },
    "category": "tip",
    "style": "question",
@@ -65138,7 +65203,7 @@
    "clip": "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe#1",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:45.449454+11:00",
+   "insights_at": "2026-12-14T19:52:39.413413+11:00",
    "permalink": "https://www.instagram.com/reel/Dg4gnBDhI9m/",
    "series": [
     [
@@ -65315,6 +65380,13 @@
      1771,
      1,
      1
+    ],
+    [
+     23.85,
+     2524,
+     1771,
+     1,
+     1
     ]
    ],
    "alerted": [
@@ -65330,7 +65402,7 @@
    "posted_at": "2026-12-13T22:01:36.787668+11:00",
    "file": "2026-12-13_5_t27.mp4",
    "insights": {
-    "views": 2139,
+    "views": 2141,
     "reach": 1503,
     "likes": 3,
     "comments": 0,
@@ -65338,7 +65410,7 @@
     "saved": 1,
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5952,
-    "reels_skip_rate": 37.4
+    "reels_skip_rate": 37.3
    },
    "category": "tip",
    "style": "question",
@@ -65352,7 +65424,7 @@
    "clip": "1k0XE-2S4Y1NLB51XK0FcCA9gHEnAAw7q#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:46.376765+11:00",
+   "insights_at": "2026-12-14T19:52:40.108885+11:00",
    "permalink": "https://www.instagram.com/reel/Dg4uWC-M9OC/",
    "series": [
     [
@@ -65515,6 +65587,13 @@
      1503,
      0,
      1
+    ],
+    [
+     21.85,
+     2141,
+     1503,
+     0,
+     1
     ]
    ],
    "est_follows": 0.01,
@@ -65530,7 +65609,7 @@
    "posted_at": "2026-12-14T08:01:34.851562+11:00",
    "file": "2026-12-14_1_t18.mp4",
    "insights": {
-    "views": 875,
+    "views": 973,
     "reach": 599,
     "likes": 5,
     "comments": 0,
@@ -65538,7 +65617,7 @@
     "saved": 3,
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 5626,
-    "reels_skip_rate": 49.9
+    "reels_skip_rate": 44.4
    },
    "category": "tip",
    "style": "pov",
@@ -65557,7 +65636,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:47.332051+11:00",
+   "insights_at": "2026-12-14T19:52:40.740418+11:00",
    "permalink": "https://www.instagram.com/reel/Dg5zEEOBE1p/",
    "series": [
     [
@@ -65643,6 +65722,13 @@
      599,
      1,
      3
+    ],
+    [
+     11.85,
+     973,
+     599,
+     1,
+     3
     ]
    ],
    "est_follows": 0.2
@@ -65655,15 +65741,15 @@
    "posted_at": "2026-12-14T09:01:37.503496+11:00",
    "file": "2026-12-14_2_t07.mp4",
    "insights": {
-    "views": 2925,
-    "reach": 1784,
+    "views": 2982,
+    "reach": 1789,
     "likes": 10,
     "comments": 0,
     "shares": 9,
     "saved": 5,
     "total_interactions": 24,
     "ig_reels_avg_watch_time": 8850,
-    "reels_skip_rate": 35.8
+    "reels_skip_rate": 35.2
    },
    "category": "tip",
    "style": "pov",
@@ -65677,7 +65763,7 @@
    "clip": "1p53aGA2Y7i-1EKFyauCdbDHND4asyLnE#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:48.029800+11:00",
+   "insights_at": "2026-12-14T19:52:41.417762+11:00",
    "permalink": "https://www.instagram.com/reel/Dg5583FS32R/",
    "series": [
     [
@@ -65756,6 +65842,13 @@
      1784,
      9,
      5
+    ],
+    [
+     10.85,
+     2982,
+     1789,
+     9,
+     5
     ]
    ],
    "alerted": [
@@ -65771,7 +65864,7 @@
    "posted_at": "2026-12-14T12:01:32.466797+11:00",
    "file": "2026-12-14_3_t12.mp4",
    "insights": {
-    "views": 2112,
+    "views": 2313,
     "reach": 1382,
     "likes": 4,
     "comments": 0,
@@ -65779,7 +65872,7 @@
     "saved": 4,
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 5816,
-    "reels_skip_rate": 34.3
+    "reels_skip_rate": 31.4
    },
    "category": "tip",
    "style": "pov",
@@ -65793,7 +65886,7 @@
    "clip": "1tnaSlq0pCjBGSZBcVRL1RaE73KocreTU#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:49.117865+11:00",
+   "insights_at": "2026-12-14T19:52:41.935314+11:00",
    "permalink": "https://www.instagram.com/reel/Dg6OdrQBaxQ/",
    "series": [
     [
@@ -65851,6 +65944,13 @@
      1382,
      0,
      4
+    ],
+    [
+     7.85,
+     2313,
+     1382,
+     0,
+     4
     ]
    ],
    "est_follows": 0.82,
@@ -65866,7 +65966,7 @@
    "posted_at": "2026-12-14T13:01:36.884138+11:00",
    "file": "2026-12-14_4_a005.mp4",
    "insights": {
-    "views": 597,
+    "views": 712,
     "reach": 390,
     "likes": 2,
     "comments": 0,
@@ -65874,7 +65974,7 @@
     "saved": 0,
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5018,
-    "reels_skip_rate": 46.9
+    "reels_skip_rate": 38.9
    },
    "category": "tip",
    "style": "question",
@@ -65893,7 +65993,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-14T19:01:50.146640+11:00",
+   "insights_at": "2026-12-14T19:52:42.744719+11:00",
    "permalink": "https://www.instagram.com/reel/Dg6VWITv_Db/",
    "series": [
     [
@@ -65944,9 +66044,63 @@
      390,
      0,
      0
+    ],
+    [
+     6.85,
+     712,
+     390,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
+  },
+  "18656931568031340": {
+   "topic": "x002",
+   "kind": "ai",
+   "hook": "Why you inspect the park first",
+   "date": "2026-12-14",
+   "posted_at": "2026-12-14T19:51:45.259257+11:00",
+   "file": "2026-12-14_5_x002.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "why",
+   "sound_kind": "sound",
+   "time": "19:30",
+   "variation": {
+    "zoom": 1.08,
+    "pan": 0.85,
+    "mirror": true,
+    "speed": 0.95
+   },
+   "source": "trend",
+   "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
+   "fit": 3,
+   "clip": "1maFImHblmX-hQDcopDJmf4HUVIkTkleK",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-14T19:52:43.449613+11:00",
+   "permalink": "https://www.instagram.com/reel/Dg7ERmJhQlN/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  },
  "followers": {
@@ -65975,7 +66129,6 @@
   "2026-12-14": 971
  },
  "log": [
-  "2026-11-30 20:03 Posted trial reel 2026-11-30_4_m9e5984.mp4 -> 18056884466615519",
   "2026-11-30 22:02 Posted trial reel 2026-11-30_5_t01.mp4 -> 17998599585101263",
   "2026-12-01 08:02 Posted trial reel 2026-12-01_1_t21.mp4 -> 18120055999831127",
   "2026-12-01 09:02 Posted trial reel 2026-12-01_2_m16871a.mp4 -> 18098110076679203",
@@ -66274,7 +66427,8 @@
   "2026-12-14 16:22 Cleanup: moved 2 old files to the Drive bin",
   "2026-12-14 16:22 Notification sent: 🗓️ Weekly 1-minute check: Instagram Account Status",
   "2026-12-14 16:22 Notification sent: 📌 Drop this week's follows screenshot into Drive › insights: Instagram a",
-  "2026-12-14 18:02 View alert sent: Where should your hands go? (2,001 views)"
+  "2026-12-14 18:02 View alert sent: Where should your hands go? (2,001 views)",
+  "2026-12-14 19:52 Posted trial reel 2026-12-14_5_x002.mp4 -> 18656931568031340"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -68533,9 +68687,13 @@
   [
    "2026-12-14T19:01+11:00",
    971
+  ],
+  [
+   "2026-12-14T19:52+11:00",
+   971
   ]
  ],
- "publish_heartbeat": "2026-12-14T19:01:34.495320+11:00",
+ "publish_heartbeat": "2026-12-14T19:51:45.259257+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
