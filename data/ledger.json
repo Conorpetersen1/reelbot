@@ -8088,7 +8088,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
     "style": "question",
     "variation": {
@@ -8103,7 +8103,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18121280954469494",
+    "posted_at": "2026-12-18T13:01:40.172632+11:00"
    },
    {
     "date": "2026-12-18",
@@ -73099,7 +73101,7 @@
    "clip": "13aJ-neD0jIrp200R8hUMeWqyuijOx_H8#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:08.906353+11:00",
+   "insights_at": "2026-12-18T13:02:30.517314+11:00",
    "permalink": "https://www.instagram.com/reel/Dg9PgzkgrQq/",
    "series": [
     [
@@ -73640,6 +73642,13 @@
      2144,
      3,
      4
+    ],
+    [
+     68.9,
+     3425,
+     2144,
+     3,
+     4
     ]
    ],
    "est_follows": 0.63,
@@ -73682,7 +73691,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:10.822262+11:00",
+   "insights_at": "2026-12-18T13:02:31.026400+11:00",
    "permalink": "https://www.instagram.com/reel/Dg9cjp0sveM/",
    "series": [
     [
@@ -74202,6 +74211,13 @@
      1083,
      3,
      1
+    ],
+    [
+     67.02,
+     1548,
+     1083,
+     3,
+     1
     ]
    ],
    "est_follows": 1.27
@@ -74236,7 +74252,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:11.718456+11:00",
+   "insights_at": "2026-12-18T13:02:32.060890+11:00",
    "permalink": "https://www.instagram.com/reel/Dg-8mzOt8aw/",
    "series": [
     [
@@ -74658,6 +74674,13 @@
      1161,
      3,
      3
+    ],
+    [
+     53.02,
+     1691,
+     1161,
+     3,
+     3
     ]
    ],
    "est_follows": 0.04
@@ -74697,7 +74720,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:12.604156+11:00",
+   "insights_at": "2026-12-18T13:02:32.650635+11:00",
    "permalink": "https://www.instagram.com/reel/Dg_Dd4gh8Jl/",
    "series": [
     [
@@ -75112,6 +75135,13 @@
      1246,
      7,
      4
+    ],
+    [
+     52.02,
+     1782,
+     1246,
+     7,
+     4
     ]
    ],
    "est_follows": 0.05
@@ -75151,7 +75181,7 @@
    "clip": "1PYal2w4656ghxMqHz68zL1hTWMDXiIkK",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:13.185193+11:00",
+   "insights_at": "2026-12-18T13:02:33.811750+11:00",
    "permalink": "https://www.instagram.com/reel/Dg_e-WnOIZC/",
    "series": [
     [
@@ -75531,6 +75561,13 @@
      168,
      0,
      0
+    ],
+    [
+     48.01,
+     204,
+     168,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -75565,7 +75602,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:13.840449+11:00",
+   "insights_at": "2026-12-18T13:02:34.443716+11:00",
    "permalink": "https://www.instagram.com/reel/DhAIIkjhqnl/",
    "series": [
     [
@@ -75903,6 +75940,13 @@
      1179,
      6,
      6
+    ],
+    [
+     42.02,
+     1795,
+     1179,
+     6,
+     6
     ]
    ],
    "est_follows": 0.5
@@ -75942,7 +75986,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:14.377337+11:00",
+   "insights_at": "2026-12-18T13:02:34.925087+11:00",
    "permalink": "https://www.instagram.com/reel/DhBoRJ6Nfqw/",
    "series": [
     [
@@ -76168,6 +76212,13 @@
      311,
      0,
      2
+    ],
+    [
+     28.02,
+     395,
+     311,
+     0,
+     2
     ]
    ],
    "est_follows": 0.0
@@ -76207,7 +76258,7 @@
    "clip": "1k6BVA5Tjjf3Iieu9jyRnA3T1ttKbu4YJ",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:15.006552+11:00",
+   "insights_at": "2026-12-18T13:02:35.528161+11:00",
    "permalink": "https://www.instagram.com/reel/DhB831zsjK2/",
    "series": [
     [
@@ -76412,6 +76463,13 @@
      159,
      0,
      0
+    ],
+    [
+     25.02,
+     190,
+     159,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -76446,7 +76504,7 @@
    "clip": "1Ei5fmsS4NrzmiHkkWJK005fJStE4Y4On#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:15.766174+11:00",
+   "insights_at": "2026-12-18T13:02:36.318124+11:00",
    "permalink": "https://www.instagram.com/reel/DhCDuvdgRhs/",
    "series": [
     [
@@ -76644,6 +76702,13 @@
      190,
      0,
      0
+    ],
+    [
+     24.02,
+     221,
+     190,
+     0,
+     0
     ]
    ]
   },
@@ -76682,7 +76747,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:16.382010+11:00",
+   "insights_at": "2026-12-18T13:02:36.895192+11:00",
    "permalink": "https://www.instagram.com/reel/DhCYWyNBHEJ/",
    "series": [
     [
@@ -76852,6 +76917,13 @@
      674,
      0,
      0
+    ],
+    [
+     21.02,
+     851,
+     674,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -76865,7 +76937,7 @@
    "file": "2026-12-17_5_t29.mp4",
    "insights": {
     "views": 493,
-    "reach": 392,
+    "reach": 393,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -76886,7 +76958,7 @@
    "clip": "11_sBP-ao6dzodvu6UOvN2LcLyiZ8Iy27#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:16.910303+11:00",
+   "insights_at": "2026-12-18T13:02:37.725438+11:00",
    "permalink": "https://www.instagram.com/reel/DhCs6rCxC4S/",
    "series": [
     [
@@ -77035,6 +77107,13 @@
      392,
      0,
      1
+    ],
+    [
+     18.02,
+     493,
+     393,
+     0,
+     1
     ]
    ]
   },
@@ -77047,7 +77126,7 @@
    "file": "2026-12-18_1_t01.mp4",
    "insights": {
     "views": 673,
-    "reach": 538,
+    "reach": 611,
     "likes": 2,
     "comments": 0,
     "shares": 2,
@@ -77068,7 +77147,7 @@
    "clip": "1EwDgAlc9oljN9GBB8sdKkFga3yIIpQjY",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:17.398935+11:00",
+   "insights_at": "2026-12-18T13:02:38.149111+11:00",
    "permalink": "https://www.instagram.com/reel/DhENISjxAgX/",
    "series": [
     [
@@ -77105,6 +77184,13 @@
      538,
      2,
      2
+    ],
+    [
+     4.01,
+     673,
+     611,
+     2,
+     2
     ]
    ]
   },
@@ -77117,12 +77203,12 @@
    "file": "2026-12-18_2_a003.mp4",
    "insights": {
     "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "reach": 764,
+    "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 0,
+    "total_interactions": 6,
     "ig_reels_avg_watch_time": 0,
     "reels_skip_rate": 0
    },
@@ -77138,11 +77224,65 @@
    "clip": "14GwU4uXmZwvwJiwJjHS2wvcKie690Tfp#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-18T12:03:17.916569+11:00",
+   "insights_at": "2026-12-18T13:02:38.876020+11:00",
    "permalink": "https://www.instagram.com/reel/DhEhvASI0cE/",
    "series": [
     [
      0.03,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1.02,
+     0,
+     764,
+     0,
+     0
+    ]
+   ]
+  },
+  "18121280954469494": {
+   "topic": "t18",
+   "kind": "ai",
+   "hook": "Why are my turns skidding?",
+   "date": "2026-12-18",
+   "posted_at": "2026-12-18T13:01:40.172632+11:00",
+   "file": "2026-12-18_3_t18.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "why",
+   "sound_kind": "sound",
+   "time": "13:00",
+   "variation": {
+    "zoom": 1.12,
+    "pan": 0.3,
+    "mirror": true,
+    "speed": 1.1
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
+   "fit": 3,
+   "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-18T13:02:39.364525+11:00",
+   "permalink": "https://www.instagram.com/reel/DhEohy-Ck4M/",
+   "series": [
+    [
+     0.02,
      0,
      0,
      0,
@@ -77180,7 +77320,6 @@
   "2026-12-17": 974
  },
  "log": [
-  "2026-12-07 18:02 Posted trial reel 2026-12-07_4_t30.mp4 -> 18470853292191695",
   "2026-12-07 21:02 Posted trial reel 2026-12-07_5_a004.mp4 -> 17969586024230851",
   "2026-12-08 09:02 Posted trial reel 2026-12-08_1_f03.mp4 -> 18137130643794888",
   "2026-12-08 13:02 Posted trial reel 2026-12-08_2_a006.mp4 -> 18119944925331857",
@@ -77479,7 +77618,8 @@
   "2026-12-17 16:11 Cleanup: moved 4 old files to the Drive bin",
   "2026-12-17 19:02 Posted trial reel 2026-12-17_5_t29.mp4 -> 18129275792474203",
   "2026-12-18 09:02 Posted trial reel 2026-12-18_1_t01.mp4 -> 18114570182624465",
-  "2026-12-18 12:03 Posted trial reel 2026-12-18_2_a003.mp4 -> 17999123429845250"
+  "2026-12-18 12:03 Posted trial reel 2026-12-18_2_a003.mp4 -> 17999123429845250",
+  "2026-12-18 13:02 Posted trial reel 2026-12-18_3_t18.mp4 -> 18121280954469494"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -80130,9 +80270,13 @@
   [
    "2026-12-18T12:03+11:00",
    976
+  ],
+  [
+   "2026-12-18T13:02+11:00",
+   976
   ]
  ],
- "publish_heartbeat": "2026-12-18T12:01:38.003011+11:00",
+ "publish_heartbeat": "2026-12-18T13:01:40.172632+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
