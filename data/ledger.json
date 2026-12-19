@@ -8282,7 +8282,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
     "style": "pov",
     "variation": {
@@ -8297,7 +8297,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18143684551644545",
+    "posted_at": "2026-12-19T13:01:39.649701+11:00"
    },
    {
     "date": "2026-12-19",
@@ -76294,7 +76296,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:36.681816+11:00",
+   "insights_at": "2026-12-19T13:02:48.484936+11:00",
    "permalink": "https://www.instagram.com/reel/DhAIIkjhqnl/",
    "series": [
     [
@@ -76828,6 +76830,13 @@
      1190,
      6,
      6
+    ],
+    [
+     66.02,
+     1817,
+     1190,
+     6,
+     6
     ]
    ],
    "est_follows": 0.55
@@ -76867,7 +76876,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:37.223149+11:00",
+   "insights_at": "2026-12-19T13:02:49.293059+11:00",
    "permalink": "https://www.instagram.com/reel/DhBoRJ6Nfqw/",
    "series": [
     [
@@ -77289,6 +77298,13 @@
      312,
      0,
      2
+    ],
+    [
+     52.02,
+     396,
+     312,
+     0,
+     2
     ]
    ],
    "est_follows": 0.05
@@ -77328,7 +77344,7 @@
    "clip": "1k6BVA5Tjjf3Iieu9jyRnA3T1ttKbu4YJ",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:37.792930+11:00",
+   "insights_at": "2026-12-19T13:02:49.948678+11:00",
    "permalink": "https://www.instagram.com/reel/DhB831zsjK2/",
    "series": [
     [
@@ -77729,6 +77745,13 @@
      161,
      0,
      0
+    ],
+    [
+     49.02,
+     192,
+     161,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -77763,7 +77786,7 @@
    "clip": "1Ei5fmsS4NrzmiHkkWJK005fJStE4Y4On#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:38.581641+11:00",
+   "insights_at": "2026-12-19T13:02:50.625091+11:00",
    "permalink": "https://www.instagram.com/reel/DhCDuvdgRhs/",
    "series": [
     [
@@ -78157,6 +78180,13 @@
      191,
      0,
      0
+    ],
+    [
+     48.02,
+     222,
+     191,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -78196,7 +78226,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:39.280205+11:00",
+   "insights_at": "2026-12-19T13:02:51.345145+11:00",
    "permalink": "https://www.instagram.com/reel/DhCYWyNBHEJ/",
    "series": [
     [
@@ -78562,6 +78592,13 @@
      686,
      0,
      0
+    ],
+    [
+     45.02,
+     864,
+     686,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -78596,7 +78633,7 @@
    "clip": "11_sBP-ao6dzodvu6UOvN2LcLyiZ8Iy27#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:40.004341+11:00",
+   "insights_at": "2026-12-19T13:02:52.015126+11:00",
    "permalink": "https://www.instagram.com/reel/DhCs6rCxC4S/",
    "series": [
     [
@@ -78941,6 +78978,13 @@
      401,
      0,
      1
+    ],
+    [
+     42.02,
+     507,
+     401,
+     0,
+     1
     ]
    ],
    "est_follows": 0.26
@@ -78953,14 +78997,14 @@
    "posted_at": "2026-12-18T09:02:17.627900+11:00",
    "file": "2026-12-18_1_t01.mp4",
    "insights": {
-    "views": 1315,
-    "reach": 1064,
+    "views": 1317,
+    "reach": 1066,
     "likes": 2,
     "comments": 0,
     "shares": 2,
     "saved": 7,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 5912,
+    "ig_reels_avg_watch_time": 5908,
     "reels_skip_rate": 40.6
    },
    "category": "tip",
@@ -78975,7 +79019,7 @@
    "clip": "1EwDgAlc9oljN9GBB8sdKkFga3yIIpQjY",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:40.459838+11:00",
+   "insights_at": "2026-12-19T13:02:52.605270+11:00",
    "permalink": "https://www.instagram.com/reel/DhENISjxAgX/",
    "series": [
     [
@@ -79208,6 +79252,13 @@
      1064,
      2,
      7
+    ],
+    [
+     28.01,
+     1317,
+     1066,
+     2,
+     7
     ]
    ],
    "est_follows": 0.0
@@ -79242,7 +79293,7 @@
    "clip": "14GwU4uXmZwvwJiwJjHS2wvcKie690Tfp#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:41.019612+11:00",
+   "insights_at": "2026-12-19T13:02:53.299727+11:00",
    "permalink": "https://www.instagram.com/reel/DhEhvASI0cE/",
    "series": [
     [
@@ -79447,6 +79498,13 @@
      2225,
      0,
      2
+    ],
+    [
+     25.02,
+     1574,
+     2225,
+     0,
+     2
     ]
    ],
    "est_follows": 0.0
@@ -79459,7 +79517,7 @@
    "posted_at": "2026-12-18T13:01:40.172632+11:00",
    "file": "2026-12-18_3_t18.mp4",
    "insights": {
-    "views": 604,
+    "views": 606,
     "reach": 509,
     "likes": 3,
     "comments": 0,
@@ -79467,7 +79525,7 @@
     "saved": 2,
     "total_interactions": 10,
     "ig_reels_avg_watch_time": 5758,
-    "reels_skip_rate": 50.7
+    "reels_skip_rate": 50.6
    },
    "category": "tip",
    "style": "question",
@@ -79486,7 +79544,7 @@
    "clip": "1NznhqW7gmrmYPWH6uYappCJtOnW_4lxd",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:41.517098+11:00",
+   "insights_at": "2026-12-19T13:02:53.834070+11:00",
    "permalink": "https://www.instagram.com/reel/DhEohy-Ck4M/",
    "series": [
     [
@@ -79684,6 +79742,13 @@
      509,
      5,
      2
+    ],
+    [
+     24.02,
+     606,
+     509,
+     5,
+     2
     ]
    ],
    "est_follows": 0.0
@@ -79696,15 +79761,15 @@
    "posted_at": "2026-12-18T19:02:04.989581+11:00",
    "file": "2026-12-18_4_a005.mp4",
    "insights": {
-    "views": 823,
-    "reach": 568,
+    "views": 827,
+    "reach": 569,
     "likes": 0,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5651,
-    "reels_skip_rate": 46.6
+    "reels_skip_rate": 46.4
    },
    "category": "tip",
    "style": "pov",
@@ -79723,7 +79788,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:42.112320+11:00",
+   "insights_at": "2026-12-19T13:02:54.826239+11:00",
    "permalink": "https://www.instagram.com/reel/DhFRxQnTHNe/",
    "series": [
     [
@@ -79872,6 +79937,13 @@
      568,
      1,
      3
+    ],
+    [
+     18.01,
+     827,
+     569,
+     1,
+     3
     ]
    ]
   },
@@ -79883,7 +79955,7 @@
    "posted_at": "2026-12-18T22:01:49.109734+11:00",
    "file": "2026-12-18_5_t27.mp4",
    "insights": {
-    "views": 2643,
+    "views": 2645,
     "reach": 1765,
     "likes": 10,
     "comments": 0,
@@ -79905,7 +79977,7 @@
    "clip": "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:42.789835+11:00",
+   "insights_at": "2026-12-19T13:02:55.480936+11:00",
    "permalink": "https://www.instagram.com/reel/DhFmWATA41O/",
    "series": [
     [
@@ -80033,6 +80105,13 @@
      1765,
      3,
      6
+    ],
+    [
+     15.02,
+     2645,
+     1765,
+     3,
+     6
     ]
    ],
    "alerted": [
@@ -80047,15 +80126,15 @@
    "posted_at": "2026-12-19T09:02:05.306318+11:00",
    "file": "2026-12-19_1_t07.mp4",
    "insights": {
-    "views": 2109,
-    "reach": 1410,
+    "views": 2147,
+    "reach": 1450,
     "likes": 3,
     "comments": 0,
     "shares": 2,
     "saved": 5,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 6481,
-    "reels_skip_rate": 30.9
+    "ig_reels_avg_watch_time": 6485,
+    "reels_skip_rate": 30.7
    },
    "category": "tip",
    "style": "list",
@@ -80069,7 +80148,7 @@
    "clip": "1lYZ3uCxYX1HF1uIYV5EzW51G-6MgvPtZ#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:43.338868+11:00",
+   "insights_at": "2026-12-19T13:02:56.218179+11:00",
    "permalink": "https://www.instagram.com/reel/DhGx5yahXU_/",
    "series": [
     [
@@ -80113,6 +80192,13 @@
      1410,
      2,
      5
+    ],
+    [
+     4.01,
+     2147,
+     1450,
+     2,
+     5
     ]
    ],
    "alerted": [
@@ -80127,15 +80213,15 @@
    "posted_at": "2026-12-19T12:01:37.327673+11:00",
    "file": "2026-12-19_2_x013.mp4",
    "insights": {
-    "views": 209,
-    "reach": 115,
+    "views": 308,
+    "reach": 172,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4886,
-    "reels_skip_rate": 38.1
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4896,
+    "reels_skip_rate": 37.6
    },
    "category": "tip",
    "style": "list",
@@ -80154,7 +80240,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-19T12:50:44.296646+11:00",
+   "insights_at": "2026-12-19T13:02:56.828451+11:00",
    "permalink": "https://www.instagram.com/reel/DhHGc9gTREF/",
    "series": [
     [
@@ -80168,6 +80254,60 @@
      0.82,
      209,
      115,
+     0,
+     0
+    ],
+    [
+     1.02,
+     308,
+     172,
+     0,
+     1
+    ]
+   ]
+  },
+  "18143684551644545": {
+   "topic": "t23",
+   "kind": "ai",
+   "hook": "Why I kept crashing off small jumps",
+   "date": "2026-12-19",
+   "posted_at": "2026-12-19T13:01:39.649701+11:00",
+   "file": "2026-12-19_3_t23.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "why",
+   "sound_kind": "sound",
+   "time": "13:00",
+   "variation": {
+    "zoom": 1.21,
+    "pan": 0.15,
+    "mirror": false,
+    "speed": 0.9
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Grand Theft Auto San Andreas (Official Theme Song) - Michael.m4a",
+   "fit": 4,
+   "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-19T13:02:57.396256+11:00",
+   "permalink": "https://www.instagram.com/reel/DhHNXy2x2vh/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -80204,7 +80344,6 @@
   "2026-12-18": 976
  },
  "log": [
-  "2026-12-10 16:08 Skipped m6637f8: no good moment text",
   "2026-12-10 16:08 Writer error for t21: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsU1yzePt1xnrHGrBcQ4, path: /v1/messages, type: invalid_request_error)",
   "2026-12-10 16:08 Writer error for t21: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsU1zoX5aG3NzCfT2agq, path: /v1/messages, type: invalid_request_error)",
   "2026-12-10 16:08 Voiceover failed for t21, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsU23eRS8u7FWBi7V9fF, path: /v1/messages, type: invalid_request_error)",
@@ -80503,7 +80642,8 @@
   "2026-12-19 00:34 View alert sent: The trick to linking turns smoothly (2,175 views)",
   "2026-12-19 09:02 Posted trial reel 2026-12-19_1_t07.mp4 -> 18124312217616776",
   "2026-12-19 12:02 Posted trial reel 2026-12-19_2_x013.mp4 -> 18141868690631503",
-  "2026-12-19 12:50 View alert sent: The one cue that fixed my turns (2,109 views)"
+  "2026-12-19 12:50 View alert sent: The one cue that fixed my turns (2,109 views)",
+  "2026-12-19 13:02 Posted trial reel 2026-12-19_3_t23.mp4 -> 18143684551644545"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -83266,9 +83406,13 @@
   [
    "2026-12-19T12:50+11:00",
    977
+  ],
+  [
+   "2026-12-19T13:02+11:00",
+   977
   ]
  ],
- "publish_heartbeat": "2026-12-19T12:50:34.258546+11:00",
+ "publish_heartbeat": "2026-12-19T13:01:39.649701+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
