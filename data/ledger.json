@@ -2940,6 +2940,76 @@
    "scene": "mascot making a toeside turn on a groomed run, leaning slightly forward, snow spray",
    "last_used": "2026-12-20T16:11:21.409401+11:00",
    "last_style": "question"
+  },
+  "1Oj2eLjtMZsEsEj2ct1BAIbkMchcclvhB": {
+   "name": "g03_20261221_00.mp4",
+   "topic": "g03",
+   "uses": 0,
+   "created": "2026-12-21T01:06:19.169064+11:00",
+   "scene": "mascot adjusting the highback on its binding, then carving a heelside turn"
+  },
+  "1GYwMxsECAgO6lxEMUoOmsEDj4w4Dcb2G": {
+   "name": "t22_20261221_01.mp4",
+   "topic": "t22",
+   "uses": 0,
+   "created": "2026-12-21T01:09:51.796187+11:00",
+   "scene": "mascot doing a small ollie over a snowball on a flat groomed run"
+  },
+  "1uxGbGnADGnnJzLVwyy4TSXo7_Loozk89": {
+   "name": "f04_20261221_02.mp4",
+   "topic": "f04",
+   "uses": 0,
+   "created": "2026-12-21T01:13:49.936737+11:00",
+   "scene": "mascot riding straight across a low box in a small terrain park, low and balanced"
+  },
+  "12qd-fQEUYm_eDF0R43Il0ZNYq12HrGVq": {
+   "name": "g01_20261221_03.mp4",
+   "topic": "g01",
+   "uses": 0,
+   "created": "2026-12-21T01:17:54.203490+11:00",
+   "scene": "mascot kneeling in the snow adjusting the angle of its bindings with a screwdriver"
+  },
+  "1CYjIPl5I11iDE_bWAUHvQoPZ7FL9wwoP": {
+   "name": "n04_20261221_04.mp4",
+   "topic": "n04",
+   "uses": 0,
+   "created": "2026-12-21T01:21:26.563992+11:00",
+   "scene": "mascot looking at a giant calendar on a snowy mountain, January circled, snow piling up"
+  },
+  "1BjlM-z_ICRD0bNxHx3FxPrlEVlUYz-93": {
+   "name": "t01_20261221_05.mp4",
+   "topic": "t01",
+   "uses": 0,
+   "created": "2026-12-21T01:25:26.412619+11:00",
+   "scene": "mascot making a toeside turn on a groomed run, leaning slightly forward, snow spray"
+  },
+  "1vltixBJpt9hFnUgphaJGfILXLDv4Vfyx": {
+   "name": "i02_20261221_06.mp4",
+   "topic": "i02",
+   "uses": 0,
+   "created": "2026-12-21T01:29:15.707510+11:00",
+   "scene": "mascot instructor flying from a sunny Australian mountain to a snowy Japanese one"
+  },
+  "1EGEBuGcjmMNHDtjTmet9Cn5tX6YPEUsz": {
+   "name": "n01_20261221_07.mp4",
+   "topic": "n01",
+   "uses": 0,
+   "created": "2026-12-21T01:33:47.867166+11:00",
+   "scene": "mascot getting a face shot of light dry powder, snow falling heavily, Japanese forest"
+  },
+  "1suMsdNS4xo-Vt4411sS6oq1LM6nArHvU": {
+   "name": "t09_20261221_08.mp4",
+   "topic": "t09",
+   "uses": 0,
+   "created": "2026-12-21T01:37:41.967308+11:00",
+   "scene": "mascot making wide S turns that finish across the slope, controlled speed"
+  },
+  "11xkE-RVm_76396_dZMvTsD8C3wB1uq8K": {
+   "name": "f06_20261221_09.mp4",
+   "topic": "f06",
+   "uses": 0,
+   "created": "2026-12-21T01:40:59.701151+11:00",
+   "scene": "mascot hitting a jump with floating labels A, T, M, L appearing at each stage"
   }
  },
  "queue": {
@@ -14663,7 +14733,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.64,
+   "est_follows": 0.65,
    "clip": "1hQ6By5ISvbat9XXRMHyg28a2xjHUGA55#0"
   },
   "18177196378458850": {
@@ -21835,7 +21905,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.65
+   "est_follows": 0.66
   },
   "18124706672007858": {
    "topic": "t15",
@@ -22438,7 +22508,7 @@
      0
     ]
    ],
-   "est_follows": 0.15
+   "est_follows": 0.16
   },
   "18002225009822510": {
    "topic": "x005",
@@ -30081,7 +30151,7 @@
      0
     ]
    ],
-   "est_follows": 0.76
+   "est_follows": 0.77
   },
   "18056884466615519": {
    "topic": "m9e5984",
@@ -39778,7 +39848,7 @@
      1
     ]
    ],
-   "est_follows": 0.66,
+   "est_follows": 0.67,
    "alerted": [
     2000
    ]
@@ -40375,7 +40445,7 @@
      1
     ]
    ],
-   "est_follows": 0.51
+   "est_follows": 0.52
   },
   "18500226616107176": {
    "topic": "m20e748",
@@ -44583,7 +44653,7 @@
      0
     ]
    ],
-   "est_follows": 0.42
+   "est_follows": 0.43
   },
   "18129756403680645": {
    "topic": "x011",
@@ -48744,7 +48814,7 @@
      0
     ]
    ],
-   "est_follows": 0.13
+   "est_follows": 0.14
   },
   "18112818863252683": {
    "topic": "m83e727",
@@ -52209,7 +52279,7 @@
      1
     ]
    ],
-   "est_follows": 0.07
+   "est_follows": 0.08
   },
   "18119944925331857": {
    "topic": "a006",
@@ -56812,7 +56882,7 @@
      0
     ]
    ],
-   "est_follows": 0.87
+   "est_follows": 0.88
   },
   "18098307479661948": {
    "topic": "t01",
@@ -66054,7 +66124,7 @@
      0
     ]
    ],
-   "est_follows": 0.54
+   "est_follows": 0.55
   },
   "18134592322878016": {
    "topic": "t15",
@@ -67780,7 +67850,7 @@
      3
     ]
    ],
-   "est_follows": 1.68,
+   "est_follows": 1.69,
    "alerted": [
     2000
    ]
@@ -69498,7 +69568,7 @@
      4
     ]
    ],
-   "est_follows": 0.41
+   "est_follows": 0.42
   },
   "18022300154972165": {
    "topic": "t07",
@@ -70651,7 +70721,7 @@
      4
     ]
    ],
-   "est_follows": 0.96,
+   "est_follows": 0.97,
    "alerted": [
     2000
    ]
@@ -74817,7 +74887,7 @@
      1
     ]
    ],
-   "est_follows": 1.23
+   "est_follows": 1.24
   },
   "17916850920577780": {
    "topic": "t21",
@@ -80423,7 +80493,7 @@
      1
     ]
    ],
-   "est_follows": 0.25
+   "est_follows": 0.26
   },
   "18114570182624465": {
    "topic": "t01",
@@ -80998,7 +81068,7 @@
      7
     ]
    ],
-   "est_follows": 0.24
+   "est_follows": 0.25
   },
   "17999123429845250": {
    "topic": "a003",
@@ -81545,7 +81615,7 @@
      2
     ]
    ],
-   "est_follows": 0.13
+   "est_follows": 0.14
   },
   "18121280954469494": {
    "topic": "t18",
@@ -82586,7 +82656,7 @@
      5
     ]
    ],
-   "est_follows": 0.34
+   "est_follows": 0.35
   },
   "18045976307850299": {
    "topic": "t27",
@@ -83448,7 +83518,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.11
+   "est_follows": 0.12
   },
   "18141868690631503": {
    "topic": "x013",
@@ -83811,7 +83881,7 @@
      6
     ]
    ],
-   "est_follows": 0.42
+   "est_follows": 0.45
   },
   "18143684551644545": {
    "topic": "t23",
@@ -84160,7 +84230,7 @@
      0
     ]
    ],
-   "est_follows": 0.35
+   "est_follows": 0.37
   },
   "18125112424974308": {
    "topic": "t21",
@@ -84460,7 +84530,7 @@
      0
     ]
    ],
-   "est_follows": 0.26
+   "est_follows": 0.27
   },
   "18167913073500076": {
    "topic": "t26",
@@ -84655,7 +84725,7 @@
      4
     ]
    ],
-   "est_follows": 0.02
+   "est_follows": 0.16
   },
   "17977716174075791": {
    "topic": "t09",
@@ -84806,7 +84876,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.1
+   "est_follows": 0.11
   },
   "18088440569387050": {
    "topic": "t07",
@@ -84950,7 +85020,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.8
+   "est_follows": 2.3
   },
   "18164186332511384": {
    "topic": "f03",
@@ -85046,7 +85116,8 @@
      1,
      1
     ]
-   ]
+   ],
+   "est_follows": 0.82
   },
   "18130430989901984": {
    "topic": "a007",
@@ -85114,7 +85185,8 @@
      0,
      2
     ]
-   ]
+   ],
+   "est_follows": 0.0
   }
  },
  "followers": {
@@ -85149,8 +85221,6 @@
   "2026-12-20": 982
  },
  "log": [
-  "2026-12-12 16:06 Voiceover failed for f03, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFTmb12rxuPLXDBH2uh, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-12 16:06 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVrT172Phhz3cBXRq3, path: /v1/messages, type: invalid_request_error)",
   "2026-12-12 16:06 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVsG7u1Upu4266r8UG, path: /v1/messages, type: invalid_request_error)",
   "2026-12-12 16:06 Skipped x012: no good life text",
   "2026-12-12 16:06 Writer error for t01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFVyQhz138CwA7AKS6Q, path: /v1/messages, type: invalid_request_error)",
@@ -85448,11 +85518,13 @@
   "2026-12-20 16:11 Queued 5 reels for 2026-12-21: ['t15', 'a003', 'a005', 'x004', 't01']",
   "2026-12-20 16:11 Cleanup: moved 4 old files to the Drive bin",
   "2026-12-20 19:02 Posted trial reel 2026-12-20_4_f03.mp4 -> 18164186332511384",
-  "2026-12-20 22:02 Posted trial reel 2026-12-20_5_a007.mp4 -> 18130430989901984"
+  "2026-12-20 22:02 Posted trial reel 2026-12-20_5_a007.mp4 -> 18130430989901984",
+  "2026-12-21 01:02 This week's mascot clip budget: 10 clips (based on clips left and how mascot reels convert)",
+  "2026-12-21 01:40 Generated 10 AI clips"
  ],
  "fal_spend": {
   "2026-11": 26.3,
-  "2026-12": 10.27
+  "2026-12": 18.17
  },
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
@@ -89911,11 +89983,11 @@
   ]
  },
  "model": {
-  "updated": "2026-12-20T16:05+11:00",
-  "reels_learned_from": 121,
+  "updated": "2026-12-21T01:02+11:00",
+  "reels_learned_from": 122,
   "follower_data_weight": 0.44,
   "background_follows_per_day": 0.8,
-  "attributed_follows": 29.3,
+  "attributed_follows": 32.0,
   "effects": [
    {
     "group": "category",
@@ -89962,28 +90034,28 @@
    {
     "group": "category",
     "level": "tip",
-    "x": 1.22,
-    "sure": 0.68,
+    "x": 1.21,
+    "sure": 0.67,
     "better": true
    },
    {
     "group": "cta",
     "level": "follow",
-    "x": 1.02,
-    "sure": 0.53,
+    "x": 1.01,
+    "sure": 0.51,
     "better": true
    },
    {
     "group": "cta",
     "level": "mixed",
     "x": 0.89,
-    "sure": 0.62,
+    "sure": 0.61,
     "better": false
    },
    {
     "group": "cta",
     "level": "save",
-    "x": 1.13,
+    "x": 1.14,
     "sure": 0.64,
     "better": true
    },
@@ -89991,14 +90063,14 @@
     "group": "cta",
     "level": "share",
     "x": 0.97,
-    "sure": 0.54,
+    "sure": 0.53,
     "better": false
    },
    {
     "group": "hook",
     "level": "how_i",
-    "x": 1.18,
-    "sure": 0.64,
+    "x": 1.19,
+    "sure": 0.65,
     "better": true
    },
    {
@@ -90025,8 +90097,8 @@
    {
     "group": "hook",
     "level": "statement",
-    "x": 0.87,
-    "sure": 0.64,
+    "x": 0.86,
+    "sure": 0.65,
     "better": false
    },
    {
@@ -90040,14 +90112,14 @@
     "group": "kind",
     "level": "ai",
     "x": 0.74,
-    "sure": 0.75,
+    "sure": 0.74,
     "better": false
    },
    {
     "group": "kind",
     "level": "real",
-    "x": 1.35,
-    "sure": 0.75,
+    "x": 1.34,
+    "sure": 0.74,
     "better": true
    },
    {
@@ -90068,35 +90140,35 @@
     "group": "slot",
     "level": "07",
     "x": 0.96,
-    "sure": 0.55,
+    "sure": 0.54,
     "better": false
    },
    {
     "group": "slot",
     "level": "09",
-    "x": 0.97,
+    "x": 0.98,
     "sure": 0.53,
     "better": false
    },
    {
     "group": "slot",
     "level": "11",
-    "x": 1.01,
-    "sure": 0.51,
+    "x": 1.02,
+    "sure": 0.52,
     "better": true
    },
    {
     "group": "slot",
     "level": "13",
-    "x": 1.04,
-    "sure": 0.54,
+    "x": 1.05,
+    "sure": 0.55,
     "better": true
    },
    {
     "group": "slot",
     "level": "15",
-    "x": 1.02,
-    "sure": 0.52,
+    "x": 1.03,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -90109,9 +90181,9 @@
    {
     "group": "slot",
     "level": "18",
-    "x": 1.01,
+    "x": 0.99,
     "sure": 0.51,
-    "better": true
+    "better": false
    },
    {
     "group": "slot",
@@ -90130,7 +90202,7 @@
    {
     "group": "slot",
     "level": "21",
-    "x": 0.95,
+    "x": 0.96,
     "sure": 0.55,
     "better": false
    },
@@ -90158,8 +90230,8 @@
    {
     "group": "source",
     "level": "bank",
-    "x": 1.04,
-    "sure": 0.54,
+    "x": 1.03,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -90179,22 +90251,22 @@
    {
     "group": "style",
     "level": "list",
-    "x": 1.07,
-    "sure": 0.56,
+    "x": 1.06,
+    "sure": 0.55,
     "better": true
    },
    {
     "group": "style",
     "level": "pov",
-    "x": 1.02,
-    "sure": 0.52,
+    "x": 1.03,
+    "sure": 0.53,
     "better": true
    },
    {
     "group": "style",
     "level": "question",
-    "x": 0.91,
-    "sure": 0.59,
+    "x": 0.92,
+    "sure": 0.58,
     "better": false
    },
    {
@@ -90214,7 +90286,7 @@
    {
     "group": "topic",
     "level": "a003",
-    "x": 1.28,
+    "x": 1.29,
     "sure": 0.66,
     "better": true
    },
@@ -90263,7 +90335,7 @@
    {
     "group": "topic",
     "level": "f03",
-    "x": 0.96,
+    "x": 0.97,
     "sure": 0.52,
     "better": false
    },
@@ -90277,7 +90349,7 @@
    {
     "group": "topic",
     "level": "i05",
-    "x": 0.95,
+    "x": 0.96,
     "sure": 0.53,
     "better": false
    },
@@ -90347,7 +90419,7 @@
    {
     "group": "topic",
     "level": "m7e2ce2",
-    "x": 1.0,
+    "x": 0.99,
     "sure": 0.5,
     "better": false
    },
@@ -90382,7 +90454,7 @@
    {
     "group": "topic",
     "level": "mab9016",
-    "x": 1.03,
+    "x": 1.02,
     "sure": 0.52,
     "better": true
    },
@@ -90418,7 +90490,7 @@
     "group": "topic",
     "level": "md3b419",
     "x": 1.01,
-    "sure": 0.5,
+    "sure": 0.51,
     "better": true
    },
    {
@@ -90431,7 +90503,7 @@
    {
     "group": "topic",
     "level": "mdc0cad",
-    "x": 1.11,
+    "x": 1.12,
     "sure": 0.57,
     "better": true
    },
@@ -90502,27 +90574,27 @@
     "group": "topic",
     "level": "t08",
     "x": 0.87,
-    "sure": 0.6,
+    "sure": 0.59,
     "better": false
    },
    {
     "group": "topic",
     "level": "t09",
-    "x": 1.26,
+    "x": 1.27,
     "sure": 0.65,
     "better": true
    },
    {
     "group": "topic",
     "level": "t12",
-    "x": 1.16,
-    "sure": 0.6,
+    "x": 1.17,
+    "sure": 0.61,
     "better": true
    },
    {
     "group": "topic",
     "level": "t15",
-    "x": 0.9,
+    "x": 0.91,
     "sure": 0.57,
     "better": false
    },
@@ -90577,6 +90649,13 @@
    },
    {
     "group": "topic",
+    "level": "t29",
+    "x": 0.94,
+    "sure": 0.54,
+    "better": false
+   },
+   {
+    "group": "topic",
     "level": "t30",
     "x": 1.07,
     "sure": 0.55,
@@ -90585,7 +90664,7 @@
    {
     "group": "topic",
     "level": "t31",
-    "x": 0.81,
+    "x": 0.8,
     "sure": 0.64,
     "better": false
    },
@@ -90613,7 +90692,7 @@
    {
     "group": "topic",
     "level": "x005",
-    "x": 1.05,
+    "x": 1.06,
     "sure": 0.53,
     "better": true
    },
@@ -90634,7 +90713,7 @@
    {
     "group": "topic",
     "level": "x011",
-    "x": 1.11,
+    "x": 1.12,
     "sure": 0.57,
     "better": true
    },
@@ -90648,7 +90727,7 @@
    {
     "group": "topic",
     "level": "x013",
-    "x": 0.99,
+    "x": 1.0,
     "sure": 0.5,
     "better": false
    },
@@ -90662,7 +90741,7 @@
    {
     "group": "voice",
     "level": "voice",
-    "x": 1.06,
+    "x": 1.07,
     "sure": 0.56,
     "better": true
    }
@@ -90721,5 +90800,5 @@
    "a008"
   ]
  },
- "last_batch": "2026-12-14T01:20:16.063931+11:00"
+ "last_batch": "2026-12-21T01:40:59.756691+11:00"
 }
