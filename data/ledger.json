@@ -8751,7 +8751,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Blood in Your Eyes (from GTAVI The Album) - Tove Lo Grand Th.m4a",
     "style": "pov",
     "variation": {},
@@ -8761,7 +8761,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "trend"
+    "source": "trend",
+    "media_id": "17961139734289182",
+    "posted_at": "2026-12-21T16:22:18.069549+11:00"
    },
    {
     "date": "2026-12-21",
@@ -82567,7 +82569,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:04.059736+11:00",
+   "insights_at": "2026-12-21T16:23:10.146724+11:00",
    "permalink": "https://www.instagram.com/reel/DhFRxQnTHNe/",
    "series": [
     [
@@ -83150,6 +83152,13 @@
      795,
      2,
      5
+    ],
+    [
+     69.36,
+     1170,
+     795,
+     2,
+     5
     ]
    ],
    "est_follows": 0.35
@@ -83162,7 +83171,7 @@
    "posted_at": "2026-12-18T22:01:49.109734+11:00",
    "file": "2026-12-18_5_t27.mp4",
    "insights": {
-    "views": 2750,
+    "views": 2752,
     "reach": 1828,
     "likes": 10,
     "comments": 0,
@@ -83184,7 +83193,7 @@
    "clip": "14Lenrx9YxlGxSfNDiG69FQ5gbsxKxaNe#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:04.903409+11:00",
+   "insights_at": "2026-12-21T16:23:11.144309+11:00",
    "permalink": "https://www.instagram.com/reel/DhFmWATA41O/",
    "series": [
     [
@@ -83746,6 +83755,13 @@
      1823,
      3,
      6
+    ],
+    [
+     66.36,
+     2752,
+     1828,
+     3,
+     6
     ]
    ],
    "alerted": [
@@ -83783,7 +83799,7 @@
    "clip": "1lYZ3uCxYX1HF1uIYV5EzW51G-6MgvPtZ#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:05.653625+11:00",
+   "insights_at": "2026-12-21T16:23:11.875157+11:00",
    "permalink": "https://www.instagram.com/reel/DhGx5yahXU_/",
    "series": [
     [
@@ -84261,6 +84277,13 @@
      1734,
      2,
      5
+    ],
+    [
+     55.36,
+     2529,
+     1734,
+     2,
+     5
     ]
    ],
    "alerted": [
@@ -84303,7 +84326,7 @@
    "clip": "1a2locaqKnxhdLa5VdV11Stk7Uy1bJHYq",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:06.386455+11:00",
+   "insights_at": "2026-12-21T16:23:12.897141+11:00",
    "permalink": "https://www.instagram.com/reel/DhHGc9gTREF/",
    "series": [
     [
@@ -84753,6 +84776,13 @@
      1227,
      1,
      6
+    ],
+    [
+     52.36,
+     1857,
+     1227,
+     1,
+     6
     ]
    ],
    "est_follows": 0.45
@@ -84792,7 +84822,7 @@
    "clip": "1cry745n0hpm57CIfQxs0tzNgggCP0Xv9",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:07.112265+11:00",
+   "insights_at": "2026-12-21T16:23:13.633999+11:00",
    "permalink": "https://www.instagram.com/reel/DhHNXy2x2vh/",
    "series": [
     [
@@ -85228,6 +85258,13 @@
      567,
      0,
      0
+    ],
+    [
+     51.36,
+     744,
+     567,
+     0,
+     0
     ]
    ],
    "est_follows": 0.37
@@ -85240,7 +85277,7 @@
    "posted_at": "2026-12-19T19:01:33.354310+11:00",
    "file": "2026-12-19_4_t21.mp4",
    "insights": {
-    "views": 325,
+    "views": 328,
     "reach": 251,
     "likes": 1,
     "comments": 0,
@@ -85248,7 +85285,7 @@
     "saved": 0,
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4985,
-    "reels_skip_rate": 48.4
+    "reels_skip_rate": 48.2
    },
    "category": "tip",
    "style": "pov",
@@ -85267,7 +85304,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:07.773636+11:00",
+   "insights_at": "2026-12-21T16:23:14.328912+11:00",
    "permalink": "https://www.instagram.com/reel/DhH2gqMiozU/",
    "series": [
     [
@@ -85654,6 +85691,13 @@
      251,
      0,
      0
+    ],
+    [
+     45.36,
+     328,
+     251,
+     0,
+     0
     ]
    ],
    "est_follows": 0.27
@@ -85667,13 +85711,13 @@
    "file": "2026-12-20_1_t26.mp4",
    "insights": {
     "views": 1591,
-    "reach": 1016,
+    "reach": 1017,
     "likes": 3,
     "comments": 1,
     "shares": 0,
     "saved": 4,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6673,
+    "ig_reels_avg_watch_time": 6670,
     "reels_skip_rate": 45.4
    },
    "category": "tip",
@@ -85693,7 +85737,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:08.495897+11:00",
+   "insights_at": "2026-12-21T16:23:15.101412+11:00",
    "permalink": "https://www.instagram.com/reel/DhJPkUCPEz3/",
    "series": [
     [
@@ -85975,6 +86019,13 @@
      1012,
      0,
      4
+    ],
+    [
+     32.39,
+     1591,
+     1017,
+     0,
+     4
     ]
    ],
    "est_follows": 0.22
@@ -86009,7 +86060,7 @@
    "clip": "1vkZS2aTNKvIxIXC5Tg1fZ4DE0l4D9WHn#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:09.202667+11:00",
+   "insights_at": "2026-12-21T16:23:16.944124+11:00",
    "permalink": "https://www.instagram.com/reel/DhJrXaXhdcL/",
    "series": [
     [
@@ -86249,6 +86300,13 @@
      1867,
      1,
      1
+    ],
+    [
+     28.36,
+     3063,
+     1867,
+     1,
+     1
     ]
    ],
    "alerted": [
@@ -86264,8 +86322,8 @@
    "posted_at": "2026-12-20T13:01:39.519239+11:00",
    "file": "2026-12-20_3_t07.mp4",
    "insights": {
-    "views": 8936,
-    "reach": 5199,
+    "views": 8944,
+    "reach": 5202,
     "likes": 31,
     "comments": 0,
     "shares": 11,
@@ -86286,7 +86344,7 @@
    "clip": "1yT1pijqrlV4teXL0Kxa2TM9Nr22bPEYR#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:10.031186+11:00",
+   "insights_at": "2026-12-21T16:23:17.741751+11:00",
    "permalink": "https://www.instagram.com/reel/DhJyKJVB6sy/",
    "series": [
     [
@@ -86519,6 +86577,13 @@
      5187,
      11,
      53
+    ],
+    [
+     27.36,
+     8944,
+     5202,
+     11,
+     53
     ]
    ],
    "alerted": [
@@ -86534,14 +86599,14 @@
    "posted_at": "2026-12-20T19:01:41.323748+11:00",
    "file": "2026-12-20_4_f03.mp4",
    "insights": {
-    "views": 1380,
-    "reach": 1116,
+    "views": 1382,
+    "reach": 1118,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4558,
+    "ig_reels_avg_watch_time": 4556,
     "reels_skip_rate": 52
    },
    "category": "freestyle",
@@ -86561,7 +86626,7 @@
    "clip": "16qE8ILficZhx_dnFRRWlefSi_RQR5nPb",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:10.801025+11:00",
+   "insights_at": "2026-12-21T16:23:19.954806+11:00",
    "permalink": "https://www.instagram.com/reel/DhKbUpli1zk/",
    "series": [
     [
@@ -86745,6 +86810,13 @@
      1115,
      1,
      1
+    ],
+    [
+     21.36,
+     1382,
+     1118,
+     1,
+     1
     ]
    ],
    "est_follows": 0.96
@@ -86757,15 +86829,15 @@
    "posted_at": "2026-12-20T22:01:55.577176+11:00",
    "file": "2026-12-20_5_a007.mp4",
    "insights": {
-    "views": 1633,
-    "reach": 1163,
+    "views": 1637,
+    "reach": 1165,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saved": 5,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 5848,
-    "reels_skip_rate": 49.6
+    "ig_reels_avg_watch_time": 5849,
+    "reels_skip_rate": 49.5
    },
    "category": "tip",
    "style": "question",
@@ -86784,7 +86856,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:11.783353+11:00",
+   "insights_at": "2026-12-21T16:23:20.723758+11:00",
    "permalink": "https://www.instagram.com/reel/DhKv8Qjh-Cj/",
    "series": [
     [
@@ -86940,6 +87012,13 @@
      1151,
      1,
      5
+    ],
+    [
+     18.36,
+     1637,
+     1165,
+     1,
+     5
     ]
    ],
    "est_follows": 0.58
@@ -86952,15 +87031,15 @@
    "posted_at": "2026-12-21T08:01:39.617488+11:00",
    "file": "2026-12-21_1_t15.mp4",
    "insights": {
-    "views": 1767,
-    "reach": 1311,
+    "views": 1777,
+    "reach": 1320,
     "likes": 8,
     "comments": 0,
     "shares": 3,
     "saved": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 4978,
-    "reels_skip_rate": 52.7
+    "ig_reels_avg_watch_time": 4993,
+    "reels_skip_rate": 52.5
    },
    "category": "tip",
    "style": "list",
@@ -86979,7 +87058,7 @@
    "clip": "1hI-BcdHnEzLnoYoPo-Zn8WGqAAYIP1mH",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:12.855373+11:00",
+   "insights_at": "2026-12-21T16:23:21.317224+11:00",
    "permalink": "https://www.instagram.com/reel/DhL0nZaOOJX/",
    "series": [
     [
@@ -87051,6 +87130,13 @@
      1292,
      3,
      0
+    ],
+    [
+     8.36,
+     1777,
+     1320,
+     3,
+     0
     ]
    ],
    "est_follows": 0.14
@@ -87085,7 +87171,7 @@
    "clip": "145cJw8xEgFvbSkyJxevc68tYC28v6_Cj#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:14.042112+11:00",
+   "insights_at": "2026-12-21T16:23:21.900982+11:00",
    "permalink": "https://www.instagram.com/reel/DhL7hRhIVF2/",
    "series": [
     [
@@ -87150,6 +87236,13 @@
      1737,
      0,
      1
+    ],
+    [
+     7.35,
+     2391,
+     1739,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -87165,15 +87258,15 @@
    "posted_at": "2026-12-21T12:02:05.391424+11:00",
    "file": "2026-12-21_3_a005.mp4",
    "insights": {
-    "views": 959,
-    "reach": 676,
+    "views": 963,
+    "reach": 698,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 4,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5516,
-    "reels_skip_rate": 49.4
+    "ig_reels_avg_watch_time": 5499,
+    "reels_skip_rate": 49.9
    },
    "category": "tip",
    "style": "list",
@@ -87192,7 +87285,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-21T16:04:15.455313+11:00",
+   "insights_at": "2026-12-21T16:23:22.538244+11:00",
    "permalink": "https://www.instagram.com/reel/DhMQF9CIYF7/",
    "series": [
     [
@@ -87229,6 +87322,55 @@
      597,
      0,
      4
+    ],
+    [
+     4.36,
+     963,
+     698,
+     0,
+     4
+    ]
+   ]
+  },
+  "17961139734289182": {
+   "topic": "x004",
+   "kind": "real",
+   "hook": "Leaning back in deep powder?",
+   "date": "2026-12-21",
+   "posted_at": "2026-12-21T16:22:18.069549+11:00",
+   "file": "2026-12-21_4_x004.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "question",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {},
+   "source": "trend",
+   "sound": "sweep 2026-11-22 - Blood in Your Eyes (from GTAVI The Album) - Tove Lo Grand Th.m4a",
+   "fit": 3,
+   "clip": "1GJi6mNo2ZRG225QBaroctG0A7mFfpXVR#0",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-21T16:23:23.165609+11:00",
+   "permalink": "https://www.instagram.com/reel/DhMt4b5hUm7/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -87267,6 +87409,44 @@
   "2026-12-21": 988
  },
  "log": [
+  "2026-12-12 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFfzhdPaEQUYYKDCe5g, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFg1cC8dro9V9Vy9bNj, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:08 Skipped m21782d: no good moment text",
+  "2026-12-12 16:09 Writer error for a003: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFhgx5yJ2K54jkaje7e, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for a003: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFhhpRd59nERuv8J75M, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for t27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkWUPGBYV2H9cHDDLV, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Writer error for t27: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkXVu2vuXQ3X3pfb3Q, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:09 Voiceover failed for t27, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwFkaHpxQe62ZevMdR83, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-12 16:10 Queued 5 reels for 2026-12-13: ['t15', 'f03', 't01', 'a003', 't27']",
+  "2026-12-12 16:10 Cleanup: moved 1 old files to the Drive bin",
+  "2026-12-12 18:03 Posted trial reel 2026-12-12_4_t31.mp4 -> 18076312427685033",
+  "2026-12-12 20:02 Posted trial reel 2026-12-12_5_t30.mp4 -> 18034786910870771",
+  "2026-12-13 08:02 Posted trial reel 2026-12-13_1_t15.mp4 -> 18134592322878016",
+  "2026-12-13 09:02 Posted trial reel 2026-12-13_2_f03.mp4 -> 18151800550499686",
+  "2026-12-13 13:02 Posted trial reel 2026-12-13_3_t01.mp4 -> 18140816395752524",
+  "2026-12-13 16:02 Instagram trending music: 25 songs, 5 new today",
+  "2026-12-13 16:04 Updated insights for 101 reels",
+  "2026-12-13 16:04 Mascot clip t18_20261130_00.mp4: winner, 2 extra uses",
+  "2026-12-13 16:04 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy98NFq3FgKfE8N5K6Mb, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy98No5Z9LBXWxJFfw8z, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Skipped x012: no good life text",
+  "2026-12-13 16:04 Writer error for t18: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy98SeW7eGaFaPzEWMar, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Writer error for t18: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy98T63RVYmsqRnDTPPH, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Voiceover failed for t18, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy98V9p4ZtVXjxGuBwqs, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Writer error for m904f51: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9BPGgnJRRwSJeCXAYj, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Writer error for m904f51: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9BQ7HsdQqn3haVcW4J, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:04 Skipped m904f51: no good moment text",
+  "2026-12-13 16:05 Writer error for t07: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9CXhU69G4CYEmkP6MG, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:05 Writer error for t07: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9CY9GFbcZd6xnYMcq9, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:08 Writer error for b03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9VEyrz8FDYRaCe34um, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:08 Writer error for b03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9VFTPYKZX3ZmU9mmMU, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:12 Fit check 1/5, swapped out b03 (real): The footage shows a skier using ski poles falling in powder, rather than a snowboarder, which contradicts the snowboarding topic.",
+  "2026-12-13 16:12 Writer error for t12: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9mwGyUKvztEurLSQbY, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:12 Writer error for t12: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chy9mwj1VZb9Vjioq6vBj, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:15 Writer error for a005: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA15QjNG24SqQMB9gie, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:15 Writer error for a005: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA15sWjqAsnNTce29fR, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:16 Writer error for x002: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA2fpiFQugUBg3sEcqH, path: /v1/messages, type: invalid_request_error)",
+  "2026-12-13 16:16 Writer error for x002: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA2gHVTzrVg6j82aUXN, path: /v1/messages, type: invalid_request_error)",
   "2026-12-13 16:16 Voiceover failed for x002, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChyA2iQyuJE2qqE7Xyuxi, path: /v1/messages, type: invalid_request_error)",
   "2026-12-13 16:16 Queued 5 reels for 2026-12-14: ['t18', 't07', 't12', 'a005', 'x002']",
   "2026-12-13 16:16 Cleanup: moved 8 old files to the Drive bin",
@@ -87528,45 +87708,7 @@
   "2026-12-21 09:03 Posted trial reel 2026-12-21_2_a003.mp4 -> 18439680070144401",
   "2026-12-21 11:01 View alert sent: 3 powder fixes for a diving nose (2,210 views)",
   "2026-12-21 12:02 Posted trial reel 2026-12-21_3_a005.mp4 -> 18121893547821329",
-  "2026-12-21 16:01 Instagram trending music: 25 songs, 4 new today",
-  "2026-12-21 16:04 Updated insights for 139 reels",
-  "2026-12-21 16:04 Mascot clip a008_20261207_00.mp4: flop, retired",
-  "2026-12-21 16:04 Mascot clip t01_20261214_04.mp4: winner, 2 extra uses",
-  "2026-12-21 16:04 Writer error for f04: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHcNtJPood8NBr8VE8v, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:04 Writer error for f04: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHcPy3B1Ds3MKbBeMfY, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:04 Writer error for t22: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHdnGkqDgMrmGyDNRQd, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:04 Writer error for t22: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHdoALGonaGJTvf4BhX, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:04 Voiceover failed for t22, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHdqiNoVBbyjKFpVDpS, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:05 Writer error for mcfb365: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHiEibHhZsR4RKWyEh9, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:05 Writer error for mcfb365: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHiFf97JeC3mDN9XfWN, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:05 Skipped mcfb365: no good moment text",
-  "2026-12-21 16:05 Writer error for m6637f8: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHj4ePPx6rz8buGBHNm, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:05 Writer error for m6637f8: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHj5XE3gqcG2GGPSTDr, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:05 Skipped m6637f8: no good moment text",
-  "2026-12-21 16:06 Writer error for a006: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHkBk3r3L9sdpntAEP2, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:06 Writer error for a006: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHkCc9FhaFTbQBQhJbM, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for g03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHvhbSaSELJPfnQaQU5, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for g03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHvicTki3BaLsq41quH, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped g03: no good life text",
-  "2026-12-21 16:08 Writer error for i02: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHvxFkJAX36gzQLDfW9, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for i02: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHvy3dBZpzzMEAhLVA5, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped i02: no good life text",
-  "2026-12-21 16:08 Writer error for n04: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHw7StmpuCjng6Hx2ah, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for n04: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHw8CXyvFgmYovye2Jz, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped n04: no good life text",
-  "2026-12-21 16:08 Writer error for n01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHwJtUdBvdwBYmcZHpU, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for n01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHwKgbstPwjwje81YgA, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped n01: no good life text",
-  "2026-12-21 16:08 Writer error for m210689: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHwy5dhee8tx4144CVV, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for m210689: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHwyyDVXVYDYhNW66A1, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped m210689: no good moment text",
-  "2026-12-21 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHxbAo4rZGU4V1yvdoi, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Writer error for m21782d: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEHxbyuUiURPw7mLbp2Z, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-21 16:08 Skipped m21782d: no good moment text",
-  "2026-12-21 16:08 Queued 3 reels for 2026-12-22: ['f04', 't22', 'a006']",
-  "2026-12-21 16:08 Cleanup: moved 2 old files to the Drive bin",
-  "2026-12-21 16:08 Notification sent: 🗓️ Weekly 1-minute check: Instagram Account Status",
-  "2026-12-21 16:09 Notification sent: 📌 Drop this week's follows screenshot into Drive › insights: Instagram a"
+  "2026-12-21 16:23 Posted trial reel 2026-12-21_4_x004.mp4 -> 17961139734289182"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -90577,9 +90719,13 @@
   [
    "2026-12-21T15:02+11:00",
    988
+  ],
+  [
+   "2026-12-21T16:23+11:00",
+   988
   ]
  ],
- "publish_heartbeat": "2026-12-21T15:01:55.231198+11:00",
+ "publish_heartbeat": "2026-12-21T16:22:18.069549+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
