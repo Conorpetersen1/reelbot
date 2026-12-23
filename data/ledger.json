@@ -90898,7 +90898,7 @@
    "clip": "1DkcKOYDxo4Ch2h41C4U8wJQud4vlTNVO",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:09.845870+11:00",
+   "insights_at": "2026-12-24T10:01:58.512699+11:00",
    "permalink": "https://www.instagram.com/reel/DhMQF9CIYF7/",
    "series": [
     [
@@ -91453,6 +91453,13 @@
      1120,
      0,
      7
+    ],
+    [
+     70.0,
+     1613,
+     1120,
+     0,
+     7
     ]
    ],
    "est_follows": 0.01
@@ -91487,7 +91494,7 @@
    "clip": "1GJi6mNo2ZRG225QBaroctG0A7mFfpXVR#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:10.604214+11:00",
+   "insights_at": "2026-12-24T10:01:59.103855+11:00",
    "permalink": "https://www.instagram.com/reel/DhMt4b5hUm7/",
    "series": [
     [
@@ -92007,6 +92014,13 @@
      1589,
      0,
      0
+    ],
+    [
+     65.66,
+     2231,
+     1589,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -92049,7 +92063,7 @@
    "clip": "1EwDgAlc9oljN9GBB8sdKkFga3yIIpQjY",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:11.408135+11:00",
+   "insights_at": "2026-12-24T10:01:59.684812+11:00",
    "permalink": "https://www.instagram.com/reel/DhNHCNAxTnL/",
    "series": [
     [
@@ -92534,6 +92548,13 @@
      909,
      1,
      2
+    ],
+    [
+     62.01,
+     1193,
+     909,
+     1,
+     2
     ]
    ],
    "est_follows": 0.01
@@ -92568,7 +92589,7 @@
    "clip": "1uxGbGnADGnnJzLVwyy4TSXo7_Loozk89",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:12.465131+11:00",
+   "insights_at": "2026-12-24T10:02:00.486545+11:00",
    "permalink": "https://www.instagram.com/reel/DhO03brBbPf/",
    "series": [
     [
@@ -92934,6 +92955,13 @@
      415,
      0,
      0
+    ],
+    [
+     46.0,
+     558,
+     415,
+     0,
+     0
     ]
    ],
    "est_follows": 0.05
@@ -92968,7 +92996,7 @@
    "clip": "1GYwMxsECAgO6lxEMUoOmsEDj4w4Dcb2G",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:13.330103+11:00",
+   "insights_at": "2026-12-24T10:02:01.287278+11:00",
    "permalink": "https://www.instagram.com/reel/DhO7tq1zS3j/",
    "series": [
     [
@@ -93320,6 +93348,13 @@
      236,
      0,
      0
+    ],
+    [
+     45.01,
+     305,
+     236,
+     0,
+     0
     ]
    ],
    "est_follows": 0.04
@@ -93354,7 +93389,7 @@
    "clip": "1wL2cN0I4_cS1LclHDe0efXykKnf9EIl8#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:14.391250+11:00",
+   "insights_at": "2026-12-24T10:02:01.948294+11:00",
    "permalink": "https://www.instagram.com/reel/DhPQUOeOHLd/",
    "series": [
     [
@@ -93685,6 +93720,13 @@
      1355,
      0,
      0
+    ],
+    [
+     42.0,
+     2068,
+     1355,
+     0,
+     0
     ]
    ],
    "est_follows": 0.87,
@@ -93700,15 +93742,15 @@
    "posted_at": "2026-12-23T09:03:10.195172+11:00",
    "file": "2026-12-23_1_b02.mp4",
    "insights": {
-    "views": 576,
-    "reach": 384,
+    "views": 587,
+    "reach": 395,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5539,
-    "reels_skip_rate": 44
+    "ig_reels_avg_watch_time": 5650,
+    "reels_skip_rate": 44.1
    },
    "category": "first_timer",
    "style": "pov",
@@ -93722,7 +93764,7 @@
    "clip": "1BZK58oJ5JqiBuaw71qY8UKkW7Bd7wnOH#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T09:03:15.225019+11:00",
+   "insights_at": "2026-12-24T10:02:02.614449+11:00",
    "permalink": "https://www.instagram.com/reel/DhRFNfJBo-4/",
    "series": [
     [
@@ -93918,6 +93960,13 @@
      24.0,
      576,
      384,
+     0,
+     0
+    ],
+    [
+     24.98,
+     587,
+     395,
      0,
      0
     ]
@@ -97566,9 +97615,13 @@
   [
    "2026-12-24T09:03+11:00",
    988
+  ],
+  [
+   "2026-12-24T10:02+11:00",
+   988
   ]
  ],
- "publish_heartbeat": "2026-12-24T09:03:07.833622+11:00",
+ "publish_heartbeat": "2026-12-24T10:01:55.978209+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
