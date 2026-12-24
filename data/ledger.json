@@ -92752,7 +92752,7 @@
    "clip": "1uxGbGnADGnnJzLVwyy4TSXo7_Loozk89",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T20:01:43.663728+11:00",
+   "insights_at": "2026-12-24T20:43:29.474559+11:00",
    "permalink": "https://www.instagram.com/reel/DhO03brBbPf/",
    "series": [
     [
@@ -93202,6 +93202,13 @@
      415,
      0,
      0
+    ],
+    [
+     56.69,
+     558,
+     415,
+     0,
+     0
     ]
    ],
    "est_follows": 0.05
@@ -93236,7 +93243,7 @@
    "clip": "1GYwMxsECAgO6lxEMUoOmsEDj4w4Dcb2G",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T20:01:44.822171+11:00",
+   "insights_at": "2026-12-24T20:43:31.755645+11:00",
    "permalink": "https://www.instagram.com/reel/DhO7tq1zS3j/",
    "series": [
     [
@@ -93672,6 +93679,13 @@
      237,
      0,
      0
+    ],
+    [
+     55.7,
+     306,
+     237,
+     0,
+     0
     ]
    ],
    "est_follows": 0.04
@@ -93691,7 +93705,7 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6620,
+    "ig_reels_avg_watch_time": 6617,
     "reels_skip_rate": 34.7
    },
    "category": "tip",
@@ -93706,7 +93720,7 @@
    "clip": "1wL2cN0I4_cS1LclHDe0efXykKnf9EIl8#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T20:01:45.637747+11:00",
+   "insights_at": "2026-12-24T20:43:32.863097+11:00",
    "permalink": "https://www.instagram.com/reel/DhPQUOeOHLd/",
    "series": [
     [
@@ -94121,6 +94135,13 @@
      1355,
      0,
      0
+    ],
+    [
+     52.7,
+     2068,
+     1355,
+     0,
+     0
     ]
    ],
    "est_follows": 0.88,
@@ -94158,7 +94179,7 @@
    "clip": "1BZK58oJ5JqiBuaw71qY8UKkW7Bd7wnOH#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T20:01:46.140557+11:00",
+   "insights_at": "2026-12-24T20:43:34.331337+11:00",
    "permalink": "https://www.instagram.com/reel/DhRFNfJBo-4/",
    "series": [
     [
@@ -94440,6 +94461,13 @@
      415,
      0,
      0
+    ],
+    [
+     35.67,
+     618,
+     415,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -94452,7 +94480,7 @@
    "posted_at": "2026-12-24T12:01:51.673995+11:00",
    "file": "2026-12-24_1_f06.mp4",
    "insights": {
-    "views": 212,
+    "views": 214,
     "reach": 188,
     "likes": 0,
     "comments": 0,
@@ -94460,7 +94488,7 @@
     "saved": 0,
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 4224,
-    "reels_skip_rate": 58.4
+    "reels_skip_rate": 58.1
    },
    "category": "freestyle",
    "style": "list",
@@ -94474,7 +94502,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-24T20:01:46.996973+11:00",
+   "insights_at": "2026-12-24T20:43:35.452513+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -94543,6 +94571,13 @@
     [
      8.0,
      212,
+     188,
+     0,
+     0
+    ],
+    [
+     8.7,
+     214,
      188,
      0,
      0
@@ -98241,9 +98276,13 @@
   [
    "2026-12-24T20:01+11:00",
    988
+  ],
+  [
+   "2026-12-24T20:43+11:00",
+   988
   ]
  ],
- "publish_heartbeat": "2026-12-24T20:01:41.156444+11:00",
+ "publish_heartbeat": "2026-12-24T20:43:28.128705+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
