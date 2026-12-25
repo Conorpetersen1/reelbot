@@ -94660,7 +94660,7 @@
    "clip": "1BZK58oJ5JqiBuaw71qY8UKkW7Bd7wnOH#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-25T21:01:44.683442+11:00",
+   "insights_at": "2026-12-25T22:01:44.543983+11:00",
    "permalink": "https://www.instagram.com/reel/DhRFNfJBo-4/",
    "series": [
     [
@@ -95152,6 +95152,13 @@
      417,
      0,
      0
+    ],
+    [
+     60.98,
+     619,
+     417,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -95186,7 +95193,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-25T21:01:45.108570+11:00",
+   "insights_at": "2026-12-25T22:01:45.190368+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95468,6 +95475,13 @@
      210,
      0,
      0
+    ],
+    [
+     34.0,
+     240,
+     210,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -95481,13 +95495,13 @@
    "file": "2026-12-25_1_t29.mp4",
    "insights": {
     "views": 2210,
-    "reach": 1606,
+    "reach": 1607,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5760,
+    "ig_reels_avg_watch_time": 5758,
     "reels_skip_rate": 38.3
    },
    "category": "tip",
@@ -95502,7 +95516,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-25T21:01:45.728436+11:00",
+   "insights_at": "2026-12-25T22:01:45.797322+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -95586,6 +95600,13 @@
      9.0,
      2210,
      1606,
+     0,
+     0
+    ],
+    [
+     10.0,
+     2210,
+     1607,
      0,
      0
     ]
@@ -99407,9 +99428,13 @@
   [
    "2026-12-25T21:01+11:00",
    987
+  ],
+  [
+   "2026-12-25T22:01+11:00",
+   987
   ]
  ],
- "publish_heartbeat": "2026-12-25T21:01:42.702309+11:00",
+ "publish_heartbeat": "2026-12-25T22:01:42.858630+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
