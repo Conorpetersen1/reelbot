@@ -9053,7 +9053,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a",
     "style": "pov",
     "variation": {},
@@ -9063,7 +9063,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18107568071648244",
+    "posted_at": "2026-12-26T09:01:44.013322+11:00"
    },
    {
     "date": "2026-12-26",
@@ -94660,7 +94662,7 @@
    "clip": "1BZK58oJ5JqiBuaw71qY8UKkW7Bd7wnOH#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T08:50:29.165225+11:00",
+   "insights_at": "2026-12-26T09:02:25.205726+11:00",
    "permalink": "https://www.instagram.com/reel/DhRFNfJBo-4/",
    "series": [
     [
@@ -95243,6 +95245,13 @@
      418,
      0,
      0
+    ],
+    [
+     71.99,
+     621,
+     418,
+     0,
+     0
     ]
    ],
    "est_follows": 0.08
@@ -95277,7 +95286,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T08:50:29.740735+11:00",
+   "insights_at": "2026-12-26T09:02:25.986800+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95650,6 +95659,13 @@
      211,
      0,
      0
+    ],
+    [
+     45.01,
+     241,
+     211,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -95684,7 +95700,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T08:50:30.461286+11:00",
+   "insights_at": "2026-12-26T09:02:26.667074+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -95861,11 +95877,60 @@
      1617,
      0,
      0
+    ],
+    [
+     21.01,
+     2225,
+     1617,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
    "alerted": [
     2000
+   ]
+  },
+  "18107568071648244": {
+   "topic": "t17",
+   "kind": "real",
+   "hook": "Chairlift rules nobody tells beginners",
+   "date": "2026-12-26",
+   "posted_at": "2026-12-26T09:01:44.013322+11:00",
+   "file": "2026-12-26_1_t17.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "09:00",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Don't Stop the Party (feat TJR) - Pitbull.m4a",
+   "fit": 3,
+   "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
+   "cta": "follow",
+   "voiceover": null,
+   "insights_at": "2026-12-26T09:02:28.514909+11:00",
+   "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
+   "series": [
+    [
+     0.01,
+     0,
+     0,
+     0,
+     0
+    ]
    ]
   }
  },
@@ -95906,7 +95971,6 @@
   "2026-12-25": 987
  },
  "log": [
-  "2026-12-17 16:09 Writer error for t18: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6ijcn3eBrJX8hAJwswi, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Voiceover failed for t18, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6ijfRo8NNxLoBJtbfWX, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imZDni7RdNKgmbUt13, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imaTxAvcdQCjSGkGRu, path: /v1/messages, type: invalid_request_error)",
@@ -96205,7 +96269,8 @@
   "2026-12-25 16:31 Skipped m17c563: no good moment text",
   "2026-12-25 16:31 Queued 2 reels for 2026-12-26: ['t17', 't24']",
   "2026-12-25 16:31 Cleanup: moved 7 old files to the Drive bin",
-  "2026-12-25 17:01 View alert sent: Check this before every run (2,179 views)"
+  "2026-12-25 17:01 View alert sent: Check this before every run (2,179 views)",
+  "2026-12-26 09:02 Posted trial reel 2026-12-26_1_t17.mp4 -> 18107568071648244"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -99732,9 +99797,13 @@
   [
    "2026-12-26T08:50+11:00",
    989
+  ],
+  [
+   "2026-12-26T09:02+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T08:50:27.667065+11:00",
+ "publish_heartbeat": "2026-12-26T09:01:44.013322+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
