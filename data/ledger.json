@@ -95360,7 +95360,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-27T06:02:09.705040+11:00",
+   "insights_at": "2026-12-27T06:51:52.444160+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95908,6 +95908,13 @@
      213,
      0,
      0
+    ],
+    [
+     66.83,
+     242,
+     213,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -95942,7 +95949,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-27T06:02:10.286935+11:00",
+   "insights_at": "2026-12-27T06:51:53.201576+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -96294,6 +96301,13 @@
      1620,
      0,
      0
+    ],
+    [
+     42.84,
+     2228,
+     1620,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01,
@@ -96331,7 +96345,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-27T06:02:10.805865+11:00",
+   "insights_at": "2026-12-27T06:51:53.897686+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -96508,6 +96522,13 @@
      1565,
      0,
      1
+    ],
+    [
+     21.84,
+     2490,
+     1565,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -96545,7 +96566,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-27T06:02:11.718906+11:00",
+   "insights_at": "2026-12-27T06:51:54.575679+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -96697,6 +96718,13 @@
     ],
     [
      18.01,
+     2383,
+     1683,
+     0,
+     2
+    ],
+    [
+     18.84,
      2383,
      1683,
      0,
@@ -100673,9 +100701,13 @@
   [
    "2026-12-27T06:02+11:00",
    989
+  ],
+  [
+   "2026-12-27T06:51+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-27T06:02:07.640990+11:00",
+ "publish_heartbeat": "2026-12-27T06:51:48.903870+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
