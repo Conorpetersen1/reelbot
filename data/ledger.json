@@ -95288,7 +95288,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T13:02:10.625380+11:00",
+   "insights_at": "2026-12-26T14:01:54.543604+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95703,6 +95703,13 @@
      212,
      0,
      0
+    ],
+    [
+     50.0,
+     242,
+     212,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -95737,7 +95744,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T13:02:11.471612+11:00",
+   "insights_at": "2026-12-26T14:01:55.110455+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -95956,6 +95963,13 @@
      1619,
      0,
      0
+    ],
+    [
+     26.0,
+     2227,
+     1619,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -95971,15 +95985,15 @@
    "posted_at": "2026-12-26T09:01:44.013322+11:00",
    "file": "2026-12-26_1_t17.mp4",
    "insights": {
-    "views": 2458,
-    "reach": 1543,
+    "views": 2468,
+    "reach": 1545,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7232,
-    "reels_skip_rate": 31
+    "ig_reels_avg_watch_time": 7246,
+    "reels_skip_rate": 30.9
    },
    "category": "tip",
    "style": "pov",
@@ -95993,7 +96007,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T13:02:13.005243+11:00",
+   "insights_at": "2026-12-26T14:01:55.887146+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -96037,6 +96051,13 @@
      1543,
      0,
      1
+    ],
+    [
+     5.0,
+     2468,
+     1545,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -96051,15 +96072,15 @@
    "posted_at": "2026-12-26T12:01:33.859972+11:00",
    "file": "2026-12-26_2_t24.mp4",
    "insights": {
-    "views": 1640,
-    "reach": 761,
-    "likes": 7,
+    "views": 2320,
+    "reach": 1605,
+    "likes": 8,
     "comments": 0,
     "shares": 0,
-    "saved": 1,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6877,
-    "reels_skip_rate": 19.3
+    "saved": 2,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 6516,
+    "reels_skip_rate": 29.5
    },
    "category": "tip",
    "style": "pov",
@@ -96073,7 +96094,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-26T13:02:13.618235+11:00",
+   "insights_at": "2026-12-26T14:01:56.444272+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -96096,7 +96117,17 @@
      761,
      0,
      1
+    ],
+    [
+     2.01,
+     2320,
+     1605,
+     0,
+     2
     ]
+   ],
+   "alerted": [
+    2000
    ]
   }
  },
@@ -96137,7 +96168,6 @@
   "2026-12-25": 987
  },
  "log": [
-  "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imaTxAvcdQCjSGkGRu, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Skipped x012: no good life text",
   "2026-12-17 16:09 Writer error for a005: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imnENng8mKkXF67YTZ, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for a005: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imo6TsKRo4xKUoCf84, path: /v1/messages, type: invalid_request_error)",
@@ -96436,7 +96466,8 @@
   "2026-12-25 17:01 View alert sent: Check this before every run (2,179 views)",
   "2026-12-26 09:02 Posted trial reel 2026-12-26_1_t17.mp4 -> 18107568071648244",
   "2026-12-26 11:01 View alert sent: Chairlift rules nobody tells beginners (2,429 views)",
-  "2026-12-26 12:02 Posted trial reel 2026-12-26_2_t24.mp4 -> 18132104750300990"
+  "2026-12-26 12:02 Posted trial reel 2026-12-26_2_t24.mp4 -> 18132104750300990",
+  "2026-12-26 14:01 View alert sent: Park rules before your first jump (2,320 views)"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -99987,9 +100018,13 @@
   [
    "2026-12-26T13:02+11:00",
    989
+  ],
+  [
+   "2026-12-26T14:01+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T13:02:08.456541+11:00",
+ "publish_heartbeat": "2026-12-26T14:01:53.385496+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
