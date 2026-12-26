@@ -9158,7 +9158,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
     "style": "question",
     "variation": {
@@ -9173,7 +9173,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "17924563287517506",
+    "posted_at": "2026-12-27T09:01:42.097910+11:00"
    }
   ]
  },
@@ -95362,7 +95364,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-27T08:02:19.371597+11:00",
+   "insights_at": "2026-12-27T09:02:35.387676+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95931,6 +95933,13 @@
      213,
      0,
      0
+    ],
+    [
+     69.01,
+     242,
+     213,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -95943,14 +95952,14 @@
    "posted_at": "2026-12-25T12:01:43.991410+11:00",
    "file": "2026-12-25_1_t29.mp4",
    "insights": {
-    "views": 2228,
-    "reach": 1620,
+    "views": 2230,
+    "reach": 1621,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5768,
+    "ig_reels_avg_watch_time": 5770,
     "reels_skip_rate": 38.3
    },
    "category": "tip",
@@ -95965,7 +95974,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-27T08:02:20.855936+11:00",
+   "insights_at": "2026-12-27T09:02:36.036649+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -96338,6 +96347,13 @@
      1620,
      0,
      0
+    ],
+    [
+     45.02,
+     2230,
+     1621,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01,
@@ -96354,13 +96370,13 @@
    "file": "2026-12-26_1_t17.mp4",
    "insights": {
     "views": 2491,
-    "reach": 1565,
+    "reach": 1567,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7241,
+    "ig_reels_avg_watch_time": 7239,
     "reels_skip_rate": 31.1
    },
    "category": "tip",
@@ -96375,7 +96391,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-27T08:02:23.846067+11:00",
+   "insights_at": "2026-12-27T09:02:37.181963+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -96573,6 +96589,13 @@
      1565,
      0,
      1
+    ],
+    [
+     24.02,
+     2491,
+     1567,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -96588,15 +96611,15 @@
    "posted_at": "2026-12-26T12:01:33.859972+11:00",
    "file": "2026-12-26_2_t24.mp4",
    "insights": {
-    "views": 2383,
-    "reach": 1683,
+    "views": 2386,
+    "reach": 1684,
     "likes": 8,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 10,
     "ig_reels_avg_watch_time": 6482,
-    "reels_skip_rate": 30.4
+    "reels_skip_rate": 30.5
    },
    "category": "tip",
    "style": "pov",
@@ -96610,7 +96633,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-27T08:02:24.773331+11:00",
+   "insights_at": "2026-12-27T09:02:37.961301+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -96787,6 +96810,13 @@
      1683,
      0,
      2
+    ],
+    [
+     21.02,
+     2386,
+     1684,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -96802,15 +96832,15 @@
    "posted_at": "2026-12-27T08:01:34.385492+11:00",
    "file": "2026-12-27_1_t02.mp4",
    "insights": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 1622,
+    "reach": 316,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "reels_skip_rate": 0
+    "saved": 3,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 6154,
+    "reels_skip_rate": 10.5
    },
    "category": "tip",
    "style": "question",
@@ -96824,11 +96854,65 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-27T08:02:26.370824+11:00",
+   "insights_at": "2026-12-27T09:02:38.667254+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
      0.01,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1.02,
+     1622,
+     316,
+     0,
+     3
+    ]
+   ]
+  },
+  "17924563287517506": {
+   "topic": "t21",
+   "kind": "ai",
+   "hook": "How to ride powder without nosediving",
+   "date": "2026-12-27",
+   "posted_at": "2026-12-27T09:01:42.097910+11:00",
+   "file": "2026-12-27_2_t21.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "09:00",
+   "variation": {
+    "zoom": 1.16,
+    "pan": 0.15,
+    "mirror": false,
+    "speed": 1.05
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
+   "fit": 3,
+   "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-27T09:02:39.831515+11:00",
+   "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
+   "series": [
+    [
+     0.02,
      0,
      0,
      0,
@@ -96875,7 +96959,6 @@
   "2026-12-26": 989
  },
  "log": [
-  "2026-12-18 16:08 Writer error for b02: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8cUxHSshfKtaBnYa1v7, path: /v1/messages, type: invalid_request_error)",
   "2026-12-18 16:08 Voiceover failed for b02, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8cUzqFCk9TKynxeNX8o, path: /v1/messages, type: invalid_request_error)",
   "2026-12-18 16:10 Fit check 2/5, swapped out b02 (real): The blizzard footage is loosely related to mountain weather but fails to demonstrate the clothing or gear mentioned in the tips.",
   "2026-12-18 16:10 Writer error for m6ec420: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8cgpF6NdAotEq44rrAf, path: /v1/messages, type: invalid_request_error)",
@@ -97174,7 +97257,8 @@
   "2026-12-26 16:10 Skipped mdabf02: no good moment text",
   "2026-12-26 16:10 Queued 2 reels for 2026-12-27: ['t02', 't21']",
   "2026-12-26 16:10 Cleanup: moved 5 old files to the Drive bin",
-  "2026-12-27 08:02 Posted trial reel 2026-12-27_1_t02.mp4 -> 17920924788512439"
+  "2026-12-27 08:02 Posted trial reel 2026-12-27_1_t02.mp4 -> 17920924788512439",
+  "2026-12-27 09:02 Posted trial reel 2026-12-27_2_t21.mp4 -> 17924563287517506"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -100813,9 +100897,13 @@
   [
    "2026-12-27T08:02+11:00",
    989
+  ],
+  [
+   "2026-12-27T09:02+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-27T08:01:34.385492+11:00",
+ "publish_heartbeat": "2026-12-27T09:01:42.097910+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
