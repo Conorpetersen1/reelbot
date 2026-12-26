@@ -95360,7 +95360,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T22:01:41.930622+11:00",
+   "insights_at": "2026-12-26T23:01:49.767993+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95845,6 +95845,13 @@
      212,
      0,
      0
+    ],
+    [
+     59.0,
+     242,
+     212,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -95879,7 +95886,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T22:01:42.416140+11:00",
+   "insights_at": "2026-12-26T23:01:50.321154+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -96168,6 +96175,13 @@
      1619,
      0,
      0
+    ],
+    [
+     35.0,
+     2227,
+     1619,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01,
@@ -96183,14 +96197,14 @@
    "posted_at": "2026-12-26T09:01:44.013322+11:00",
    "file": "2026-12-26_1_t17.mp4",
    "insights": {
-    "views": 2475,
+    "views": 2476,
     "reach": 1550,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7244,
+    "ig_reels_avg_watch_time": 7240,
     "reels_skip_rate": 31.1
    },
    "category": "tip",
@@ -96205,7 +96219,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T22:01:42.818722+11:00",
+   "insights_at": "2026-12-26T23:01:50.749735+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -96319,6 +96333,13 @@
      1550,
      0,
      1
+    ],
+    [
+     14.0,
+     2476,
+     1550,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -96334,7 +96355,7 @@
    "posted_at": "2026-12-26T12:01:33.859972+11:00",
    "file": "2026-12-26_2_t24.mp4",
    "insights": {
-    "views": 2378,
+    "views": 2379,
     "reach": 1677,
     "likes": 8,
     "comments": 0,
@@ -96356,7 +96377,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-26T22:01:43.363933+11:00",
+   "insights_at": "2026-12-26T23:01:51.158306+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -96446,6 +96467,13 @@
     [
      10.0,
      2378,
+     1677,
+     0,
+     2
+    ],
+    [
+     11.0,
+     2379,
      1677,
      0,
      2
@@ -100385,9 +100413,13 @@
   [
    "2026-12-26T22:01+11:00",
    989
+  ],
+  [
+   "2026-12-26T23:01+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T22:01:40.606928+11:00",
+ "publish_heartbeat": "2026-12-26T23:01:48.484582+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
