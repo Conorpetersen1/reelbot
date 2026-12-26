@@ -95286,7 +95286,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T10:01:48.595152+11:00",
+   "insights_at": "2026-12-26T11:01:55.334363+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95673,6 +95673,13 @@
      212,
      0,
      0
+    ],
+    [
+     47.0,
+     242,
+     212,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -95685,14 +95692,14 @@
    "posted_at": "2026-12-25T12:01:43.991410+11:00",
    "file": "2026-12-25_1_t29.mp4",
    "insights": {
-    "views": 2225,
-    "reach": 1617,
+    "views": 2226,
+    "reach": 1618,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5771,
+    "ig_reels_avg_watch_time": 5772,
     "reels_skip_rate": 38.3
    },
    "category": "tip",
@@ -95707,7 +95714,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T10:01:49.131588+11:00",
+   "insights_at": "2026-12-26T11:01:56.654937+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -95898,6 +95905,13 @@
      1617,
      0,
      0
+    ],
+    [
+     23.0,
+     2226,
+     1618,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -95913,15 +95927,15 @@
    "posted_at": "2026-12-26T09:01:44.013322+11:00",
    "file": "2026-12-26_1_t17.mp4",
    "insights": {
-    "views": 1717,
-    "reach": 995,
-    "likes": 2,
+    "views": 2429,
+    "reach": 1520,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6992,
-    "reels_skip_rate": 27.4
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 7230,
+    "reels_skip_rate": 30.9
    },
    "category": "tip",
    "style": "pov",
@@ -95935,7 +95949,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T10:01:49.879228+11:00",
+   "insights_at": "2026-12-26T11:01:57.484406+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -95951,7 +95965,17 @@
      995,
      0,
      1
+    ],
+    [
+     2.0,
+     2429,
+     1520,
+     0,
+     1
     ]
+   ],
+   "alerted": [
+    2000
    ]
   }
  },
@@ -95992,7 +96016,6 @@
   "2026-12-25": 987
  },
  "log": [
-  "2026-12-17 16:09 Voiceover failed for t18, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6ijfRo8NNxLoBJtbfWX, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imZDni7RdNKgmbUt13, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imaTxAvcdQCjSGkGRu, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Skipped x012: no good life text",
@@ -96291,7 +96314,8 @@
   "2026-12-25 16:31 Queued 2 reels for 2026-12-26: ['t17', 't24']",
   "2026-12-25 16:31 Cleanup: moved 7 old files to the Drive bin",
   "2026-12-25 17:01 View alert sent: Check this before every run (2,179 views)",
-  "2026-12-26 09:02 Posted trial reel 2026-12-26_1_t17.mp4 -> 18107568071648244"
+  "2026-12-26 09:02 Posted trial reel 2026-12-26_1_t17.mp4 -> 18107568071648244",
+  "2026-12-26 11:01 View alert sent: Chairlift rules nobody tells beginners (2,429 views)"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -99826,9 +99850,13 @@
   [
    "2026-12-26T10:01+11:00",
    989
+  ],
+  [
+   "2026-12-26T11:01+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T10:01:47.078744+11:00",
+ "publish_heartbeat": "2026-12-26T11:01:51.320628+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
