@@ -9087,7 +9087,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Midnight City - M83.m4a",
     "style": "pov",
     "variation": {},
@@ -9097,7 +9097,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18132104750300990",
+    "posted_at": "2026-12-26T12:01:33.859972+11:00"
    }
   ]
  },
@@ -95286,7 +95288,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T11:01:55.334363+11:00",
+   "insights_at": "2026-12-26T12:02:24.758152+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95680,6 +95682,13 @@
      212,
      0,
      0
+    ],
+    [
+     48.01,
+     242,
+     212,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -95714,7 +95723,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T11:01:56.654937+11:00",
+   "insights_at": "2026-12-26T12:02:25.518635+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -95912,6 +95921,13 @@
      1618,
      0,
      0
+    ],
+    [
+     24.01,
+     2226,
+     1618,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -95927,15 +95943,15 @@
    "posted_at": "2026-12-26T09:01:44.013322+11:00",
    "file": "2026-12-26_1_t17.mp4",
    "insights": {
-    "views": 2429,
-    "reach": 1520,
+    "views": 2444,
+    "reach": 1531,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7230,
-    "reels_skip_rate": 30.9
+    "ig_reels_avg_watch_time": 7236,
+    "reels_skip_rate": 31
    },
    "category": "tip",
    "style": "pov",
@@ -95949,7 +95965,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T11:01:57.484406+11:00",
+   "insights_at": "2026-12-26T12:02:26.824070+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -95972,10 +95988,59 @@
      1520,
      0,
      1
+    ],
+    [
+     3.01,
+     2444,
+     1531,
+     0,
+     1
     ]
    ],
    "alerted": [
     2000
+   ]
+  },
+  "18132104750300990": {
+   "topic": "t24",
+   "kind": "real",
+   "hook": "Park rules before your first jump",
+   "date": "2026-12-26",
+   "posted_at": "2026-12-26T12:01:33.859972+11:00",
+   "file": "2026-12-26_2_t24.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "11:30",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Midnight City - M83.m4a",
+   "fit": 4,
+   "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-26T12:02:27.805014+11:00",
+   "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
+    ]
    ]
   }
  },
@@ -96016,7 +96081,6 @@
   "2026-12-25": 987
  },
  "log": [
-  "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imZDni7RdNKgmbUt13, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Writer error for x012: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imaTxAvcdQCjSGkGRu, path: /v1/messages, type: invalid_request_error)",
   "2026-12-17 16:09 Skipped x012: no good life text",
   "2026-12-17 16:09 Writer error for a005: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6imnENng8mKkXF67YTZ, path: /v1/messages, type: invalid_request_error)",
@@ -96315,7 +96379,8 @@
   "2026-12-25 16:31 Cleanup: moved 7 old files to the Drive bin",
   "2026-12-25 17:01 View alert sent: Check this before every run (2,179 views)",
   "2026-12-26 09:02 Posted trial reel 2026-12-26_1_t17.mp4 -> 18107568071648244",
-  "2026-12-26 11:01 View alert sent: Chairlift rules nobody tells beginners (2,429 views)"
+  "2026-12-26 11:01 View alert sent: Chairlift rules nobody tells beginners (2,429 views)",
+  "2026-12-26 12:02 Posted trial reel 2026-12-26_2_t24.mp4 -> 18132104750300990"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -99854,9 +99919,13 @@
   [
    "2026-12-26T11:01+11:00",
    989
+  ],
+  [
+   "2026-12-26T12:02+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T11:01:51.320628+11:00",
+ "publish_heartbeat": "2026-12-26T12:01:33.859972+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
