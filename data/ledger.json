@@ -95360,7 +95360,7 @@
    "clip": "1Pkuphc4vrcKL0JVqsThghhn4zlAk9uVc#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T23:01:49.767993+11:00",
+   "insights_at": "2026-12-27T00:01:35.622615+11:00",
    "permalink": "https://www.instagram.com/reel/DhT-c4cIAVo/",
    "series": [
     [
@@ -95852,6 +95852,13 @@
      212,
      0,
      0
+    ],
+    [
+     60.0,
+     242,
+     212,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01
@@ -95886,7 +95893,7 @@
    "clip": "1cXWT0jpV3e8pAgNoOWQ-m_RsnnAi_OmS#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-26T23:01:50.321154+11:00",
+   "insights_at": "2026-12-27T00:01:36.535822+11:00",
    "permalink": "https://www.instagram.com/reel/DhWjPH8Imi-/",
    "series": [
     [
@@ -96182,6 +96189,13 @@
      1619,
      0,
      0
+    ],
+    [
+     36.0,
+     2227,
+     1619,
+     0,
+     0
     ]
    ],
    "est_follows": 0.01,
@@ -96219,7 +96233,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-26T23:01:50.749735+11:00",
+   "insights_at": "2026-12-27T00:01:38.437180+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -96340,6 +96354,13 @@
      1550,
      0,
      1
+    ],
+    [
+     15.0,
+     2476,
+     1550,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -96356,7 +96377,7 @@
    "file": "2026-12-26_2_t24.mp4",
    "insights": {
     "views": 2379,
-    "reach": 1677,
+    "reach": 1679,
     "likes": 8,
     "comments": 0,
     "shares": 0,
@@ -96377,7 +96398,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-26T23:01:51.158306+11:00",
+   "insights_at": "2026-12-27T00:01:39.273420+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -96475,6 +96496,13 @@
      11.0,
      2379,
      1677,
+     0,
+     2
+    ],
+    [
+     12.0,
+     2379,
+     1679,
      0,
      2
     ]
@@ -100417,9 +100445,13 @@
   [
    "2026-12-26T23:01+11:00",
    989
+  ],
+  [
+   "2026-12-27T00:01+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-26T23:01:48.484582+11:00",
+ "publish_heartbeat": "2026-12-27T00:01:33.721110+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
