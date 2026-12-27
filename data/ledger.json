@@ -14664,7 +14664,7 @@
      0
     ]
    ],
-   "est_follows": 0.36,
+   "est_follows": 0.37,
    "clip": "1GH7BLc7qa1sWkjc5m-E8ozDi6KEXiQml#0"
   },
   "18119617553107797": {
@@ -21841,7 +21841,7 @@
      0
     ]
    ],
-   "est_follows": 0.36
+   "est_follows": 0.37
   },
   "17997818439118601": {
    "topic": "t26",
@@ -23043,7 +23043,7 @@
      0
     ]
    ],
-   "est_follows": 0.16
+   "est_follows": 0.17
   },
   "18002225009822510": {
    "topic": "x005",
@@ -24844,7 +24844,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.14
+   "est_follows": 0.15
   },
   "17908866453605934": {
    "topic": "mb61514",
@@ -32966,7 +32966,7 @@
      0
     ]
    ],
-   "est_follows": 0.08
+   "est_follows": 0.09
   },
   "17918964618541059": {
    "topic": "x006",
@@ -38622,7 +38622,7 @@
      0
     ]
    ],
-   "est_follows": 0.23
+   "est_follows": 0.24
   },
   "18031361306702441": {
    "topic": "a001",
@@ -39796,7 +39796,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 0.82
+   "est_follows": 0.83
   },
   "18152572384570678": {
    "topic": "x002",
@@ -40383,7 +40383,7 @@
      1
     ]
    ],
-   "est_follows": 0.67,
+   "est_follows": 0.68,
    "alerted": [
     2000
    ]
@@ -40980,7 +40980,7 @@
      1
     ]
    ],
-   "est_follows": 0.52
+   "est_follows": 0.53
   },
   "18500226616107176": {
    "topic": "m20e748",
@@ -45188,7 +45188,7 @@
      0
     ]
    ],
-   "est_follows": 0.44
+   "est_follows": 0.45
   },
   "18129756403680645": {
    "topic": "x011",
@@ -65497,7 +65497,7 @@
      1
     ]
    ],
-   "est_follows": 1.63
+   "est_follows": 1.64
   },
   "18076312427685033": {
    "topic": "t31",
@@ -68385,7 +68385,7 @@
      3
     ]
    ],
-   "est_follows": 1.74,
+   "est_follows": 1.75,
    "alerted": [
     2000
    ]
@@ -70103,7 +70103,7 @@
      4
     ]
    ],
-   "est_follows": 0.42
+   "est_follows": 0.43
   },
   "18022300154972165": {
    "topic": "t07",
@@ -73619,7 +73619,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 1.2
+   "est_follows": 1.21
   },
   "18038913200674573": {
    "topic": "t17",
@@ -75422,7 +75422,7 @@
      1
     ]
    ],
-   "est_follows": 1.26
+   "est_follows": 1.27
   },
   "17916850920577780": {
    "topic": "t21",
@@ -81028,7 +81028,7 @@
      1
     ]
    ],
-   "est_follows": 0.27
+   "est_follows": 0.28
   },
   "18114570182624465": {
    "topic": "t01",
@@ -85557,7 +85557,7 @@
      7
     ]
    ],
-   "est_follows": 0.47
+   "est_follows": 0.48
   },
   "18143684551644545": {
    "topic": "t23",
@@ -86200,7 +86200,7 @@
      0
     ]
    ],
-   "est_follows": 0.39
+   "est_follows": 0.4
   },
   "18125112424974308": {
    "topic": "t21",
@@ -88726,7 +88726,7 @@
    "alerted": [
     2000
    ],
-   "est_follows": 3.47
+   "est_follows": 3.48
   },
   "18164186332511384": {
    "topic": "f03",
@@ -97803,13 +97803,6 @@
   "2026-12-27": 989
  },
  "log": [
-  "2026-12-19 16:10 Voiceover failed for f05, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWUjTLUC8gbtVSnTZ3v, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:13 Fit check 1/5, swapped out f05 (real): The text provides a checklist for landing a small jump safely on both feet, but the footage shows a rider flipping and crashing upside down into deep snow.",
-  "2026-12-19 16:14 Writer error for t07: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWjgfaGq7W3UXAC3L2o, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:14 Writer error for t07: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWjhAaybZqSkYirj8Hi, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:14 Voiceover failed for t07, posting it without: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWjhZ9gB4sKHVGymMQe, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:14 Writer error for n11: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmPaEEnyc5xCHz5jEq, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:14 Writer error for n11: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmPzHEwoxtAE2zNjuE, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Skipped n11: no good life text",
   "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmU6aiWWFmyq9wLr3s, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmUbMPcxxwJdKtX8Zg, path: /v1/messages, type: invalid_request_error)",
@@ -98102,11 +98095,18 @@
   "2026-12-27 16:12 Writer error for a007: 401 invalid x-api-key (request_id: req_011CiRf5F3GChN6JwbevqMaQ, path: /v1/messages, type: authentication_error)",
   "2026-12-27 16:12 Voiceover failed for a007, posting it without: 401 invalid x-api-key (request_id: req_011CiRf5HZ5CjTqGCuXdsXnN, path: /v1/messages, type: authentication_error)",
   "2026-12-27 16:12 Queued 4 reels for 2026-12-28: ['t07', 'a006', 't26', 'a007']",
-  "2026-12-27 16:12 Cleanup: moved 2 old files to the Drive bin"
+  "2026-12-27 16:12 Cleanup: moved 2 old files to the Drive bin",
+  "2026-12-28 01:04 Studied 90 of your reels for your voice: Conor's voice blends self-deprecating ski-bum humor, binge-drinking relatable alpine culture, and playful banter between",
+  "2026-12-28 01:04 This week's mascot clip budget: 4 clips (based on clips left and how mascot reels convert)",
+  "2026-12-28 01:04 AI clip failed for t05: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
+  "2026-12-28 01:04 AI clip failed for t07: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
+  "2026-12-28 01:04 AI clip failed for x013: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
+  "2026-12-28 01:04 AI clip failed for b06: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
+  "2026-12-28 01:04 Generated 0 AI clips"
  ],
  "fal_spend": {
   "2026-11": 26.3,
-  "2026-12": 18.17
+  "2026-12": 21.33
  },
  "sound_uses": {
   "ScreenRecording_11-22-2026 19-37-39_1.MP4": 5,
@@ -102073,25 +102073,25 @@
   "lowqueue-2026-12-25": "2026-12-24T16:08:44.859913+11:00"
  },
  "voice": {
-  "voice_summary": "Conor's voice is self-deprecating, irreverent, and deeply rooted in authentic ski-town and seasonnaire culture. His audience responds strongly to extreme powder riding and brutal stacks contrasted with degenerate humor (hangovers, reckless behavior), timely on-mountain resort drama, and niche skier-vs-snowboarder banter.",
+  "voice_summary": "Conor's voice blends self-deprecating ski-bum humor, binge-drinking relatable alpine culture, and playful banter between snowboarders and skiers. His audience responds strongly to visceral powder footage combined with viral pop-culture meme cutouts, authentic resort reportage (extreme weather/shutdowns), and high-contrast relatability over polished aesthetic edits.",
   "what_works": [
-   "Juxtaposing responsible healthy claims with reckless extreme cliff drops ('Me: I don't vape... / Also me:')",
-   "Greenscreen pop-culture dancing cutouts composited directly over real mountain slopes for relatable scenarios",
-   "Ironic clickbait hooks over pristine Japow footage ('How I became a millionaire as a snow bum by 20')",
-   "Ground-zero documentary footage of extreme weather events with date, resort, and high stakes ('Blizzard @ Niseko 13/1/25')",
-   "Side-by-side or before-and-after expectation drops ('No one talks about how hard it is to go from this... To this...')",
-   "Gamified pop-culture payoff cuts (cutting from finding deep pow in trees to a glowing legendary Fortnite chest)",
-   "Documenting sketchy DIY projects with authentic Aussie banter, Bunnings runs, and real riding attempts"
+   "High-energy viral green-screen meme cutouts overlaid onto authentic snow/resort footage (e.g., Stephen Bunting dart walk-on, dancing guy)",
+   "Relatable alpine lifestyle and party culture tropes (drinking heavy the night before first lift, crashing hard, powder stashes)",
+   "Contrasting expectations vs. reality using popular comparison meme structures ('Me vs. Also me', 'We are not the same', 'from this... to this')",
+   "Raw, real-time weather events and on-the-ground crisis reportage (e.g., Niseko blizzard gondola evacuation)",
+   "Playful tribal rivalry between snowboarders and skiers on powder days",
+   "Engaging DIY / project vlogs with rapid pacing and conversational voiceover (e.g., Bunnings backyard rail setup)",
+   "Gamified nostalgia cuts (e.g., cutting from a hidden tree pow stash to opening a legendary chest in Fortnite)"
   ],
   "what_flops": [
-   "Using generic, fullscreen movie/sports meme clips (e.g., Harry Potter, Neymar) that obscure riding footage",
-   "Posting raw riding clips without any text on screen or clear context",
-   "Low-effort seasonal filler statements ('Reminder: this is what Aus will look like this month')",
-   "Lazy, cliché captions and engagement bait ('Tag ur ski bro', 'Who's excited')",
-   "Noticeable typos in hooks ('watching snowboards pic regular') that kill viewer engagement"
+   "Stock or non-snowboard footage dominating the entire screen (e.g., Harry Potter sorting hat, Neymar looking at trophy) rather than overlaying onto real riding",
+   "Generic riding footage without any text hook or clear comedic/narrative payoff",
+   "Spelling and grammatical mistakes in the hook text (e.g., 'watching snowboards pic regular or goofy')",
+   "Vague weather hype without strong visual drama or action (e.g., dashboard view of slow traffic with 'Reminder: this is what Aus will look like this month')",
+   "Overused, generic hype hooks that lack personal stakes or punchy humor ('How the first day of the seasons abt to feel')"
   ],
   "top_hooks": [
-   "Me: I don't vape bc I respect my body\nAlso me:",
+   "Me: I don’t vape bc I respect my body\n\nAlso me:",
    "How it feels rocking up to first lift after getting absolutely obliterated last night",
    "How I became a millionaire as a snow bum by 20",
    "Blizzard @ Niseko 13/1/25\nPpl stuck after gondola shutdown",
@@ -102099,34 +102099,33 @@
    "How skiers be moving down the groomers on a powder day",
    "How it feels finding a pow stash at 4pm",
    "come with us to build possibly the world's sketchiest backyard setup",
-   "“Snowboarding is dangerous what happens if u crash?”\nIdk probably something like this",
-   "You wear goggles under for steeze\nI wear goggles under bc I eat sh*t\nWe are not the same"
+   "“Snowboarding is dangerous what happens if u crash?”\n\nIdk probably something like this",
+   "You wear goggles under for steeze\n\nI wear goggles under bc I eat sh*t\n\nWe are not the same"
   ],
   "formats": [
-   "Irony & Hypocrisy: 'Me: [Healthy/sensible statement] / Also me: [Dropping massive cliff/eating snow]'",
-   "Greenscreen Relatable Cutout: 'How [group/person] be moving on [snow condition]' over slope footage",
-   "Abrupt Contrast: 'No one talks about how hard it is to go from this... [idyllic lift] to this... [miserable cold chair]'",
-   "On-the-ground Event Report: '[Extreme weather/incident] @ [Location] [Date] + [What happened]'",
-   "Gaming/Meme Metaphor: 'How it feels [rare mountain occurrence]' followed by a video game reward cut",
-   "'We Are Not The Same': '[Trendy reason people do something] vs [Self-deprecating reason I do it]'"
+   "Green-screen meme cutout overlaid directly on resort/lift/snow footage",
+   "Hypocritical contrast: 'Me: [healthy/sensible habit] / Also me: [reckless snowboard send/crash]'",
+   "Rivalry roast: 'How [skiers/snowboarders] be [action] on a powder day' over funny movement",
+   "Abrupt cut to video game / pop-culture reward: finding hidden terrain -> legendary loot clip",
+   "Breaking condition report: raw footage of extreme blizzards, lift evacuations, or ski patrol rescues with date/location stamp",
+   "DIY build vlog: fast-paced Bunnings trip, cheap materials, and testing sketchy backyard rail setup"
   ],
   "tone_rules": [
-   "Embrace authentic seasonnaire slang ('steeze', 'pow stash', 'first lift', 'snow bum', 'japow')",
-   "Keep hook text concise (1 to 2 short sentences max) centered cleanly on screen",
-   "Lean heavily into self-deprecation, hangover humor, and eating snow rather than showing off",
-   "Use casual lowercase or informal sentence casing without overly polished punctuation",
-   "Mild profanity or censored cursing ('eat sh*t', 'obliterated') fits the raw riding tone perfectly",
-   "Keep captions punchy with relevant location/mountain hashtags rather than long-winded essays"
+   "Short, punchy sentences centered around shared rider culture ('steeze', 'pow stash', 'first lift', 'snow bum')",
+   "Self-deprecating and unapologetic about eating shit and getting obliterated",
+   "Informal internet abbreviations ('bc', 'u', 'ppl', 'abt')",
+   "Mild censored profanity or colloquial slang (e.g., 'eat sh*t', 'steeze', 'ain't it')",
+   "Deadpan sarcasm paired with absurd, extreme snow riding"
   ],
   "do_not": [
-   "Do not post standalone meme clips that don't feature real snow or on-mountain riding",
-   "Do not post riding videos with no text overlay to anchor the joke or narrative",
-   "Do not use generic engagement-bait captions like 'Tag a friend' or 'Who is excited'",
-   "Do not publish with typos in the hook text (e.g., 'snowboards pic')",
-   "Do not post mundane, scenic weather pans without action, humor, or a storyline"
+   "Do not post static full-screen TV/movie clips without personal riding footage integrated",
+   "Do not post serious, unironic motivational hustle advice",
+   "Do not leave clips without a bold hook or clear situational context",
+   "Do not use generic, low-effort seasonal anticipation hooks like 'Tag ur ski bro' or 'Who's excited'",
+   "Do not overlook noticeable spelling errors in text hooks (e.g., 'pic' instead of 'pick')"
   ],
-  "updated": "2026-11-24T12:36:16.801864+11:00",
-  "reels_studied": 85,
+  "updated": "2026-12-28T01:04:04.784250+11:00",
+  "reels_studied": 90,
   "top_links": [
    "https://www.instagram.com/reel/DZCDeP4xdG-/",
    "https://www.instagram.com/reel/DUiIiMQkRjI/",
@@ -103389,11 +103388,11 @@
   ]
  },
  "model": {
-  "updated": "2026-12-27T16:05+11:00",
+  "updated": "2026-12-28T01:04+11:00",
   "reels_learned_from": 146,
-  "follower_data_weight": 0.6,
+  "follower_data_weight": 0.61,
   "background_follows_per_day": 0.7,
-  "attributed_follows": 36.3,
+  "attributed_follows": 36.5,
   "effects": [
    {
     "group": "category",
@@ -103448,7 +103447,7 @@
     "group": "cta",
     "level": "follow",
     "x": 1.02,
-    "sure": 0.52,
+    "sure": 0.53,
     "better": true
    },
    {
@@ -103497,7 +103496,7 @@
     "group": "hook",
     "level": "question",
     "x": 1.1,
-    "sure": 0.59,
+    "sure": 0.6,
     "better": true
    },
    {
@@ -103546,7 +103545,7 @@
     "group": "slot",
     "level": "07",
     "x": 0.91,
-    "sure": 0.6,
+    "sure": 0.61,
     "better": false
    },
    {
@@ -103665,7 +103664,7 @@
     "group": "style",
     "level": "pov",
     "x": 1.13,
-    "sure": 0.63,
+    "sure": 0.64,
     "better": true
    },
    {
@@ -103811,7 +103810,7 @@
    {
     "group": "topic",
     "level": "m369a91",
-    "x": 0.95,
+    "x": 0.96,
     "sure": 0.53,
     "better": false
    },
@@ -103839,7 +103838,7 @@
    {
     "group": "topic",
     "level": "m66ad54",
-    "x": 1.01,
+    "x": 1.0,
     "sure": 0.5,
     "better": true
    },
@@ -103986,7 +103985,7 @@
    {
     "group": "topic",
     "level": "t01",
-    "x": 1.29,
+    "x": 1.3,
     "sure": 0.7,
     "better": true
    },
@@ -104021,7 +104020,7 @@
    {
     "group": "topic",
     "level": "t15",
-    "x": 0.89,
+    "x": 0.88,
     "sure": 0.59,
     "better": false
    },
@@ -104077,7 +104076,7 @@
    {
     "group": "topic",
     "level": "t27",
-    "x": 0.86,
+    "x": 0.85,
     "sure": 0.61,
     "better": false
    },
@@ -104141,7 +104140,7 @@
     "group": "topic",
     "level": "x009",
     "x": 1.08,
-    "sure": 0.55,
+    "sure": 0.56,
     "better": true
    },
    {
@@ -104234,5 +104233,5 @@
    "a008"
   ]
  },
- "last_batch": "2026-12-21T01:40:59.756691+11:00"
+ "last_batch": "2026-12-28T01:04:14.368938+11:00"
 }
