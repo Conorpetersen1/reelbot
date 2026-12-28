@@ -96783,7 +96783,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:02:56.470021+11:00",
+   "insights_at": "2026-12-28T12:53:33.687315+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -97212,6 +97212,13 @@
      1567,
      0,
      1
+    ],
+    [
+     51.86,
+     2496,
+     1567,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -97227,15 +97234,15 @@
    "posted_at": "2026-12-26T12:01:33.859972+11:00",
    "file": "2026-12-26_2_t24.mp4",
    "insights": {
-    "views": 2386,
-    "reach": 1684,
+    "views": 2387,
+    "reach": 1685,
     "likes": 8,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 6482,
-    "reels_skip_rate": 30.5
+    "ig_reels_avg_watch_time": 6483,
+    "reels_skip_rate": 30.4
    },
    "category": "tip",
    "style": "pov",
@@ -97249,7 +97256,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:02:56.947580+11:00",
+   "insights_at": "2026-12-28T12:53:34.500657+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -97657,6 +97664,13 @@
      1684,
      0,
      2
+    ],
+    [
+     48.87,
+     2387,
+     1685,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -97694,7 +97708,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:02:58.587366+11:00",
+   "insights_at": "2026-12-28T12:53:35.317200+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -97934,6 +97948,13 @@
      1708,
      2,
      9
+    ],
+    [
+     28.87,
+     2540,
+     1708,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -97949,15 +97970,15 @@
    "posted_at": "2026-12-27T09:01:42.097910+11:00",
    "file": "2026-12-27_2_t21.mp4",
    "insights": {
-    "views": 600,
-    "reach": 437,
+    "views": 601,
+    "reach": 438,
     "likes": 0,
     "comments": 0,
     "shares": 2,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5443,
-    "reels_skip_rate": 47.7
+    "ig_reels_avg_watch_time": 5439,
+    "reels_skip_rate": 47.6
    },
    "category": "tip",
    "style": "question",
@@ -97976,7 +97997,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:02:59.263377+11:00",
+   "insights_at": "2026-12-28T12:53:35.997006+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -98209,6 +98230,13 @@
      437,
      2,
      0
+    ],
+    [
+     27.87,
+     601,
+     438,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -98221,15 +98249,15 @@
    "posted_at": "2026-12-28T12:02:08.682990+11:00",
    "file": "2026-12-28_1_t07.mp4",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 754,
+    "reach": 411,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 0,
-    "reels_skip_rate": 0
+    "saved": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5303,
+    "reels_skip_rate": 30.1
    },
    "category": "tip",
    "style": "question",
@@ -98243,7 +98271,7 @@
    "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:03:00.451276+11:00",
+   "insights_at": "2026-12-28T12:53:36.783189+11:00",
    "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
    "series": [
     [
@@ -98252,6 +98280,13 @@
      0,
      0,
      0
+    ],
+    [
+     0.86,
+     754,
+     411,
+     0,
+     2
     ]
    ]
   }
@@ -102365,9 +102400,13 @@
   [
    "2026-12-28T12:03+11:00",
    989
+  ],
+  [
+   "2026-12-28T12:53+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-28T12:02:08.682990+11:00",
+ "publish_heartbeat": "2026-12-28T12:53:32.255425+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
