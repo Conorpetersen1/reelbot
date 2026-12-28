@@ -9355,7 +9355,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
     "style": "pov",
     "variation": {},
@@ -9365,7 +9365,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18014007410785423",
+    "posted_at": "2026-12-29T09:01:49.219259+11:00"
    },
    {
     "date": "2026-12-29",
@@ -97485,7 +97487,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:50.823364+11:00",
+   "insights_at": "2026-12-29T09:03:02.519704+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -98054,6 +98056,13 @@
      1685,
      0,
      2
+    ],
+    [
+     69.03,
+     2387,
+     1685,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -98069,14 +98078,14 @@
    "posted_at": "2026-12-27T08:01:34.385492+11:00",
    "file": "2026-12-27_1_t02.mp4",
    "insights": {
-    "views": 2559,
-    "reach": 1719,
+    "views": 2562,
+    "reach": 1720,
     "likes": 9,
     "comments": 0,
     "shares": 2,
     "saved": 9,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 6773,
+    "ig_reels_avg_watch_time": 6774,
     "reels_skip_rate": 34.5
    },
    "category": "tip",
@@ -98091,7 +98100,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:52.204367+11:00",
+   "insights_at": "2026-12-29T09:03:03.306826+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -98492,6 +98501,13 @@
      1719,
      2,
      9
+    ],
+    [
+     49.03,
+     2562,
+     1720,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -98534,7 +98550,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:53.675968+11:00",
+   "insights_at": "2026-12-29T09:03:03.959148+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -98928,6 +98944,13 @@
      438,
      2,
      0
+    ],
+    [
+     48.02,
+     601,
+     438,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -98940,15 +98963,15 @@
    "posted_at": "2026-12-28T12:02:08.682990+11:00",
    "file": "2026-12-28_1_t07.mp4",
    "insights": {
-    "views": 1819,
-    "reach": 1252,
+    "views": 1824,
+    "reach": 1259,
     "likes": 5,
     "comments": 0,
     "shares": 1,
     "saved": 4,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 6273,
-    "reels_skip_rate": 39.5
+    "ig_reels_avg_watch_time": 6261,
+    "reels_skip_rate": 39.6
    },
    "category": "tip",
    "style": "question",
@@ -98962,7 +98985,7 @@
    "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:54.334454+11:00",
+   "insights_at": "2026-12-29T09:03:05.011440+11:00",
    "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
    "series": [
     [
@@ -99132,6 +99155,13 @@
      1252,
      1,
      4
+    ],
+    [
+     21.02,
+     1824,
+     1259,
+     1,
+     4
     ]
    ],
    "est_follows": 0.0
@@ -99166,7 +99196,7 @@
    "clip": "1aHxu-HibfpQg75MiqDYXSfbuObuB8Vk0#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:54.995515+11:00",
+   "insights_at": "2026-12-29T09:03:06.261003+11:00",
    "permalink": "https://www.instagram.com/reel/DheYdwRhmGN/",
    "series": [
     [
@@ -99322,6 +99352,13 @@
      1480,
      0,
      0
+    ],
+    [
+     20.03,
+     2252,
+     1480,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -99336,15 +99373,15 @@
    "posted_at": "2026-12-28T16:01:45.681833+11:00",
    "file": "2026-12-28_3_t26.mp4",
    "insights": {
-    "views": 2655,
-    "reach": 1661,
+    "views": 2662,
+    "reach": 1666,
     "likes": 7,
     "comments": 0,
     "shares": 4,
     "saved": 1,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 6850,
-    "reels_skip_rate": 45.3
+    "ig_reels_avg_watch_time": 6865,
+    "reels_skip_rate": 45.2
    },
    "category": "tip",
    "style": "question",
@@ -99363,7 +99400,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:55.700647+11:00",
+   "insights_at": "2026-12-29T09:03:06.937558+11:00",
    "permalink": "https://www.instagram.com/reel/DhetFeWBOmW/",
    "series": [
     [
@@ -99498,6 +99535,13 @@
      1661,
      4,
      1
+    ],
+    [
+     17.02,
+     2662,
+     1666,
+     4,
+     1
     ]
    ],
    "est_follows": 0.0,
@@ -99520,8 +99564,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 5335,
-    "reels_skip_rate": 43.4
+    "ig_reels_avg_watch_time": 5331,
+    "reels_skip_rate": 43.5
    },
    "category": "tip",
    "style": "pov",
@@ -99540,7 +99584,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T08:01:56.341395+11:00",
+   "insights_at": "2026-12-29T09:03:07.777306+11:00",
    "permalink": "https://www.instagram.com/reel/Dhe64iRhT-Z/",
    "series": [
     [
@@ -99661,6 +99705,55 @@
      1112,
      0,
      0
+    ],
+    [
+     15.02,
+     1507,
+     1112,
+     0,
+     0
+    ]
+   ]
+  },
+  "18014007410785423": {
+   "topic": "t09",
+   "kind": "ai",
+   "hook": "How to stop going too fast",
+   "date": "2026-12-29",
+   "posted_at": "2026-12-29T09:01:49.219259+11:00",
+   "file": "2026-12-29_1_t09.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "09:00",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTGO MIX) - altegomusi.m4a",
+   "fit": 4,
+   "clip": "1suMsdNS4xo-Vt4411sS6oq1LM6nArHvU",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-29T09:03:08.764338+11:00",
+   "permalink": "https://www.instagram.com/reel/Dhgh3DcJBzd/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -99705,7 +99798,6 @@
   "2026-12-28": 989
  },
  "log": [
-  "2026-12-20 16:11 Writer error for t01: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCQJyZSKoNtBQMcADfzh, path: /v1/messages, type: invalid_request_error)",
   "2026-12-20 16:11 Queued 5 reels for 2026-12-21: ['t15', 'a003', 'a005', 'x004', 't01']",
   "2026-12-20 16:11 Cleanup: moved 4 old files to the Drive bin",
   "2026-12-20 19:02 Posted trial reel 2026-12-20_4_f03.mp4 -> 18164186332511384",
@@ -100004,7 +100096,8 @@
   "2026-12-28 16:11 Notification sent: 🗓️ Weekly 1-minute check: Instagram Account Status",
   "2026-12-28 16:11 Notification sent: 📌 Drop this week's follows screenshot into Drive › insights: Instagram a",
   "2026-12-28 18:03 Posted trial reel 2026-12-28_4_a007.mp4 -> 18113818127218180",
-  "2026-12-28 19:01 View alert sent: Scared of pointing down the hill? (2,482 views)"
+  "2026-12-28 19:01 View alert sent: Scared of pointing down the hill? (2,482 views)",
+  "2026-12-29 09:03 Posted trial reel 2026-12-29_1_t09.mp4 -> 18014007410785423"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -103867,9 +103960,13 @@
   [
    "2026-12-29T08:01+11:00",
    990
+  ],
+  [
+   "2026-12-29T09:03+11:00",
+   990
   ]
  ],
- "publish_heartbeat": "2026-12-29T08:01:47.210552+11:00",
+ "publish_heartbeat": "2026-12-29T09:01:49.219259+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
