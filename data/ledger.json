@@ -9238,7 +9238,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
     "style": "question",
     "variation": {},
@@ -9248,7 +9248,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "analyst"
+    "source": "analyst",
+    "media_id": "18083260184761940",
+    "posted_at": "2026-12-28T13:01:33.898946+11:00"
    },
    {
     "date": "2026-12-28",
@@ -96783,7 +96785,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:53:33.687315+11:00",
+   "insights_at": "2026-12-28T13:02:29.448379+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -97219,6 +97221,13 @@
      1567,
      0,
      1
+    ],
+    [
+     52.01,
+     2496,
+     1567,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -97256,7 +97265,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:53:34.500657+11:00",
+   "insights_at": "2026-12-28T13:02:30.288400+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -97671,6 +97680,13 @@
      1685,
      0,
      2
+    ],
+    [
+     49.02,
+     2387,
+     1685,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -97708,7 +97724,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:53:35.317200+11:00",
+   "insights_at": "2026-12-28T13:02:31.141997+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -97955,6 +97971,13 @@
      1708,
      2,
      9
+    ],
+    [
+     29.02,
+     2540,
+     1708,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -97997,7 +98020,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:53:35.997006+11:00",
+   "insights_at": "2026-12-28T13:02:32.520178+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -98237,6 +98260,13 @@
      438,
      2,
      0
+    ],
+    [
+     28.01,
+     601,
+     438,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -98249,15 +98279,15 @@
    "posted_at": "2026-12-28T12:02:08.682990+11:00",
    "file": "2026-12-28_1_t07.mp4",
    "insights": {
-    "views": 754,
+    "views": 923,
     "reach": 411,
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 2,
-    "total_interactions": 2,
+    "total_interactions": 4,
     "ig_reels_avg_watch_time": 5303,
-    "reels_skip_rate": 30.1
+    "reels_skip_rate": 24.8
    },
    "category": "tip",
    "style": "question",
@@ -98271,7 +98301,7 @@
    "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T12:53:36.783189+11:00",
+   "insights_at": "2026-12-28T13:02:33.394763+11:00",
    "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
    "series": [
     [
@@ -98287,6 +98317,55 @@
      411,
      0,
      2
+    ],
+    [
+     1.01,
+     923,
+     411,
+     0,
+     2
+    ]
+   ]
+  },
+  "18083260184761940": {
+   "topic": "a006",
+   "kind": "real",
+   "hook": "3 chairlift rules, no exceptions",
+   "date": "2026-12-28",
+   "posted_at": "2026-12-28T13:01:33.898946+11:00",
+   "file": "2026-12-28_2_a006.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "number",
+   "sound_kind": "sound",
+   "time": "13:00",
+   "variation": {},
+   "source": "analyst",
+   "sound": "sweep 2026-11-22 - Time - Pink Floyd.m4a",
+   "fit": 3,
+   "clip": "1aHxu-HibfpQg75MiqDYXSfbuObuB8Vk0#0",
+   "cta": "follow",
+   "voiceover": null,
+   "insights_at": "2026-12-28T13:02:34.501051+11:00",
+   "permalink": "https://www.instagram.com/reel/DheYdwRhmGN/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -98330,7 +98409,6 @@
   "2026-12-27": 989
  },
  "log": [
-  "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmU6aiWWFmyq9wLr3s, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmUbMPcxxwJdKtX8Zg, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for a007: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWoHxgyae48KUY9nyPe, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for a007: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWoJSTxGKhWGWcenwWj, path: /v1/messages, type: invalid_request_error)",
@@ -98629,7 +98707,8 @@
   "2026-12-28 01:04 AI clip failed for x013: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
   "2026-12-28 01:04 AI clip failed for b06: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
   "2026-12-28 01:04 Generated 0 AI clips",
-  "2026-12-28 12:02 Posted trial reel 2026-12-28_1_t07.mp4 -> 17994530184107888"
+  "2026-12-28 12:02 Posted trial reel 2026-12-28_1_t07.mp4 -> 17994530184107888",
+  "2026-12-28 13:02 Posted trial reel 2026-12-28_2_a006.mp4 -> 18083260184761940"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -102404,9 +102483,13 @@
   [
    "2026-12-28T12:53+11:00",
    989
+  ],
+  [
+   "2026-12-28T13:02+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-28T12:53:32.255425+11:00",
+ "publish_heartbeat": "2026-12-28T13:01:33.898946+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
