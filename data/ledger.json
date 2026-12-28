@@ -9272,7 +9272,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "share",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
     "style": "question",
     "variation": {
@@ -9287,7 +9287,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "18476848045136897",
+    "posted_at": "2026-12-28T16:01:45.681833+11:00"
    },
    {
     "date": "2026-12-28",
@@ -96785,7 +96787,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:44.828754+11:00",
+   "insights_at": "2026-12-28T16:02:41.721313+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -97242,6 +97244,13 @@
      1567,
      0,
      1
+    ],
+    [
+     55.02,
+     2496,
+     1567,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -97279,7 +97288,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:45.483820+11:00",
+   "insights_at": "2026-12-28T16:02:42.387267+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -97715,6 +97724,13 @@
      1685,
      0,
      2
+    ],
+    [
+     52.02,
+     2387,
+     1685,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -97752,7 +97768,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:46.460530+11:00",
+   "insights_at": "2026-12-28T16:02:43.086423+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -98020,6 +98036,13 @@
      1710,
      2,
      9
+    ],
+    [
+     32.02,
+     2543,
+     1710,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -98062,7 +98085,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:47.471789+11:00",
+   "insights_at": "2026-12-28T16:02:43.833814+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -98323,6 +98346,13 @@
      438,
      2,
      0
+    ],
+    [
+     31.02,
+     601,
+     438,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -98335,15 +98365,15 @@
    "posted_at": "2026-12-28T12:02:08.682990+11:00",
    "file": "2026-12-28_1_t07.mp4",
    "insights": {
-    "views": 1477,
-    "reach": 1038,
+    "views": 1546,
+    "reach": 1075,
     "likes": 5,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saved": 4,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 5822,
-    "reels_skip_rate": 41.4
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 5893,
+    "reels_skip_rate": 40.8
    },
    "category": "tip",
    "style": "question",
@@ -98357,7 +98387,7 @@
    "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:49.413356+11:00",
+   "insights_at": "2026-12-28T16:02:44.586039+11:00",
    "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
    "series": [
     [
@@ -98394,6 +98424,13 @@
      1038,
      0,
      4
+    ],
+    [
+     4.01,
+     1546,
+     1075,
+     1,
+     4
     ]
    ]
   },
@@ -98405,15 +98442,15 @@
    "posted_at": "2026-12-28T13:01:33.898946+11:00",
    "file": "2026-12-28_2_a006.mp4",
    "insights": {
-    "views": 1519,
-    "reach": 860,
-    "likes": 8,
+    "views": 2128,
+    "reach": 1311,
+    "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 6801,
-    "reels_skip_rate": 31.4
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 6836,
+    "reels_skip_rate": 33.9
    },
    "category": "tip",
    "style": "question",
@@ -98427,7 +98464,7 @@
    "clip": "1aHxu-HibfpQg75MiqDYXSfbuObuB8Vk0#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T15:01:50.127964+11:00",
+   "insights_at": "2026-12-28T16:02:45.683365+11:00",
    "permalink": "https://www.instagram.com/reel/DheYdwRhmGN/",
    "series": [
     [
@@ -98448,6 +98485,63 @@
      2.0,
      1519,
      860,
+     0,
+     0
+    ],
+    [
+     3.02,
+     2128,
+     1311,
+     0,
+     0
+    ]
+   ],
+   "alerted": [
+    2000
+   ]
+  },
+  "18476848045136897": {
+   "topic": "t26",
+   "kind": "ai",
+   "hook": "Scared of pointing down the hill?",
+   "date": "2026-12-28",
+   "posted_at": "2026-12-28T16:01:45.681833+11:00",
+   "file": "2026-12-28_3_t26.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "question",
+   "sound_kind": "sound",
+   "time": "15:30",
+   "variation": {
+    "zoom": 1.16,
+    "pan": 0.15,
+    "mirror": true,
+    "speed": 1.1
+   },
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
+   "fit": 3,
+   "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
+   "cta": "share",
+   "voiceover": null,
+   "insights_at": "2026-12-28T16:02:46.819104+11:00",
+   "permalink": "https://www.instagram.com/reel/DhetFeWBOmW/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
      0,
      0
     ]
@@ -98493,8 +98587,6 @@
   "2026-12-27": 989
  },
  "log": [
-  "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmUbMPcxxwJdKtX8Zg, path: /v1/messages, type: invalid_request_error)",
-  "2026-12-19 16:14 Writer error for a007: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWoHxgyae48KUY9nyPe, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for a007: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWoJSTxGKhWGWcenwWj, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:15 Queued 5 reels for 2026-12-20: ['t26', 't09', 't07', 'f03', 'a007']",
   "2026-12-19 16:15 Cleanup: moved 9 old files to the Drive bin",
@@ -98792,7 +98884,9 @@
   "2026-12-28 01:04 AI clip failed for b06: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
   "2026-12-28 01:04 Generated 0 AI clips",
   "2026-12-28 12:02 Posted trial reel 2026-12-28_1_t07.mp4 -> 17994530184107888",
-  "2026-12-28 13:02 Posted trial reel 2026-12-28_2_a006.mp4 -> 18083260184761940"
+  "2026-12-28 13:02 Posted trial reel 2026-12-28_2_a006.mp4 -> 18083260184761940",
+  "2026-12-28 16:02 Posted trial reel 2026-12-28_3_t26.mp4 -> 18476848045136897",
+  "2026-12-28 16:02 View alert sent: 3 chairlift rules, no exceptions (2,128 views)"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -102579,9 +102673,13 @@
   [
    "2026-12-28T15:01+11:00",
    989
+  ],
+  [
+   "2026-12-28T16:02+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-28T15:01:43.298285+11:00",
+ "publish_heartbeat": "2026-12-28T16:01:45.681833+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
