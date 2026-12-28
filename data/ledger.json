@@ -9204,7 +9204,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "follow",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
     "style": "question",
     "variation": {},
@@ -9214,7 +9214,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "17994530184107888",
+    "posted_at": "2026-12-28T12:02:08.682990+11:00"
    },
    {
     "date": "2026-12-28",
@@ -96781,7 +96783,7 @@
    "clip": "1lZmX5irZ8Cfu2n6jgI9yEDaiEo9Vu8hV#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-28T11:01:55.136160+11:00",
+   "insights_at": "2026-12-28T12:02:56.470021+11:00",
    "permalink": "https://www.instagram.com/reel/DhYzbLqpyN-/",
    "series": [
     [
@@ -97203,6 +97205,13 @@
      1567,
      0,
      1
+    ],
+    [
+     51.02,
+     2496,
+     1567,
+     0,
+     1
     ]
    ],
    "alerted": [
@@ -97240,7 +97249,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-28T11:01:55.842798+11:00",
+   "insights_at": "2026-12-28T12:02:56.947580+11:00",
    "permalink": "https://www.instagram.com/reel/DhZIAfxBgee/",
    "series": [
     [
@@ -97641,6 +97650,13 @@
      1684,
      0,
      2
+    ],
+    [
+     48.02,
+     2386,
+     1684,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -97678,7 +97694,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T11:01:56.581600+11:00",
+   "insights_at": "2026-12-28T12:02:58.587366+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -97911,6 +97927,13 @@
      1708,
      2,
      9
+    ],
+    [
+     28.02,
+     2540,
+     1708,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -97953,7 +97976,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-28T11:01:57.304637+11:00",
+   "insights_at": "2026-12-28T12:02:59.263377+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -98179,9 +98202,58 @@
      437,
      2,
      0
+    ],
+    [
+     27.02,
+     600,
+     437,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
+  },
+  "17994530184107888": {
+   "topic": "t07",
+   "kind": "real",
+   "hook": "The one cue that fixed my turns",
+   "date": "2026-12-28",
+   "posted_at": "2026-12-28T12:02:08.682990+11:00",
+   "file": "2026-12-28_1_t07.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "question",
+   "hook_type": "how_i",
+   "sound_kind": "sound",
+   "time": "11:30",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - Love Is A Long Road - Tom Petty.m4a",
+   "fit": 3,
+   "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
+   "cta": "follow",
+   "voiceover": null,
+   "insights_at": "2026-12-28T12:03:00.451276+11:00",
+   "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
+   "series": [
+    [
+     0.01,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  },
  "followers": {
@@ -98223,7 +98295,6 @@
   "2026-12-27": 989
  },
  "log": [
-  "2026-12-19 16:14 Skipped n11: no good life text",
   "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmU6aiWWFmyq9wLr3s, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for f03: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWmUbMPcxxwJdKtX8Zg, path: /v1/messages, type: invalid_request_error)",
   "2026-12-19 16:14 Writer error for a007: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAWoHxgyae48KUY9nyPe, path: /v1/messages, type: invalid_request_error)",
@@ -98522,7 +98593,8 @@
   "2026-12-28 01:04 AI clip failed for t07: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
   "2026-12-28 01:04 AI clip failed for x013: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
   "2026-12-28 01:04 AI clip failed for b06: 401 Client Error: Unauthorized for url: https://queue.fal.run/fal-ai/flux-pro/kontext",
-  "2026-12-28 01:04 Generated 0 AI clips"
+  "2026-12-28 01:04 Generated 0 AI clips",
+  "2026-12-28 12:02 Posted trial reel 2026-12-28_1_t07.mp4 -> 17994530184107888"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -102289,9 +102361,13 @@
   [
    "2026-12-28T11:01+11:00",
    989
+  ],
+  [
+   "2026-12-28T12:03+11:00",
+   989
   ]
  ],
- "publish_heartbeat": "2026-12-28T11:01:52.273616+11:00",
+ "publish_heartbeat": "2026-12-28T12:02:08.682990+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
