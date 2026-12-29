@@ -9389,7 +9389,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
     "style": "pov",
     "variation": {},
@@ -9399,7 +9399,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "bank"
+    "source": "bank",
+    "media_id": "17982058266178659",
+    "posted_at": "2026-12-29T13:01:42.782711+11:00"
    }
   ]
  },
@@ -98114,7 +98116,7 @@
    "clip": "1hZi00-0Jeo3uCuRlY5RKREf9l0Hvx3Co#1",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:44.034765+11:00",
+   "insights_at": "2026-12-29T13:02:37.570607+11:00",
    "permalink": "https://www.instagram.com/reel/DhbRVhct5hD/",
    "series": [
     [
@@ -98543,6 +98545,13 @@
      1721,
      2,
      9
+    ],
+    [
+     53.02,
+     2565,
+     1721,
+     2,
+     9
     ]
    ],
    "alerted": [
@@ -98585,7 +98594,7 @@
    "clip": "1qmUyKqdDDshmYZr-ExmRI3J2fBV6rAX6",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:45.924226+11:00",
+   "insights_at": "2026-12-29T13:02:38.251188+11:00",
    "permalink": "https://www.instagram.com/reel/DhbYN-SvCac/",
    "series": [
     [
@@ -99007,6 +99016,13 @@
      438,
      2,
      0
+    ],
+    [
+     52.02,
+     601,
+     438,
+     2,
+     0
     ]
    ],
    "est_follows": 0.0
@@ -99019,14 +99035,14 @@
    "posted_at": "2026-12-28T12:02:08.682990+11:00",
    "file": "2026-12-28_1_t07.mp4",
    "insights": {
-    "views": 1837,
-    "reach": 1266,
+    "views": 1841,
+    "reach": 1268,
     "likes": 5,
     "comments": 0,
     "shares": 1,
     "saved": 4,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 6265,
+    "ig_reels_avg_watch_time": 6270,
     "reels_skip_rate": 39.5
    },
    "category": "tip",
@@ -99041,7 +99057,7 @@
    "clip": "1Kh4h2ngNpg9EsTGVNgrL0wHf5tLwUVGW#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:47.159010+11:00",
+   "insights_at": "2026-12-29T13:02:38.863155+11:00",
    "permalink": "https://www.instagram.com/reel/DheRqQ7tB0V/",
    "series": [
     [
@@ -99239,6 +99255,13 @@
      1266,
      1,
      4
+    ],
+    [
+     25.01,
+     1841,
+     1268,
+     1,
+     4
     ]
    ],
    "est_follows": 0.0
@@ -99251,15 +99274,15 @@
    "posted_at": "2026-12-28T13:01:33.898946+11:00",
    "file": "2026-12-28_2_a006.mp4",
    "insights": {
-    "views": 2252,
-    "reach": 1480,
+    "views": 2253,
+    "reach": 1483,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 9,
-    "ig_reels_avg_watch_time": 6896,
-    "reels_skip_rate": 35.3
+    "ig_reels_avg_watch_time": 6892,
+    "reels_skip_rate": 35.4
    },
    "category": "tip",
    "style": "question",
@@ -99273,7 +99296,7 @@
    "clip": "1aHxu-HibfpQg75MiqDYXSfbuObuB8Vk0#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:48.226473+11:00",
+   "insights_at": "2026-12-29T13:02:40.646692+11:00",
    "permalink": "https://www.instagram.com/reel/DheYdwRhmGN/",
    "series": [
     [
@@ -99457,6 +99480,13 @@
      1480,
      0,
      0
+    ],
+    [
+     24.02,
+     2253,
+     1483,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -99471,15 +99501,15 @@
    "posted_at": "2026-12-28T16:01:45.681833+11:00",
    "file": "2026-12-28_3_t26.mp4",
    "insights": {
-    "views": 2683,
-    "reach": 1682,
+    "views": 2684,
+    "reach": 1684,
     "likes": 7,
     "comments": 0,
     "shares": 4,
     "saved": 1,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 6862,
-    "reels_skip_rate": 45.2
+    "ig_reels_avg_watch_time": 6864,
+    "reels_skip_rate": 45.3
    },
    "category": "tip",
    "style": "question",
@@ -99498,7 +99528,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:48.982719+11:00",
+   "insights_at": "2026-12-29T13:02:41.245804+11:00",
    "permalink": "https://www.instagram.com/reel/DhetFeWBOmW/",
    "series": [
     [
@@ -99661,6 +99691,13 @@
      1682,
      4,
      1
+    ],
+    [
+     21.02,
+     2684,
+     1684,
+     4,
+     1
     ]
    ],
    "est_follows": 0.0,
@@ -99676,15 +99713,15 @@
    "posted_at": "2026-12-28T18:01:47.360199+11:00",
    "file": "2026-12-28_4_a007.mp4",
    "insights": {
-    "views": 1510,
-    "reach": 1115,
+    "views": 1512,
+    "reach": 1117,
     "likes": 4,
     "comments": 1,
     "shares": 0,
     "saved": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 5329,
-    "reels_skip_rate": 43.4
+    "ig_reels_avg_watch_time": 5321,
+    "reels_skip_rate": 43.5
    },
    "category": "tip",
    "style": "pov",
@@ -99703,7 +99740,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:49.789261+11:00",
+   "insights_at": "2026-12-29T13:02:41.875681+11:00",
    "permalink": "https://www.instagram.com/reel/Dhe64iRhT-Z/",
    "series": [
     [
@@ -99852,6 +99889,13 @@
      1115,
      0,
      0
+    ],
+    [
+     19.02,
+     1512,
+     1117,
+     0,
+     0
     ]
    ]
   },
@@ -99863,15 +99907,15 @@
    "posted_at": "2026-12-29T09:01:49.219259+11:00",
    "file": "2026-12-29_1_t09.mp4",
    "insights": {
-    "views": 1705,
-    "reach": 1079,
-    "likes": 1,
+    "views": 2005,
+    "reach": 1311,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saved": 1,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6475,
-    "reels_skip_rate": 33.4
+    "saved": 3,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6587,
+    "reels_skip_rate": 34.7
    },
    "category": "tip",
    "style": "pov",
@@ -99885,7 +99929,7 @@
    "clip": "1suMsdNS4xo-Vt4411sS6oq1LM6nArHvU",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-29T12:01:50.871781+11:00",
+   "insights_at": "2026-12-29T13:02:42.550945+11:00",
    "permalink": "https://www.instagram.com/reel/Dhgh3DcJBzd/",
    "series": [
     [
@@ -99915,6 +99959,58 @@
      1079,
      0,
      1
+    ],
+    [
+     4.02,
+     2005,
+     1311,
+     0,
+     3
+    ]
+   ],
+   "alerted": [
+    2000
+   ]
+  },
+  "17982058266178659": {
+   "topic": "t17",
+   "kind": "real",
+   "hook": "Chairlift rules nobody tells beginners",
+   "date": "2026-12-29",
+   "posted_at": "2026-12-29T13:01:42.782711+11:00",
+   "file": "2026-12-29_2_t17.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "statement",
+   "sound_kind": "sound",
+   "time": "13:00",
+   "variation": {},
+   "source": "bank",
+   "sound": "sweep 2026-11-22 - James Bond Theme - John Barry Orchestra.m4a",
+   "fit": 3,
+   "clip": "10BDJofGIsFMRfSrmTC7eq6xl5yTSeGNj#0",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-29T13:02:43.771909+11:00",
+   "permalink": "https://www.instagram.com/reel/Dhg9RszBfcN/",
+   "series": [
+    [
+     0.02,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -99959,8 +100055,6 @@
   "2026-12-28": 989
  },
  "log": [
-  "2026-12-20 16:11 Queued 5 reels for 2026-12-21: ['t15', 'a003', 'a005', 'x004', 't01']",
-  "2026-12-20 16:11 Cleanup: moved 4 old files to the Drive bin",
   "2026-12-20 19:02 Posted trial reel 2026-12-20_4_f03.mp4 -> 18164186332511384",
   "2026-12-20 22:02 Posted trial reel 2026-12-20_5_a007.mp4 -> 18130430989901984",
   "2026-12-21 01:02 This week's mascot clip budget: 10 clips (based on clips left and how mascot reels convert)",
@@ -100258,7 +100352,9 @@
   "2026-12-28 16:11 Notification sent: 📌 Drop this week's follows screenshot into Drive › insights: Instagram a",
   "2026-12-28 18:03 Posted trial reel 2026-12-28_4_a007.mp4 -> 18113818127218180",
   "2026-12-28 19:01 View alert sent: Scared of pointing down the hill? (2,482 views)",
-  "2026-12-29 09:03 Posted trial reel 2026-12-29_1_t09.mp4 -> 18014007410785423"
+  "2026-12-29 09:03 Posted trial reel 2026-12-29_1_t09.mp4 -> 18014007410785423",
+  "2026-12-29 13:02 Posted trial reel 2026-12-29_2_t17.mp4 -> 17982058266178659",
+  "2026-12-29 13:02 View alert sent: How to stop going too fast (2,005 views)"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -104137,9 +104233,13 @@
   [
    "2026-12-29T12:01+11:00",
    990
+  ],
+  [
+   "2026-12-29T13:02+11:00",
+   991
   ]
  ],
- "publish_heartbeat": "2026-12-29T12:01:42.013910+11:00",
+ "publish_heartbeat": "2026-12-29T13:01:42.782711+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
