@@ -9588,7 +9588,7 @@
     "text_source": "topic_bank",
     "critic": null,
     "cta": "save",
-    "status": "queued",
+    "status": "posted",
     "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
     "style": "pov",
     "variation": {},
@@ -9598,7 +9598,9 @@
     "sound_kind": "sound",
     "voiceover": null,
     "voice_name": null,
-    "source": "analyst"
+    "source": "analyst",
+    "media_id": "18422753368090752",
+    "posted_at": "2026-12-31T12:01:43.411205+11:00"
    }
   ]
  },
@@ -100158,7 +100160,7 @@
    "clip": "1aHxu-HibfpQg75MiqDYXSfbuObuB8Vk0#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:01:55.787057+11:00",
+   "insights_at": "2026-12-31T12:02:22.074601+11:00",
    "permalink": "https://www.instagram.com/reel/DheYdwRhmGN/",
    "series": [
     [
@@ -100713,6 +100715,13 @@
      1489,
      0,
      0
+    ],
+    [
+     71.02,
+     2262,
+     1489,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -100755,7 +100764,7 @@
    "clip": "17l-nhbZdPg0OaHw76FI6zhnD0I9l5qiX",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:01:56.379899+11:00",
+   "insights_at": "2026-12-31T12:02:22.652594+11:00",
    "permalink": "https://www.instagram.com/reel/DhetFeWBOmW/",
    "series": [
     [
@@ -101289,6 +101298,13 @@
      1716,
      4,
      1
+    ],
+    [
+     68.01,
+     2741,
+     1716,
+     4,
+     1
     ]
    ],
    "est_follows": 0.99,
@@ -101331,7 +101347,7 @@
    "clip": "1x3snpbsxd3QJXgBoHGJ6rrHjs0zi5jdx",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:01:58.113023+11:00",
+   "insights_at": "2026-12-31T12:02:23.123614+11:00",
    "permalink": "https://www.instagram.com/reel/Dhe64iRhT-Z/",
    "series": [
     [
@@ -101851,6 +101867,13 @@
      1131,
      0,
      0
+    ],
+    [
+     66.01,
+     1548,
+     1131,
+     0,
+     0
     ]
    ],
    "est_follows": 0.02
@@ -101885,7 +101908,7 @@
    "clip": "1suMsdNS4xo-Vt4411sS6oq1LM6nArHvU",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:00.089614+11:00",
+   "insights_at": "2026-12-31T12:02:23.713330+11:00",
    "permalink": "https://www.instagram.com/reel/Dhgh3DcJBzd/",
    "series": [
     [
@@ -102286,6 +102309,13 @@
      1626,
      1,
      3
+    ],
+    [
+     51.01,
+     2476,
+     1626,
+     1,
+     3
     ]
    ],
    "alerted": [
@@ -102301,15 +102331,15 @@
    "posted_at": "2026-12-29T13:01:42.782711+11:00",
    "file": "2026-12-29_2_t17.mp4",
    "insights": {
-    "views": 2466,
-    "reach": 1582,
+    "views": 2467,
+    "reach": 1586,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 7920,
-    "reels_skip_rate": 33.4
+    "ig_reels_avg_watch_time": 7928,
+    "reels_skip_rate": 33.5
    },
    "category": "tip",
    "style": "pov",
@@ -102323,7 +102353,7 @@
    "clip": "10BDJofGIsFMRfSrmTC7eq6xl5yTSeGNj#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:00.785717+11:00",
+   "insights_at": "2026-12-31T12:02:24.326072+11:00",
    "permalink": "https://www.instagram.com/reel/Dhg9RszBfcN/",
    "series": [
     [
@@ -102696,6 +102726,13 @@
      1582,
      0,
      0
+    ],
+    [
+     47.01,
+     2467,
+     1586,
+     0,
+     0
     ]
    ],
    "est_follows": 0.0,
@@ -102711,14 +102748,14 @@
    "posted_at": "2026-12-30T09:01:42.159089+11:00",
    "file": "2026-12-30_1_f04.mp4",
    "insights": {
-    "views": 2006,
+    "views": 2013,
     "reach": 1362,
     "likes": 12,
     "comments": 0,
     "shares": 0,
     "saved": 5,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 6057,
+    "ig_reels_avg_watch_time": 6054,
     "reels_skip_rate": 38.1
    },
    "category": "freestyle",
@@ -102738,7 +102775,7 @@
    "clip": "1uxGbGnADGnnJzLVwyy4TSXo7_Loozk89",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:01.380349+11:00",
+   "insights_at": "2026-12-31T12:02:24.804779+11:00",
    "permalink": "https://www.instagram.com/reel/DhjGshBBcJV/",
    "series": [
     [
@@ -102950,6 +102987,13 @@
      1362,
      0,
      5
+    ],
+    [
+     27.01,
+     2013,
+     1362,
+     0,
+     5
     ]
    ],
    "est_follows": 0.98,
@@ -102965,15 +103009,15 @@
    "posted_at": "2026-12-30T13:01:41.830072+11:00",
    "file": "2026-12-30_2_t22.mp4",
    "insights": {
-    "views": 1552,
-    "reach": 1162,
+    "views": 1559,
+    "reach": 1164,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 5435,
-    "reels_skip_rate": 39.5
+    "ig_reels_avg_watch_time": 5427,
+    "reels_skip_rate": 39.4
    },
    "category": "tip",
    "style": "pov",
@@ -102992,7 +103036,7 @@
    "clip": "1GYwMxsECAgO6lxEMUoOmsEDj4w4Dcb2G",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:02.996991+11:00",
+   "insights_at": "2026-12-31T12:02:25.224287+11:00",
    "permalink": "https://www.instagram.com/reel/DhjiEh4h4EG/",
    "series": [
     [
@@ -103169,6 +103213,13 @@
      1162,
      0,
      0
+    ],
+    [
+     23.01,
+     1559,
+     1164,
+     0,
+     0
     ]
    ]
   },
@@ -103180,15 +103231,15 @@
    "posted_at": "2026-12-30T16:01:43.783808+11:00",
    "file": "2026-12-30_3_t01.mp4",
    "insights": {
-    "views": 1599,
-    "reach": 1161,
+    "views": 1602,
+    "reach": 1162,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 3,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 5954,
-    "reels_skip_rate": 37
+    "ig_reels_avg_watch_time": 5955,
+    "reels_skip_rate": 36.9
    },
    "category": "tip",
    "style": "pov",
@@ -103207,7 +103258,7 @@
    "clip": "1EwDgAlc9oljN9GBB8sdKkFga3yIIpQjY",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:04.831114+11:00",
+   "insights_at": "2026-12-31T12:02:25.836396+11:00",
    "permalink": "https://www.instagram.com/reel/Dhj2q6yKVJu/",
    "series": [
     [
@@ -103363,6 +103414,13 @@
      1161,
      0,
      3
+    ],
+    [
+     20.01,
+     1602,
+     1162,
+     0,
+     3
     ]
    ],
    "est_follows": 0.72
@@ -103375,15 +103433,15 @@
    "posted_at": "2026-12-31T09:01:41.452642+11:00",
    "file": "2026-12-31_1_t21.mp4",
    "insights": {
-    "views": 1828,
-    "reach": 1185,
-    "likes": 2,
+    "views": 2312,
+    "reach": 1452,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 2,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6717,
-    "reels_skip_rate": 32.9
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 6680,
+    "reels_skip_rate": 31.9
    },
    "category": "tip",
    "style": "pov",
@@ -103397,7 +103455,7 @@
    "clip": "1c5ZNftGXwC3GdYAXiRCt1DyQjj9P4ENL#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2026-12-31T11:02:05.429103+11:00",
+   "insights_at": "2026-12-31T12:02:26.286619+11:00",
    "permalink": "https://www.instagram.com/reel/DhlrZ6mRy2j/",
    "series": [
     [
@@ -103427,6 +103485,58 @@
      1185,
      0,
      2
+    ],
+    [
+     3.01,
+     2312,
+     1452,
+     0,
+     2
+    ]
+   ],
+   "alerted": [
+    2000
+   ]
+  },
+  "18422753368090752": {
+   "topic": "a003",
+   "kind": "real",
+   "hook": "3 powder fixes for a diving nose",
+   "date": "2026-12-31",
+   "posted_at": "2026-12-31T12:01:43.411205+11:00",
+   "file": "2026-12-31_2_a003.mp4",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 0,
+    "reels_skip_rate": 0
+   },
+   "category": "tip",
+   "style": "pov",
+   "hook_type": "number",
+   "sound_kind": "sound",
+   "time": "11:30",
+   "variation": {},
+   "source": "analyst",
+   "sound": "sweep 2026-11-22 - Young Folks - NCWU Spectrum.m4a",
+   "fit": 4,
+   "clip": "11bVV903J8_kTdlC9y8R2crrMafsWs-Ka#0",
+   "cta": "save",
+   "voiceover": null,
+   "insights_at": "2026-12-31T12:02:27.561043+11:00",
+   "permalink": "https://www.instagram.com/reel/DhmAABMB3Qs/",
+   "series": [
+    [
+     0.01,
+     0,
+     0,
+     0,
+     0
     ]
    ]
   }
@@ -103473,8 +103583,6 @@
   "2026-12-30": 994
  },
  "log": [
-  "2026-12-23 16:08 Skipped n11: no good life text",
-  "2026-12-23 16:08 Writer error for m6637f8: 401 invalid x-api-key (request_id: req_011CiJ5Z6Gi94x5vNQrUAYWk, path: /v1/messages, type: authentication_error)",
   "2026-12-23 16:08 Writer error for m6637f8: 401 invalid x-api-key (request_id: req_011CiJ5Z6d3NPpJuUSbA5vAC, path: /v1/messages, type: authentication_error)",
   "2026-12-23 16:08 Skipped m6637f8: no good moment text",
   "2026-12-23 16:08 Writer error for n04: 401 invalid x-api-key (request_id: req_011CiJ5ZHuxGmKGxm3UDFuh3, path: /v1/messages, type: authentication_error)",
@@ -103772,7 +103880,9 @@
   "2026-12-30 16:09 Queued 2 reels for 2026-12-31: ['t21', 'a003']",
   "2026-12-30 16:09 Cleanup: moved 2 old files to the Drive bin",
   "2026-12-31 09:02 Posted trial reel 2026-12-31_1_t21.mp4 -> 18038425880857419",
-  "2026-12-31 09:02 View alert sent: First time on a box? Do this (2,003 views)"
+  "2026-12-31 09:02 View alert sent: First time on a box? Do this (2,003 views)",
+  "2026-12-31 12:02 Posted trial reel 2026-12-31_2_a003.mp4 -> 18422753368090752",
+  "2026-12-31 12:02 View alert sent: How to ride powder without nosediving (2,312 views)"
  ],
  "fal_spend": {
   "2026-11": 26.3,
@@ -107863,9 +107973,13 @@
   [
    "2026-12-31T11:02+11:00",
    995
+  ],
+  [
+   "2026-12-31T12:02+11:00",
+   995
   ]
  ],
- "publish_heartbeat": "2026-12-31T11:01:53.345804+11:00",
+ "publish_heartbeat": "2026-12-31T12:01:43.411205+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
