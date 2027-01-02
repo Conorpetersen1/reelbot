@@ -105237,7 +105237,7 @@
    "clip": "1c5ZNftGXwC3GdYAXiRCt1DyQjj9P4ENL#0",
    "cta": "follow",
    "voiceover": null,
-   "insights_at": "2027-01-02T18:02:00.749663+11:00",
+   "insights_at": "2027-01-02T19:01:37.163588+11:00",
    "permalink": "https://www.instagram.com/reel/DhlrZ6mRy2j/",
    "series": [
     [
@@ -105708,6 +105708,13 @@
      1697,
      0,
      2
+    ],
+    [
+     58.0,
+     2548,
+     1697,
+     0,
+     2
     ]
    ],
    "alerted": [
@@ -105724,14 +105731,14 @@
    "file": "2026-12-31_2_a003.mp4",
    "insights": {
     "views": 2766,
-    "reach": 1819,
+    "reach": 1820,
     "likes": 7,
     "comments": 0,
     "shares": 2,
     "saved": 1,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 7197,
-    "reels_skip_rate": 34
+    "ig_reels_avg_watch_time": 7194,
+    "reels_skip_rate": 34.1
    },
    "category": "tip",
    "style": "pov",
@@ -105745,7 +105752,7 @@
    "clip": "11bVV903J8_kTdlC9y8R2crrMafsWs-Ka#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2027-01-02T18:02:01.404207+11:00",
+   "insights_at": "2027-01-02T19:01:37.770236+11:00",
    "permalink": "https://www.instagram.com/reel/DhmAABMB3Qs/",
    "series": [
     [
@@ -106188,6 +106195,13 @@
      1819,
      2,
      1
+    ],
+    [
+     55.0,
+     2766,
+     1820,
+     2,
+     1
     ]
    ],
    "alerted": [
@@ -106225,7 +106239,7 @@
    "clip": "1DDoeAVx9Anpyl9BKutl8UAmH8xxbWp6i#0",
    "cta": "save",
    "voiceover": null,
-   "insights_at": "2027-01-02T18:02:01.976025+11:00",
+   "insights_at": "2027-01-02T19:01:38.322648+11:00",
    "permalink": "https://www.instagram.com/reel/DhoJV6ePZDa/",
    "series": [
     [
@@ -106507,6 +106521,13 @@
      1535,
      0,
      0
+    ],
+    [
+     35.0,
+     2233,
+     1535,
+     0,
+     0
     ]
    ],
    "alerted": [
@@ -106544,7 +106565,7 @@
    "clip": "11VQCT908rhbgZg3vpUsIokoLR2AXJjV2#0",
    "cta": "share",
    "voiceover": null,
-   "insights_at": "2027-01-02T18:02:02.494391+11:00",
+   "insights_at": "2027-01-02T19:01:38.878198+11:00",
    "permalink": "https://www.instagram.com/reel/DhorpvEyaIZ/",
    "series": [
     [
@@ -106780,6 +106801,13 @@
     ],
     [
      29.01,
+     2628,
+     1690,
+     1,
+     0
+    ],
+    [
+     30.0,
      2628,
      1690,
      1,
@@ -111479,9 +111507,13 @@
   [
    "2027-01-02T18:02+11:00",
    996
+  ],
+  [
+   "2027-01-02T19:01+11:00",
+   996
   ]
  ],
- "publish_heartbeat": "2027-01-02T18:01:59.273208+11:00",
+ "publish_heartbeat": "2027-01-02T19:01:34.931079+11:00",
  "ratings": {
   "2026-11-23#1": {
    "video": 5,
